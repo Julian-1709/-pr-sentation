@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:12,886
+Hallo! Video 5 von 7. In diesem Video geht es um das Thema: Baumdiagramm und Pfadregeln. Wir lösen dabei Schritt für Schritt die Aufgabe 10 aus der gemischten Übung.
+
+2
+00:00:14,086 --> 00:00:23,777
+In Aufgabe zehn liegen zehn Lose in einer Box, vier Gewinne und sechs Nieten. Mia zieht drei Lose nacheinander, ohne sie zurückzulegen.
+
+3
+00:00:24,477 --> 00:00:33,883
+Ohne Zurücklegen heißt: Nach jedem Zug ist ein Los weniger in der Box. Deshalb ändern sich Zähler und Nenner von Stufe zu Stufe.
+
+4
+00:00:34,583 --> 00:00:49,282
+Beim ersten Zug ist die Wahrscheinlichkeit für Gewinn vier Zehntel, für Niete sechs Zehntel. Wurde ein Gewinn gezogen, sind noch drei Gewinne unter neun Losen. Also drei Neuntel für Gewinn und sechs Neuntel für Niete.
+
+5
+00:00:49,982 --> 00:00:56,685
+Zur Kontrolle: Die Wahrscheinlichkeiten an den Ästen eines Knotens ergeben zusammen immer eins.
+
+6
+00:00:57,385 --> 00:01:06,539
+Die erste Pfadregel: Die Wahrscheinlichkeit eines Pfades erhältst du, indem du die Wahrscheinlichkeiten entlang des Pfades multiplizierst.
+
+7
+00:01:07,239 --> 00:01:14,209
+Die zweite Pfadregel: Gehören mehrere Pfade zu einem Ereignis, addierst du ihre Wahrscheinlichkeiten.
+
+8
+00:01:14,909 --> 00:01:26,312
+Und der wichtigste Trick: das Gegenereignis. Eins minus die Wahrscheinlichkeit des Gegenereignisses. Das lohnt sich immer dann, wenn das Gegenereignis weniger Pfade hat.
+
+9
+00:01:27,012 --> 00:01:43,100
+Gesucht ist die Wahrscheinlichkeit für ein oder zwei Gewinnlose. Das sind sechs Pfade, ziemlich viel. Das Gegenereignis ist: kein Gewinn oder drei Gewinne. Das sind nur zwei Pfade, nämlich Niete Niete Niete und Gewinn Gewinn Gewinn.
+
+10
+00:01:43,800 --> 00:01:53,253
+Niete Niete Niete: sechs Zehntel mal fünf Neuntel mal vier Achtel. Das sind hundertzwanzig durch siebenhundertzwanzig, gekürzt ein Sechstel.
+
+11
+00:01:53,953 --> 00:02:03,854
+Gewinn Gewinn Gewinn: vier Zehntel mal drei Neuntel mal zwei Achtel. Das sind vierundzwanzig durch siebenhundertzwanzig, also ein Dreißigstel.
+
+12
+00:02:04,554 --> 00:02:19,353
+Also ist die gesuchte Wahrscheinlichkeit eins minus ein Sechstel minus ein Dreißigstel. Auf den Nenner dreißig gebracht: eins minus sechs Dreißigstel, das sind vierundzwanzig Dreißigstel, also vier Fünftel oder null Komma acht.
+
+13
+00:02:20,053 --> 00:02:39,166
+Ein Tipp für den direkten Weg: Alle Pfade mit genau einem Gewinn haben dieselbe Wahrscheinlichkeit, nur die Zähler stehen in anderer Reihenfolge. Du rechnest also drei mal einen Pfad. Genau ein Gewinn ergibt ein halb, genau zwei Gewinne drei Zehntel. Zusammen wieder null Komma acht.
+
+14
+00:02:39,866 --> 00:02:52,346
+Warum ist das keine Bernoulli Kette? Bei einer Bernoulli Kette muss die Trefferwahrscheinlichkeit auf jeder Stufe gleich sein. Hier ändert sie sich: vier Zehntel, dann drei Neuntel oder vier Neuntel.
+
+15
+00:02:53,046 --> 00:03:08,544
+Legt Mia jedes Los zurück, bleibt die Wahrscheinlichkeit null Komma vier. Dann ist es eine Bernoulli Kette. Gegenereignis wieder: eins minus null Komma sechs hoch drei minus null Komma vier hoch drei. Das ergibt null Komma sieben zwei.
+
+16
+00:03:09,244 --> 00:03:30,577
+Bei tausend Losen mit vierhundert Gewinnen ändert sich die Wahrscheinlichkeit durch das Ziehen kaum: von null Komma vier auf etwa null Komma drei neun neun vier. Sie ist praktisch konstant, deshalb darf man näherungsweise mit der Bernoulli Formel rechnen. Exakt ergäbe sich null Komma sieben zwei null sieben zwei statt null Komma sieben zwei.
+
+17
+00:03:31,277 --> 00:03:37,079
+Zusammenfassung: Entlang eines Pfades multiplizieren, über mehrere Pfade addieren.
+
+18
+00:03:37,779 --> 00:03:40,836
+Das Gegenereignis spart oft viel Arbeit.
+
+19
+00:03:41,536 --> 00:03:45,527
+Ohne Taschenrechner: Brüche vor dem Multiplizieren kürzen.
+
+20
+00:03:46,227 --> 00:03:55,881
+Und ohne Zurücklegen ist es keine Bernoulli Kette, außer die Gesamtheit ist sehr groß. Im nächsten Video: die Bernoulli Kette mit dem Tafelwerk.

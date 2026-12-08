@@ -1,0 +1,119 @@
+1
+00:00:00,000 --> 00:00:16,508
+Hallo! Video 6 von 7. In diesem Video geht es um das Thema: Bernoulli Kette, Binomialverteilung und Tafelwerk. Wir lösen dabei Schritt für Schritt die Aufgaben elf Punkt eins und elf Punkt zwei aus der gemischten Übung.
+
+2
+00:00:17,708 --> 00:00:26,091
+Eine Bernoulli Kette liegt vor, wenn drei Dinge erfüllt sind. Erstens: Jede Stufe hat genau zwei Ausgänge, Treffer oder Niete.
+
+3
+00:00:26,791 --> 00:00:33,380
+Zweitens: Die Trefferwahrscheinlichkeit p ist auf jeder Stufe gleich, die Stufen sind unabhängig.
+
+4
+00:00:34,080 --> 00:00:39,823
+Und drittens: Uns interessiert nur die Anzahl der Treffer, nicht ihre Reihenfolge.
+
+5
+00:00:40,523 --> 00:00:53,908
+In Aufgabe elf werden fünfzig Becher ausgegeben. Zwanzig Prozent werden nicht zurückgebracht. X zählt die nicht zurückgebrachten Becher. Also n gleich fünfzig und p gleich null Komma zwei.
+
+6
+00:00:54,608 --> 00:01:04,137
+Die Bernoulli Formel: Die Wahrscheinlichkeit für genau k Treffer ist n über k, mal p hoch k, mal eins minus p hoch n minus k.
+
+7
+00:01:04,837 --> 00:01:13,573
+Der Binomialkoeffizient n über k zählt, wie viele Pfade genau k Treffer haben. Jeder dieser Pfade hat dieselbe Wahrscheinlichkeit.
+
+8
+00:01:14,273 --> 00:01:25,860
+Im Tafelwerk steht außerdem die kumulierte Verteilung F. F von n, p, k ist die Wahrscheinlichkeit für höchstens k Treffer, also die Summe von null bis k.
+
+9
+00:01:26,560 --> 00:01:34,864
+Der Erwartungswert ist n mal p, hier zehn. Im Diagramm siehst du: Die höchsten Balken liegen um zehn herum.
+
+10
+00:01:35,564 --> 00:01:44,904
+Jetzt das Wichtigste: die Übersetzung vom Text zum Tafelwerk. Höchstens k heißt X kleiner gleich k, das ist direkt F von k.
+
+11
+00:01:45,604 --> 00:01:51,161
+Weniger als k heißt höchstens k minus eins, also F von k minus eins.
+
+12
+00:01:51,861 --> 00:02:01,279
+Mindestens k heißt: eins minus höchstens k minus eins. Also eins minus F von k minus eins. Hier passieren die meisten Fehler!
+
+13
+00:02:01,979 --> 00:02:07,367
+Mehr als k heißt mindestens k plus eins, also eins minus F von k.
+
+14
+00:02:08,067 --> 00:02:19,704
+Zwischen a und b einschließlich: F von b minus F von a minus eins. Und genau k: B von k, oder F von k minus F von k minus eins.
+
+15
+00:02:20,404 --> 00:02:30,440
+Jetzt Aufgabe elf Punkt eins. a: genau zehn Becher. B von fünfzig, null Komma zwei, zehn gleich null Komma eins drei neun acht zwei.
+
+16
+00:02:31,140 --> 00:02:36,892
+b: höchstens acht. Direkt F von acht: null Komma drei null sieben drei drei.
+
+17
+00:02:37,592 --> 00:02:49,048
+c: mindestens zwölf. Eins minus F von elf, nicht von zwölf! Eins minus null Komma sieben eins null sechs sieben ergibt null Komma zwei acht neun drei drei.
+
+18
+00:02:49,748 --> 00:03:00,546
+d: mehr als fünf und weniger als fünfzehn heißt sechs bis vierzehn. F von vierzehn minus F von fünf: null Komma acht neun eins zwei fünf.
+
+19
+00:03:01,246 --> 00:03:17,267
+e ist eine Falle: Mindestens achtzig Prozent werden zurückgebracht. Achtzig Prozent von fünfzig sind vierzig. Mindestens vierzig zurück heißt höchstens zehn nicht zurück. Also F von zehn gleich null Komma fünf acht drei fünf sechs.
+
+20
+00:03:17,967 --> 00:03:32,874
+f: Mehr als fünfundvierzig zurück heißt mindestens sechsundvierzig zurück, also höchstens vier nicht zurück. F von vier gleich null Komma null eins acht fünf null. Merke: zurück plus nicht zurück ergibt immer n.
+
+21
+00:03:33,574 --> 00:03:46,942
+In elf Punkt zwei geht es rückwärts: vom Term zum Text. a: X kleiner acht heißt weniger als acht Becher werden nicht zurückgebracht. F von sieben gleich null Komma eins neun null vier eins.
+
+22
+00:03:47,642 --> 00:04:01,312
+b: eins minus F von vierzehn heißt mehr als vierzehn nicht zurück. c: null Komma acht hoch fünfzig heißt, alle fünfzig Becher werden zurückgebracht. Das ist ungefähr null Komma null null null null eins.
+
+23
+00:04:02,012 --> 00:04:11,303
+d: eins minus null Komma acht hoch fünfzig ist das Gegenereignis von alle zurück, also mindestens ein Becher wird nicht zurückgebracht.
+
+24
+00:04:12,003 --> 00:04:22,415
+e: Das ist die Bernoulli Formel für genau drei nicht zurückgebrachte Becher. f: F von zwölf minus F von neun heißt mindestens zehn und höchstens zwölf.
+
+25
+00:04:23,115 --> 00:04:30,561
+g: genau zehn oder genau elf. h: eins minus B von null minus B von eins heißt mindestens zwei.
+
+26
+00:04:31,261 --> 00:04:46,771
+i: mindestens zehn, also eins minus F von neun. Und j ist knifflig: eins minus F von zehn ist mindestens elf, dazu kommt genau zehn. Zusammen also wieder mindestens zehn, gleiches Ergebnis wie i.
+
+27
+00:04:47,471 --> 00:04:54,219
+Zusammenfassung: Immer erst in X kleiner gleich übersetzen, dann im Tafelwerk nachschlagen.
+
+28
+00:04:54,919 --> 00:04:58,841
+Mindestens k ist eins minus F von k minus eins.
+
+29
+00:04:59,541 --> 00:05:06,040
+Bei Formulierungen mit dem Gegenteil umformulieren: zurück plus nicht zurück ergibt n.
+
+30
+00:05:06,740 --> 00:05:14,883
+Und auf fünf Nachkommastellen runden. Im letzten Video klären wir, wann die Bernoulli Formel nicht direkt funktioniert.

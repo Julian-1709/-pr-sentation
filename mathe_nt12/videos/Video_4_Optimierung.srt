@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:14,798
+Hallo! Video 4 von 7. In diesem Video geht es um das Thema: Optimierung – Extremwertaufgaben. Wir lösen dabei Schritt für Schritt die Aufgaben 7, 8 und 9 aus der gemischten Übung.
+
+2
+00:00:15,998 --> 00:00:31,159
+Optimierungsaufgaben laufen immer nach demselben Rezept. Erstens eine Skizze. Zweitens die Hauptbedingung: die Formel für die Größe, die möglichst groß oder klein werden soll. Sie enthält meistens zwei Variablen.
+
+3
+00:00:31,859 --> 00:00:42,414
+Drittens die Nebenbedingung. Sie steht im Text, zum Beispiel: Es gibt genau zwölf Quadratmeter Blech. Diese lösen wir nach der störenden Variable auf.
+
+4
+00:00:43,114 --> 00:00:52,079
+Viertens setzen wir ein und erhalten die Zielfunktion mit nur einer Variable. Fünftens legen wir die Definitionsmenge fest.
+
+5
+00:00:52,779 --> 00:01:08,484
+Sechstens ableiten, gleich null setzen, die Art bestimmen. Siebtens die Ränder prüfen, denn nur so weißt du, ob es das absolute Maximum ist. Und achtens: alle gesuchten Größen berechnen und einen Antwortsatz schreiben.
+
+6
+00:01:09,184 --> 00:01:18,092
+Aufgabe sieben: ein oben offenes Becken mit quadratischer Grundfläche. Hauptbedingung: Volumen gleich x Quadrat mal h.
+
+7
+00:01:18,792 --> 00:01:33,519
+Nebenbedingung: Das Blech reicht für den Boden, x Quadrat, und vier Seitenwände, jeweils x mal h. Zusammen zwölf. Aufgelöst nach h: h gleich zwölf minus x Quadrat, geteilt durch vier x.
+
+8
+00:01:34,219 --> 00:01:46,778
+Eingesetzt kürzt sich ein x weg. Wir erhalten V von x gleich drei x minus ein Viertel x hoch drei. Die Definitionsmenge ist laut Text von eins bis zwei Komma sechs.
+
+9
+00:01:47,478 --> 00:01:58,884
+Ableitung: drei minus drei Viertel x Quadrat gleich null. Also x Quadrat gleich vier und x gleich zwei. Minus zwei liegt nicht in der Definitionsmenge.
+
+10
+00:01:59,584 --> 00:02:14,621
+Die zweite Ableitung bei zwei ist minus drei, also ein Hochpunkt mit Volumen vier. Die Ränder liefern zwei Komma sieben fünf und etwa drei Komma vier eins. Beide sind kleiner, also ist vier das absolute Maximum.
+
+11
+00:02:15,321 --> 00:02:25,596
+Die Höhe ist zwölf minus vier, geteilt durch acht, also ein Meter. Das größte Becken ist zwei mal zwei mal ein Meter groß und fasst vier Kubikmeter.
+
+12
+00:02:26,296 --> 00:02:42,095
+In sieben Punkt drei soll die Seitenlänge mindestens zwei Komma fünf Meter sein. Der Hochpunkt liegt jetzt außerhalb. Für x größer zwei ist V Strich negativ, V fällt dort streng monoton. Also liegt das Maximum am linken Rand.
+
+13
+00:02:42,795 --> 00:02:51,116
+Für x gleich zwei Komma fünf ist das Volumen etwa drei Komma fünf neun Kubikmeter, die Höhe null Komma fünf sieben fünf Meter.
+
+14
+00:02:51,816 --> 00:03:10,299
+Aufgabe acht: Aus einem Betonzylinder wird ein Kegel ausgespart. Hauptbedingung ist das Kegelvolumen: ein Drittel pi r Quadrat h. Nebenbedingung: Durchmesser plus Höhe ergibt sechzig, also zwei r plus h gleich sechzig, und h gleich sechzig minus zwei r.
+
+15
+00:03:10,999 --> 00:03:20,898
+Einsetzen ergibt V von r gleich pi mal zwanzig r Quadrat minus zwei Drittel r hoch drei, mit r zwischen zehn und fünfundzwanzig.
+
+16
+00:03:21,598 --> 00:03:32,601
+Die Ableitung ist zwei pi r mal zwanzig minus r. Null ist sie bei r gleich zwanzig. Die zweite Ableitung ist dort negativ, also ein Maximum.
+
+17
+00:03:33,301 --> 00:03:48,497
+Radius und Höhe sind dann jeweils zwanzig Zentimeter. Das Volumen ist achttausend Drittel pi, ungefähr achttausenddreihundertachtundsiebzig Kubikzentimeter, also etwa acht Komma vier Liter. Die Randwerte sind kleiner.
+
+18
+00:03:49,197 --> 00:03:57,508
+Der Beton ist Zylinder minus Kegel, also zwei Drittel pi r Quadrat h. Das sind etwa sechzehn Komma acht Liter.
+
+19
+00:03:58,208 --> 00:04:12,618
+Aufgabe neun: Das Haus ist ein liegendes Prisma. Volumen gleich Stirnfläche mal Länge zwei x. Die Stirnfläche besteht aus dem Rechteck x mal y und dem Dreieck ein halb mal x mal ein halb x.
+
+20
+00:04:13,318 --> 00:04:21,528
+Nebenbedingung: Breite plus Wandhöhe plus Dachhöhe ergibt sechs. Also y gleich sechs minus eins Komma fünf x.
+
+21
+00:04:22,228 --> 00:04:38,244
+Eingesetzt ergibt sich V von x gleich minus zwei Komma fünf x hoch drei plus zwölf x Quadrat. Die Definitionsmenge: x größer null und y größer null, also x kleiner vier. Offenes Intervall von null bis vier.
+
+22
+00:04:38,944 --> 00:04:54,617
+Die Ableitung ist null bei x gleich drei Komma zwei. Das Volumen ist dort vierzig Komma neun sechs. An den Rändern geht das Volumen gegen null beziehungsweise gegen zweiunddreißig, beides kleiner. Also absolutes Maximum.
+
+23
+00:04:55,317 --> 00:05:05,953
+Das Haus ist dann drei Komma zwei Meter breit, die Wand ist eins Komma zwei Meter hoch, der First zwei Komma acht Meter, und das Haus ist sechs Komma vier Meter lang.
+
+24
+00:05:06,653 --> 00:05:13,102
+Zusammenfassung: Hauptbedingung, Nebenbedingung, Zielfunktion und Definitionsmenge.
+
+25
+00:05:13,802 --> 00:05:18,539
+Ränder immer vergleichen, sonst ist das Maximum nicht sicher absolut.
+
+26
+00:05:19,239 --> 00:05:26,297
+Liegt der Hochpunkt außerhalb, argumentierst du mit der Monotonie, und das Maximum liegt am Rand.
+
+27
+00:05:26,997 --> 00:05:33,521
+Und die Volumenformeln musst du sicher können. Weiter geht es mit Stochastik und dem Baumdiagramm.

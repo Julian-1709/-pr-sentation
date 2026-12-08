@@ -13,7 +13,7 @@ Alles zur „Gemischten Übung Analysis & Stochastik“:
 | `videos/Video_6_Bernoulli_Kette_Tafelwerk.mp4` | Bernoulli-Kette, Binomialverteilung, Tafelwerk (Aufgaben 11.1, 11.2) |
 | `videos/Video_7_Bernoulli_oder_nicht.mp4` | Bernoulli-Kette – oder doch nicht? (Aufgaben 11.3, 12) |
 | `videos/*.srt` | Untertitel (Sprechertext) zu jedem Video |
-| `web/index.html` | Web-Version: alle Videos + Lernzettel auf einer Seite |
+| `build/build_artifact.py` | erzeugt `web/` = Web-Version (alle Videos + Lernzettel auf einer Seite, auch als claude.ai-Artifact veröffentlicht) |
 
 **Lernreihenfolge:** Video schauen → passenden Abschnitt im Lernzettel lesen → die Aufgabe im Test ohne Lösung selbst rechnen → mit dem Lernzettel vergleichen.
 

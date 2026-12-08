@@ -7,6 +7,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "web")
 shutil.rmtree(OUT, ignore_errors=True)
 os.makedirs(os.path.join(OUT, "img")); os.makedirs(os.path.join(OUT, "v"))
+K = os.path.join(HERE, "node_modules", "katex", "dist")
+os.makedirs(os.path.join(OUT, "katex", "contrib"))
+for f in ("katex.min.css", "katex.min.js", "contrib/auto-render.min.js"):
+    shutil.copy(os.path.join(K, f), os.path.join(OUT, "katex", f))
+shutil.copytree(os.path.join(K, "fonts"), os.path.join(OUT, "katex", "fonts"), ignore=shutil.ignore_patterns("*.ttf", "*.woff"))
 
 for f in os.listdir(os.path.join(HERE, "img")):
     shutil.copy(os.path.join(HERE, "img", f), os.path.join(OUT, "img", f))
@@ -49,7 +54,7 @@ html = f'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lernpaket Analysis &amp; Stochastik</title>
 <meta name="claude:search" content="Lernpaket für die Mathe-Übung Analysis und Stochastik (NT12): sieben Erklärvideos mit Untertiteln und ein vollständiger Lernzettel. Themen: f, f′, f″, Randextrema, Steckbriefaufgaben, Optimierung, Baumdiagramm, Bernoulli-Kette und Binomialverteilung. Aufgebaut wie ein Spickzettel mit Video-Playlist oben.">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="katex/katex.min.css">
 <style>
 /* VOICE: ruhiger, klarer Lernzettel wie ein gutes Schulbuch
    IDEA: Playlist + Spickzettel eines Mathe-Kurses
@@ -59,6 +64,7 @@ html = f'''<!DOCTYPE html>
 {style}
 :root {{ color-scheme: light; }}
 body {{ background: #fbfcfe; }}
+html {{ scroll-padding-top: 64px; scroll-behavior: smooth; }}
 .wrap {{ max-width: 1100px; margin: 0 auto; padding: 0 max(4vw, 14px) 60px; }}
 header.hero {{ background: var(--f); color: #fff; padding: 34px max(4vw,14px) 30px; }}
 header.hero h1 {{ color: #fff; font-size: clamp(28px, 4vw, 44px); line-height: 1.08; margin: 0 0 8px; max-width: 1100px; margin-inline: auto; }}
@@ -93,8 +99,8 @@ nav.scroll a {{ flex: none; text-decoration: none; color: var(--f); border: 1px 
 </nav>
 {body}
 </div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script src="katex/katex.min.js"></script>
+<script src="katex/contrib/auto-render.min.js"></script>
 <script>{{
   renderMathInElement(document.body, {{ delimiters: [{{left: "$$", right: "$$", display: true}}, {{left: "$", right: "$", display: false}}], throwOnError: false }});
 }}</script>
