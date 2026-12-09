@@ -1,119 +1,139 @@
 1
-00:00:00,000 --> 00:00:13,624
-Hallo! Video 6 von 7. In diesem Video geht es um das Thema: Bernoulli Kette, Binomialverteilung und Tafelwerk. Wir lösen dabei Schritt für Schritt die Aufgaben elf Punkt eins und elf Punkt zwei aus der gemischten Übung.
+00:00:00,000 --> 00:00:18,160
+Hallo! Video 6 von 7. In diesem Video geht es um das Thema: Bernoulli Kette, Binomialverteilung und Tafelwerk. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgaben elf Punkt eins und elf Punkt zwei aus der gemischten Übung.
 
 2
-00:00:14,823 --> 00:00:22,320
-Eine Bernoulli Kette liegt vor, wenn drei Dinge erfüllt sind. Erstens: Jede Stufe hat genau zwei Ausgänge, Treffer oder Niete.
+00:00:19,359 --> 00:00:31,224
+Bevor wir die Formel benutzen, verstehen wir, woher sie kommt. Beispiel: Wir würfeln dreimal. Ein Treffer ist eine Sechs, die Wahrscheinlichkeit dafür ist ein Sechstel. Wie wahrscheinlich sind genau zwei Sechsen?
 
 3
-00:00:23,019 --> 00:00:27,820
-Zweitens: Die Trefferwahrscheinlichkeit p ist auf jeder Stufe gleich, die Stufen sind unabhängig.
+00:00:31,923 --> 00:00:43,795
+Wir suchen alle Pfade mit genau zwei Treffern: Treffer Treffer Niete, Treffer Niete Treffer und Niete Treffer Treffer. Das sind drei Pfade. Genau diese Anzahl liefert der Binomialkoeffizient drei über zwei.
 
 4
-00:00:28,519 --> 00:00:32,775
-Und drittens: Uns interessiert nur die Anzahl der Treffer, nicht ihre Reihenfolge.
+00:00:44,495 --> 00:00:53,799
+Jeder dieser Pfade hat dieselbe Wahrscheinlichkeit: zweimal ein Sechstel für die Treffer und einmal fünf Sechstel für die Niete. Die Reihenfolge ändert am Produkt nichts.
 
 5
-00:00:33,475 --> 00:00:44,659
-In Aufgabe elf werden fünfzig Becher ausgegeben. Zwanzig Prozent werden nicht zurückgebracht. X zählt die nicht zurückgebrachten Becher. Also n gleich fünfzig und p gleich null Komma zwei.
+00:00:54,499 --> 00:01:03,107
+Also ist die Wahrscheinlichkeit drei mal ein Sechsunddreißigstel mal fünf Sechstel, das sind fünfzehn durch zweihundertsechzehn, ungefähr null Komma null sechs neun.
 
 6
-00:00:45,359 --> 00:00:52,704
-Die Bernoulli Formel: Die Wahrscheinlichkeit für genau k Treffer ist n über k, mal p hoch k, mal eins minus p hoch n minus k.
+00:01:03,807 --> 00:01:14,127
+Und genau das ist die Bernoulli Formel: Anzahl der passenden Pfade mal die Wahrscheinlichkeit eines Pfades. Bei fünfzig Stufen kann man das nicht mehr von Hand zählen. Deshalb gibt es das Tafelwerk.
 
 7
-00:00:53,403 --> 00:01:01,203
-Der Binomialkoeffizient n über k zählt, wie viele Pfade genau k Treffer haben. Jeder dieser Pfade hat dieselbe Wahrscheinlichkeit.
+00:01:14,827 --> 00:01:22,275
+Eine Bernoulli Kette liegt vor, wenn drei Dinge erfüllt sind. Erstens: Jede Stufe hat genau zwei Ausgänge, Treffer oder Niete.
 
 8
-00:01:01,903 --> 00:01:11,079
-Im Tafelwerk steht außerdem die kumulierte Verteilung F. F von n, p, k ist die Wahrscheinlichkeit für höchstens k Treffer, also die Summe von null bis k.
+00:01:22,975 --> 00:01:28,047
+Zweitens: Die Trefferwahrscheinlichkeit p ist auf jeder Stufe gleich, die Stufen sind unabhängig.
 
 9
-00:01:11,780 --> 00:01:17,772
-Der Erwartungswert ist n mal p, hier zehn. Im Diagramm siehst du: Die höchsten Balken liegen um zehn herum.
+00:01:28,747 --> 00:01:33,131
+Und drittens: Uns interessiert nur die Anzahl der Treffer, nicht ihre Reihenfolge.
 
 10
-00:01:18,472 --> 00:01:25,808
-Jetzt das Wichtigste: die Übersetzung vom Text zum Tafelwerk. Höchstens k heißt X kleiner gleich k, das ist direkt F von k.
+00:01:33,831 --> 00:01:44,663
+In Aufgabe elf werden fünfzig Becher ausgegeben. Zwanzig Prozent werden nicht zurückgebracht. X zählt die nicht zurückgebrachten Becher. Also n gleich fünfzig und p gleich null Komma zwei.
 
 11
-00:01:26,508 --> 00:01:31,020
-Weniger als k heißt höchstens k minus eins, also F von k minus eins.
+00:01:45,363 --> 00:01:52,899
+Die Bernoulli Formel: Die Wahrscheinlichkeit für genau k Treffer ist n über k, mal p hoch k, mal eins minus p hoch n minus k.
 
 12
-00:01:31,720 --> 00:01:40,024
-Mindestens k heißt: eins minus höchstens k minus eins. Also eins minus F von k minus eins. Hier passieren die meisten Fehler!
+00:01:53,599 --> 00:02:01,191
+Der Binomialkoeffizient n über k zählt, wie viele Pfade genau k Treffer haben. Jeder dieser Pfade hat dieselbe Wahrscheinlichkeit.
 
 13
-00:01:40,724 --> 00:01:45,044
-Mehr als k heißt mindestens k plus eins, also eins minus F von k.
+00:02:01,891 --> 00:02:11,132
+Im Tafelwerk steht außerdem die kumulierte Verteilung F. F von n, p, k ist die Wahrscheinlichkeit für höchstens k Treffer, also die Summe von null bis k.
 
 14
-00:01:45,744 --> 00:01:56,008
-Zwischen a und b einschließlich: F von b minus F von a minus eins. Und genau k: B von k, oder F von k minus F von k minus eins.
+00:02:11,831 --> 00:02:17,871
+Der Erwartungswert ist n mal p, hier zehn. Im Diagramm siehst du: Die höchsten Balken liegen um zehn herum.
 
 15
-00:01:56,708 --> 00:02:04,940
-Jetzt Aufgabe elf Punkt eins. a: genau zehn Becher. B von fünfzig, null Komma zwei, zehn gleich null Komma eins drei neun acht zwei.
+00:02:18,572 --> 00:02:25,491
+Jetzt das Wichtigste: die Übersetzung vom Text zum Tafelwerk. Höchstens k heißt X kleiner gleich k, das ist direkt F von k.
 
 16
-00:02:05,640 --> 00:02:10,688
-b: höchstens acht. Direkt F von acht: null Komma drei null sieben drei drei.
+00:02:26,192 --> 00:02:30,704
+Weniger als k heißt höchstens k minus eins, also F von k minus eins.
 
 17
-00:02:11,388 --> 00:02:21,180
-c: mindestens zwölf. Eins minus F von elf, nicht von zwölf! Eins minus null Komma sieben eins null sechs sieben ergibt null Komma zwei acht neun drei drei.
+00:02:31,403 --> 00:02:39,500
+Mindestens k heißt: eins minus höchstens k minus eins. Also eins minus F von k minus eins. Hier passieren die meisten Fehler!
 
 18
-00:02:21,879 --> 00:02:30,799
-d: mehr als fünf und weniger als fünfzehn heißt sechs bis vierzehn. F von vierzehn minus F von fünf: null Komma acht neun eins zwei fünf.
+00:02:40,199 --> 00:02:44,503
+Mehr als k heißt mindestens k plus eins, also eins minus F von k.
 
 19
-00:02:31,500 --> 00:02:44,867
-e ist eine Falle: Mindestens achtzig Prozent werden zurückgebracht. Achtzig Prozent von fünfzig sind vierzig. Mindestens vierzig zurück heißt höchstens zehn nicht zurück. Also F von zehn gleich null Komma fünf acht drei fünf sechs.
+00:02:45,203 --> 00:02:55,339
+Zwischen a und b einschließlich: F von b minus F von a minus eins. Und genau k: B von k, oder F von k minus F von k minus eins.
 
 20
-00:02:45,568 --> 00:02:57,120
-f: Mehr als fünfundvierzig zurück heißt mindestens sechsundvierzig zurück, also höchstens vier nicht zurück. F von vier gleich null Komma null eins acht fünf null. Merke: zurück plus nicht zurück ergibt immer n.
+00:02:56,039 --> 00:03:04,271
+Jetzt Aufgabe elf Punkt eins. a: genau zehn Becher. B von fünfzig, null Komma zwei, zehn gleich null Komma eins drei neun acht zwei.
 
 21
-00:02:57,820 --> 00:03:08,468
-In elf Punkt zwei geht es rückwärts: vom Term zum Text. a: X kleiner acht heißt weniger als acht Becher werden nicht zurückgebracht. F von sieben gleich null Komma eins neun null vier eins.
+00:03:04,971 --> 00:03:09,827
+b: höchstens acht. Direkt F von acht: null Komma drei null sieben drei drei.
 
 22
-00:03:09,168 --> 00:03:21,144
-b: eins minus F von vierzehn heißt mehr als vierzehn nicht zurück. c: null Komma acht hoch fünfzig heißt, alle fünfzig Becher werden zurückgebracht. Das ist ungefähr null Komma null null null null eins.
+00:03:10,527 --> 00:03:20,335
+c: mindestens zwölf. Eins minus F von elf, nicht von zwölf! Eins minus null Komma sieben eins null sechs sieben ergibt null Komma zwei acht neun drei drei.
 
 23
-00:03:21,843 --> 00:03:28,835
-d: eins minus null Komma acht hoch fünfzig ist das Gegenereignis von alle zurück, also mindestens ein Becher wird nicht zurückgebracht.
+00:03:21,035 --> 00:03:30,083
+d: mehr als fünf und weniger als fünfzehn heißt sechs bis vierzehn. F von vierzehn minus F von fünf: null Komma acht neun eins zwei fünf.
 
 24
-00:03:29,536 --> 00:03:37,424
-e: Das ist die Bernoulli Formel für genau drei nicht zurückgebrachte Becher. f: F von zwölf minus F von neun heißt mindestens zehn und höchstens zwölf.
+00:03:30,783 --> 00:03:44,151
+e ist eine Falle: Mindestens achtzig Prozent werden zurückgebracht. Achtzig Prozent von fünfzig sind vierzig. Mindestens vierzig zurück heißt höchstens zehn nicht zurück. Also F von zehn gleich null Komma fünf acht drei fünf sechs.
 
 25
-00:03:38,123 --> 00:03:44,395
-g: genau zehn oder genau elf. h: eins minus B von null minus B von eins heißt mindestens zwei.
+00:03:44,851 --> 00:03:56,435
+f: Mehr als fünfundvierzig zurück heißt mindestens sechsundvierzig zurück, also höchstens vier nicht zurück. F von vier gleich null Komma null eins acht fünf null. Merke: zurück plus nicht zurück ergibt immer n.
 
 26
-00:03:45,096 --> 00:03:57,768
-i: mindestens zehn, also eins minus F von neun. Und j ist knifflig: eins minus F von zehn ist mindestens elf, dazu kommt genau zehn. Zusammen also wieder mindestens zehn, gleiches Ergebnis wie i.
+00:03:57,135 --> 00:04:07,959
+In elf Punkt zwei geht es rückwärts: vom Term zum Text. a: X kleiner acht heißt weniger als acht Becher werden nicht zurückgebracht. F von sieben gleich null Komma eins neun null vier eins.
 
 27
-00:03:58,468 --> 00:04:03,364
-Zusammenfassung: Immer erst in X kleiner gleich übersetzen, dann im Tafelwerk nachschlagen.
+00:04:08,659 --> 00:04:20,715
+b: eins minus F von vierzehn heißt mehr als vierzehn nicht zurück. c: null Komma acht hoch fünfzig heißt, alle fünfzig Becher werden zurückgebracht. Das ist ungefähr null Komma null null null null eins.
 
 28
-00:04:04,064 --> 00:04:07,168
-Mindestens k ist eins minus F von k minus eins.
+00:04:21,415 --> 00:04:28,647
+d: eins minus null Komma acht hoch fünfzig ist das Gegenereignis von alle zurück, also mindestens ein Becher wird nicht zurückgebracht.
 
 29
-00:04:07,868 --> 00:04:12,540
-Bei Formulierungen mit dem Gegenteil umformulieren: zurück plus nicht zurück ergibt n.
+00:04:29,347 --> 00:04:37,523
+e: Das ist die Bernoulli Formel für genau drei nicht zurückgebrachte Becher. f: F von zwölf minus F von neun heißt mindestens zehn und höchstens zwölf.
 
 30
-00:04:13,240 --> 00:04:19,439
+00:04:38,223 --> 00:04:44,703
+g: genau zehn oder genau elf. h: eins minus B von null minus B von eins heißt mindestens zwei.
+
+31
+00:04:45,403 --> 00:04:58,171
+i: mindestens zehn, also eins minus F von neun. Und j ist knifflig: eins minus F von zehn ist mindestens elf, dazu kommt genau zehn. Zusammen also wieder mindestens zehn, gleiches Ergebnis wie i.
+
+32
+00:04:58,871 --> 00:05:03,927
+Zusammenfassung: Immer erst in X kleiner gleich übersetzen, dann im Tafelwerk nachschlagen.
+
+33
+00:05:04,627 --> 00:05:07,763
+Mindestens k ist eins minus F von k minus eins.
+
+34
+00:05:08,463 --> 00:05:13,151
+Bei Formulierungen mit dem Gegenteil umformulieren: zurück plus nicht zurück ergibt n.
+
+35
+00:05:13,851 --> 00:05:20,243
 Und auf fünf Nachkommastellen runden. Im letzten Video klären wir, wann die Bernoulli Formel nicht direkt funktioniert.
