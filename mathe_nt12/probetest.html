@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Probetest Analysis & Stochastik</title>
-<meta name="claude:search" content="Interaktiver Probetest Mathematik für die 12. Klasse zu Analysis und Stochastik: Ableitungsgraphen, Randextrema, Steckbriefaufgaben, Optimierung, Baumdiagramm und Bernoulli-Kette. Man kreuzt an oder tippt kurze Zahlen ein und lässt den Test per Klick korrigieren, mit Punkten, Notenpunkten und Lösungsweg. Sieht aus wie ein Klausurbogen auf Karopapier mit roter Korrektur.">
+<meta name="claude:search" content="Interaktiver Probetest Mathematik für die 12. Klasse zu Analysis und Stochastik: Ableitungsgraphen, Randextrema, Steckbriefaufgaben, Optimierung, Baumdiagramm und Bernoulli-Kette. Man kreuzt an oder tippt kurze Zahlen ein kann nach jeder Aufgabe die Lösung aufdecken oder den ganzen Test per Klick korrigieren lassen, mit Punkten, Notenpunkten und Lösungsweg. Sieht aus wie ein Klausurbogen auf Karopapier mit roter Korrektur.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Kalam:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
@@ -65,16 +65,21 @@ table.tf{width:100%;border-collapse:collapse}
 .fig svg{position:absolute;inset:0;width:100%;height:100%}
 .fig text{font:13px Figtree,sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
 .mark{position:absolute;right:12px;top:10px;font:700 30px/1 Kalam,cursive;display:none}
-.done .mark{display:block}
+.done .mark,.gp .mark{display:block}
 .aufg.ok .mark{color:var(--grn)}
 .aufg.bad .mark,.aufg.half .mark{color:var(--red)}
-.done .aufg h3 small{margin-right:34px}
+.done .aufg h3 small,.gp h3 small{margin-right:34px}
 .loes{display:none;margin-top:12px;padding:10px 12px;border-left:3px solid var(--red);background:color-mix(in srgb,var(--red) 7%,transparent);font-size:15px}
-.done .loes{display:block}
+.done .loes,.gp .loes{display:block}
+.zeig{margin-top:12px;min-height:44px;font-size:15px;padding:0 16px;border-width:1.5px}
+.done .zeig,.gp .zeig{display:none}
 .loes .hand{font:700 17px Kalam,cursive;color:var(--red)}
-.done .r{box-shadow:inset 0 0 0 2px var(--grn)}
-.done .w{box-shadow:inset 0 0 0 2px var(--red)}
-.done input{pointer-events:none}
+.aufg.ok .loes{border-left-color:var(--grn);background:color-mix(in srgb,var(--grn) 8%,transparent)}
+.aufg.ok .loes .hand{color:var(--grn)}
+.done .r,.gp .r{box-shadow:inset 0 0 0 2px var(--grn)}
+.done .w,.gp .w{box-shadow:inset 0 0 0 2px var(--red)}
+.done input,.gp input{pointer-events:none}
+.gp .opt,.gp .seg label{cursor:default}
 .tf td.res{font:700 20px Kalam,cursive;width:28px;text-align:center}
 .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 button{font:600 16px Figtree,sans-serif;min-height:48px;padding:0 22px;border-radius:6px;cursor:pointer;border:2px solid var(--blue);background:var(--bg);color:var(--blue)}
@@ -102,7 +107,7 @@ button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
 <header class="kopf">
   <div>
     <h1>Probetest Analysis &amp; Stochastik</h1>
-    <p>Mathe NT12 · Ankreuzen oder kurze Zahl eintippen · Hilfsmittel: keine (bei Bernoulli reicht der Ansatz)</p>
+    <p>Mathe NT12 · Ankreuzen oder kurze Zahl eintippen · Lösung nach jeder Aufgabe oder am Ende · Hilfsmittel: keine (bei Bernoulli reicht der Ansatz)</p>
   </div>
   <div class="feld">
     <label for="name">Name</label><input id="name" autocomplete="off">
@@ -251,8 +256,8 @@ const A = [
 ];
 
 const KEY = "nt12-probetest-v1";
-let st = {ans:{}, name:"", datum:"", done:false};
-try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && s.ans) st = s; } catch (e) {}
+let st = {ans:{}, gp:{}, name:"", datum:"", done:false};
+try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && s.ans) st = Object.assign({gp:{}}, s); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
 window.claude?.hot?.snapshot?.(() => st);
 
@@ -291,7 +296,7 @@ function aufgHTML(q, i) {
   } else {
     body = `<div class="num"><label for="${id}">Antwort:</label><input id="${id}" inputmode="decimal" autocomplete="off" value="${esc(v ?? "")}"><small>${q.frac ? "Bruch (z. B. 3/7) oder Dezimalzahl" : "Zahl, Komma erlaubt"}</small></div>`;
   }
-  return `<div class="aufg" id="b${i}" data-i="${i}"><span class="mark"></span><h3><b>${i + 1}.</b> <small>${maxP(q)} ${maxP(q) > 1 ? "Punkte" : "Punkt"}</small></h3><p class="q">${q.q}</p>${q.fig ? `<div class="fig"><svg data-fig="${q.fig}" role="img" aria-label="Graph von f Strich"></svg></div>` : ""}${body}<div class="loes"></div></div>`;
+  return `<div class="aufg" id="b${i}" data-i="${i}"><span class="mark"></span><h3><b>${i + 1}.</b> <small>${maxP(q)} ${maxP(q) > 1 ? "Punkte" : "Punkt"}</small></h3><p class="q">${q.q}</p>${q.fig ? `<div class="fig"><svg data-fig="${q.fig}" role="img" aria-label="Graph von f Strich"></svg></div>` : ""}${body}<button type="button" class="zeig" data-i="${i}">Lösung zu Aufgabe ${i + 1} anzeigen</button><div class="loes"></div></div>`;
 }
 
 const test = document.getElementById("test");
@@ -323,7 +328,7 @@ function prog() {
 test.addEventListener("input", e => {
   if (st.done) return;
   const el = e.target, nm = el.name || el.id;
-  const box = el.closest(".aufg"); if (!box) return;
+  const box = el.closest(".aufg"); if (!box || st.gp[box.dataset.i]) return;
   const i = +box.dataset.i, q = A[i], id = "a" + i;
   if (q.t === "sc") st.ans[id] = +el.value;
   else if (q.t === "mc") st.ans[id] = [...box.querySelectorAll("input:checked")].map(x => +x.value);
@@ -340,12 +345,9 @@ function zahl(s) {
   return /^-?\d*\.?\d+$/.test(s) ? +s : NaN;
 }
 
-function korrigiere() {
-  st.done = true; save();
-  const app = document.getElementById("app"); app.classList.add("done");
-  const proT = {}; THEMEN.forEach(t => proT[t.id] = [0, 0]);
-  let summe = 0;
-  A.forEach((q, i) => {
+function pruefe(i) {
+  const q = A[i];
+  {
     const box = document.getElementById("b" + i), v = st.ans["a" + i], loes = box.querySelector(".loes");
     let p = 0, rText = "";
     if (q.t === "sc") {
@@ -371,14 +373,23 @@ function korrigiere() {
       const inp = box.querySelector("input"); inp.classList.toggle("r", !!p); inp.classList.toggle("w", !p);
       rText = `Richtig: ${String(+q.a.toFixed(4)).replace(".", ",")}`;
     }
-    summe += p; proT[q.th][0] += p; proT[q.th][1] += maxP(q);
     const mp = maxP(q);
     box.classList.remove("ok", "bad", "half");
     box.classList.add(p === mp ? "ok" : p === 0 ? "bad" : "half");
     box.querySelector(".mark").textContent = p === mp ? "✓" : (mp > 1 ? `${p}/${mp}` : "✗");
     loes.innerHTML = `<div class="hand">${p === mp ? "Richtig!" : esc(rText).replace(/&amp;/g, "&")}</div>${q.t === "num" && p !== mp ? "" : ""}<div>${q.exp}</div>`;
     if (p !== mp && (q.t === "sc" || q.t === "mc" || q.t === "tf")) loes.querySelector(".hand").innerHTML = rText;
-  });
+    renderM(loes);
+    return p;
+  }
+}
+
+function korrigiere() {
+  st.done = true; save();
+  const app = document.getElementById("app"); app.classList.add("done");
+  const proT = {}; THEMEN.forEach(t => proT[t.id] = [0, 0]);
+  let summe = 0;
+  A.forEach((q, i) => { const p = pruefe(i); summe += p; proT[q.th][0] += p; proT[q.th][1] += maxP(q); });
   const pr = summe / ges * 100;
   const NP = [[95,15],[90,14],[85,13],[80,12],[75,11],[70,10],[65,9],[60,8],[55,7],[50,6],[45,5],[40,4],[33,3],[27,2],[20,1],[0,0]];
   const np = NP.find(x => pr >= x[0])[1];
@@ -390,7 +401,7 @@ function korrigiere() {
       return `<div class="row"><span>${t.n}</span><div class="t"><i style="width:${r * 100}%;background:${r >= .75 ? "var(--grn)" : "var(--red)"}"></i></div><span class="v">${a} / ${b}</span></div>`; }).join("")}</div>
     <p class="tipp">${schwach.length ? "Wiederholen: " + schwach.map(t => `<b>${t.n.split(" · ")[1]}</b> (${t.hilfe})`).join(" · ") : "Alle Themen sitzen. Rechne zur Sicherheit den Originaltest noch einmal ohne Lösung."} Unter jeder Aufgabe steht jetzt der Lösungsweg.</p>`;
   document.getElementById("ptsKopf").textContent = `${summe} / ${ges} Punkte`;
-  renderM(document.getElementById("app"));
+  renderM(document.getElementById("erg"));
   document.getElementById("abgeben").textContent = "Korrigiert ✓";
   document.getElementById("abgeben").disabled = true;
 }
@@ -404,15 +415,23 @@ document.getElementById("abgeben").addEventListener("click", () => {
   korrigiere();
   document.getElementById("erg").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
 });
+test.addEventListener("click", e => {
+  const b = e.target.closest(".zeig"); if (!b || st.done) return;
+  const i = +b.dataset.i;
+  st.gp[i] = true; save();
+  document.getElementById("b" + i).classList.add("gp");
+  pruefe(i);
+});
 document.getElementById("reset").addEventListener("click", () => {
   const b = document.getElementById("reset");
   if (b.dataset.warn !== "1") { b.dataset.warn = "1"; b.textContent = "Wirklich alles löschen?"; return; }
-  st = {ans:{}, name:st.name, datum:st.datum, done:false}; save(); location.hash = ""; location.reload();
+  st = {ans:{}, gp:{}, name:st.name, datum:st.datum, done:false}; save(); location.hash = ""; location.reload();
 });
 
 renderM(test);
 prog();
 if (st.done) korrigiere();
+else Object.keys(st.gp).forEach(i => { const b = document.getElementById("b" + i); if (b) { b.classList.add("gp"); pruefe(+i); } });
 }
 </script>
 </body>
