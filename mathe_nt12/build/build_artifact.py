@@ -89,7 +89,7 @@ nav.scroll a {{ flex: none; text-decoration: none; color: var(--f); border: 1px 
 <p>7 Erklärvideos zu allen Themen der Gemischten Übung, darunter der komplette Lernzettel mit Rezepten, Fallen und allen Lösungen.</p></header>
 <div class="wrap">
 <h2>Erklärvideos</h2>
-<p class="hinweis">Die Videos haben eine computergenerierte Stimme; Untertitel sind eingeschaltet (über das Menü im Player abschaltbar). Reihenfolge = Reihenfolge im Test.</p>
+<p class="hinweis">Sprecher: männliche Computerstimme (Thorsten, neuronal). Untertitel sind eingeschaltet (über das Menü im Player abschaltbar). Reihenfolge = Reihenfolge im Test.</p>
 <div class="vgrid">
 {"".join(cards)}
 </div>

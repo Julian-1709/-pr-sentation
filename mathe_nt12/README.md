@@ -22,6 +22,6 @@ Alles zur „Gemischten Übung Analysis & Stochastik“:
 cd build && npm install katex@0.16
 python3 graphs.py                         # Grafiken
 node pdf.js lernzettel.html ../Lernzettel_Analysis_Stochastik.pdf
-python3 render_videos.py                  # Videos (braucht espeak-ng + mbrola-de7, ffmpeg, Playwright)
+python3 render_videos.py                  # Videos (Stimme: Piper „Thorsten“ in build/voices, CC0; braucht piper-tts, ffmpeg, Playwright)
 python3 build_artifact.py                 # Web-Version
 ```

@@ -9,8 +9,8 @@ from videos_inhalt import VIDEOS
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUTDIR = os.path.join(HERE, "..", "videos")
 WORK = os.environ.get("VIDEO_WORK", "/tmp/claude-0/s/511485605580/scratchpad/videowork")
-VOICE = os.environ.get("VOICE", "mb-de7")
-SPEED = os.environ.get("SPEED", "165")
+PIPER_MODEL = os.environ.get("PIPER_MODEL", os.path.join(HERE, "voices", "de-thorsten-low.onnx"))
+LENGTH = float(os.environ.get("LENGTH", "1.05"))  # >1 = langsamer, deutlicher
 PAUSE = 0.7  # Sekunden Stille nach jedem Schritt
 
 BUCHSTABEN = {"b": "be", "c": "ze", "d": "de", "f": "eff", "g": "ge", "h": "ha", "k": "ka",
@@ -28,9 +28,32 @@ def sprechtext(t):
     return t
 
 
+_VOICE = None
+
+
+def _piper():
+    """Laedt die maennliche neuronale Stimme (Piper, Thorsten) einmalig."""
+    global _VOICE
+    if _VOICE is None:
+        import unicodedata
+        import piper_tts.phonemize_espeak as pe
+        from piper_tts import PiperVoice
+        # Die Thorsten-Stimme kennt nur das zusammengesetzte "ç" (ich-Laut); Piper zerlegt es sonst
+        # per NFD in c + Cedille und der ch-Laut ginge verloren.
+        class _U:
+            @staticmethod
+            def normalize(form, s):
+                return unicodedata.normalize("NFC", s)
+        pe.unicodedata = _U
+        _VOICE = PiperVoice.load(PIPER_MODEL)
+    return _VOICE
+
+
 def tts(text, out):
-    subprocess.run(["espeak-ng", "-v", VOICE, "-s", SPEED, "-w", out, sprechtext(text)], check=True,
-                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    from piper_tts import SynthesisConfig
+    cfg = SynthesisConfig(length_scale=LENGTH, noise_scale=0.5, noise_w_scale=0.6, sentence_silence=0.28)
+    with wave.open(out, "wb") as w:
+        _piper().synthesize_wav(sprechtext(text), w, syn_config=cfg)
     with wave.open(out) as w:
         return w.getnframes() / w.getframerate()
 
