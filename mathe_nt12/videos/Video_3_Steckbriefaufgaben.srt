@@ -1,119 +1,151 @@
 1
-00:00:00,000 --> 00:00:11,848
-Hallo! Video 3 von 7. In diesem Video geht es um das Thema: Steckbriefaufgaben und Sachzusammenhang. Wir lösen dabei Schritt für Schritt die Aufgaben 4, 5 und 6 aus der gemischten Übung.
+00:00:00,000 --> 00:00:16,704
+Hallo! Video 3 von 7. In diesem Video geht es um das Thema: Steckbriefaufgaben und Sachzusammenhang. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgaben 4, 5 und 6 aus der gemischten Übung.
 
 2
-00:00:13,048 --> 00:00:22,064
-Bei einer Steckbriefaufgabe kennst du Eigenschaften eines Graphen, zum Beispiel Punkte, Extrempunkte oder Wendepunkte. Gesucht ist der Funktionsterm.
+00:00:17,903 --> 00:00:32,975
+Bevor wir rechnen, die Idee dahinter. Ein Funktionsterm wie a x Quadrat plus b x plus c hat Unbekannte, nämlich die Zahlen a, b und c. Jede Information über den Graphen, zum Beispiel ein Punkt, liefert eine Gleichung für diese Unbekannten.
 
 3
-00:00:22,763 --> 00:00:33,003
-Zuerst brauchst du den allgemeinen Ansatz. Für Grad drei: a x hoch drei plus b x Quadrat plus c x plus d. Das sind vier Unbekannte, also brauchst du vier Bedingungen.
+00:00:33,676 --> 00:00:40,980
+Um drei Unbekannte eindeutig zu bestimmen, braucht man drei Gleichungen. Diese bilden ein lineares Gleichungssystem, das wir dann lösen.
 
 4
-00:00:33,704 --> 00:00:46,295
-Ist der Graph achsensymmetrisch zur y Achse, kommen nur gerade Potenzen vor. Bei Grad vier also a x hoch vier plus b x Quadrat plus c. Punktsymmetrisch zum Ursprung heißt: nur ungerade Potenzen.
+00:00:41,679 --> 00:00:52,647
+Zum Lösen eliminierst du nacheinander Variablen. Entweder du löst eine Gleichung nach einer Variable auf und setzt sie ein, oder du addierst oder subtrahierst Gleichungen so, dass eine Variable wegfällt.
 
 5
-00:00:46,996 --> 00:00:57,644
-Schreib immer zuerst die Ableitungen allgemein auf. Bei Grad drei: f Strich gleich drei a x Quadrat plus zwei b x plus c, und f zwei Strich gleich sechs a x plus zwei b.
+00:00:53,347 --> 00:01:00,555
+Ein einfaches Beispiel. Gesucht ist eine Parabel mit dem Scheitel eins, zwei, die durch den Punkt null, drei geht.
 
 6
-00:00:58,344 --> 00:01:04,111
-Jetzt übersetzen wir Text in Gleichungen. Ein Punkt auf dem Graphen bedeutet: f von x null gleich y null.
+00:01:01,256 --> 00:01:09,456
+Der Ansatz für eine Parabel ist a x Quadrat plus b x plus c. Die Ableitung schreiben wir gleich dazu: zwei a x plus b.
 
 7
-00:01:04,811 --> 00:01:09,947
-Ein Extrempunkt liefert zwei Gleichungen: den Punkt selbst, und dass die Steigung dort null ist.
+00:01:10,156 --> 00:01:24,980
+Jetzt übersetzen. Der Punkt null, drei liefert c gleich drei. Der Scheitel liefert zwei Gleichungen: f von eins gleich zwei, also a plus b plus c gleich zwei. Und weil der Scheitel ein Extrempunkt ist, ist dort die Steigung null: zwei a plus b gleich null.
 
 8
-00:01:10,647 --> 00:01:15,384
-Ein Wendepunkt liefert ebenfalls zwei Gleichungen: den Punkt, und f zwei Strich gleich null.
+00:01:25,680 --> 00:01:38,880
+Mit c gleich drei wird die zweite Gleichung zu a plus b gleich minus eins. Ziehen wir diese Gleichung von zwei a plus b gleich null ab, fällt b weg und es bleibt a gleich eins. Eingesetzt ergibt sich b gleich minus zwei.
 
 9
-00:01:16,084 --> 00:01:20,371
-Eine Wendetangente mit Steigung m bedeutet: f Strich an der Wendestelle ist m.
+00:01:39,580 --> 00:01:53,636
+Die Lösung lautet f von x gleich x Quadrat minus zwei x plus drei. Mach immer die Probe: f von eins ist zwei, und f Strich von eins ist null. Passt. Genauso funktionieren auch die Aufgaben im Test, nur mit mehr Unbekannten.
 
 10
-00:01:21,072 --> 00:01:28,024
-Ein Terrassenpunkt liefert sogar drei Gleichungen. Und wenn der Graph die x Achse berührt, ist dort sowohl f als auch f Strich null.
+00:01:54,336 --> 00:02:02,984
+Bei einer Steckbriefaufgabe kennst du Eigenschaften eines Graphen, zum Beispiel Punkte, Extrempunkte oder Wendepunkte. Gesucht ist der Funktionsterm.
 
 11
-00:01:28,724 --> 00:01:35,243
-Aufgabe vier. Der Wendepunkt eins, zwei liefert f von eins gleich zwei und f zwei Strich von eins gleich null.
+00:02:03,684 --> 00:02:14,004
+Zuerst brauchst du den allgemeinen Ansatz. Für Grad drei: a x hoch drei plus b x Quadrat plus c x plus d. Das sind vier Unbekannte, also brauchst du vier Bedingungen.
 
 12
-00:01:35,944 --> 00:01:45,040
-Die Wendetangente hat die Steigung minus drei, also f Strich von eins gleich minus drei. Und der Punkt minus eins, sechs liefert f von minus eins gleich sechs.
+00:02:14,704 --> 00:02:27,504
+Ist der Graph achsensymmetrisch zur y Achse, kommen nur gerade Potenzen vor. Bei Grad vier also a x hoch vier plus b x Quadrat plus c. Punktsymmetrisch zum Ursprung heißt: nur ungerade Potenzen.
 
 13
-00:01:45,740 --> 00:02:07,420
-Jetzt setzen wir ein. Eins: a plus b plus c plus d gleich zwei. Zwei: sechs a plus zwei b gleich null. Drei: drei a plus zwei b plus c gleich minus drei. Vier: minus a plus b minus c plus d gleich sechs. Achtung bei minus eins: Ungerade Potenzen werden negativ. Fertig, lösen war nicht verlangt.
+00:02:28,204 --> 00:02:38,836
+Schreib immer zuerst die Ableitungen allgemein auf. Bei Grad drei: f Strich gleich drei a x Quadrat plus zwei b x plus c, und f zwei Strich gleich sechs a x plus zwei b.
 
 14
-00:02:08,120 --> 00:02:19,912
-Aufgabe fünf. Der Graph ist achsensymmetrisch, also k von x gleich a x hoch vier plus b x Quadrat plus c. Die Ableitung ist vier a x hoch drei plus zwei b x.
+00:02:39,536 --> 00:02:45,256
+Jetzt übersetzen wir Text in Gleichungen. Ein Punkt auf dem Graphen bedeutet: f von x null gleich y null.
 
 15
-00:02:20,611 --> 00:02:36,003
-Bedingungen: Der Schnittpunkt mit der y Achse gibt c gleich eins. Der Tiefpunkt zwei, minus drei gibt sechzehn a plus vier b plus c gleich minus drei, und die waagrechte Tangente dort gibt zweiunddreißig a plus vier b gleich null. Wegen der Symmetrie reichen drei Bedingungen.
+00:02:45,955 --> 00:02:51,012
+Ein Extrempunkt liefert zwei Gleichungen: den Punkt selbst, und dass die Steigung dort null ist.
 
 16
-00:02:36,704 --> 00:02:50,111
-Wir setzen c gleich eins ein: sechzehn a plus vier b gleich minus vier. Ziehen wir diese Gleichung von Gleichung drei ab, fällt b weg: sechzehn a gleich vier, also a gleich ein Viertel. Eingesetzt ergibt sich b gleich minus zwei.
+00:02:51,711 --> 00:02:56,575
+Ein Wendepunkt liefert ebenfalls zwei Gleichungen: den Punkt, und f zwei Strich gleich null.
 
 17
-00:02:50,812 --> 00:03:02,060
-Also ist k von x gleich ein Viertel x hoch vier minus zwei x Quadrat plus eins. Zur Probe: k zwei Strich von zwei ist acht, also größer null. Es ist wirklich ein Tiefpunkt.
+00:02:57,275 --> 00:03:01,531
+Eine Wendetangente mit Steigung m bedeutet: f Strich an der Wendestelle ist m.
 
 18
-00:03:02,760 --> 00:03:16,840
-Aufgabe sechs: ein Flowtrail im Bikepark. x ist die waagrechte Entfernung in Einheiten von zehn Metern, h die Höhe in Metern. h von null gleich acht heißt: Der Start liegt acht Meter über dem Ziel. h Strich von eins gleich null heißt: Nach zehn Metern verläuft der Trail waagrecht, dort ist die Kuppe.
+00:03:02,231 --> 00:03:09,343
+Ein Terrassenpunkt liefert sogar drei Gleichungen. Und wenn der Graph die x Achse berührt, ist dort sowohl f als auch f Strich null.
 
 19
-00:03:17,540 --> 00:03:29,644
-h von drei gleich fünf Komma sieben fünf: Nach dreißig Metern ist der Trail fünf Komma sieben fünf Meter hoch. h zwei Strich von drei gleich null: Dort ändert sich die Krümmung, die Kuppe geht in die Senke über. Das ist ein Wendepunkt.
+00:03:10,043 --> 00:03:16,707
+Aufgabe vier. Der Wendepunkt eins, zwei liefert f von eins gleich zwei und f zwei Strich von eins gleich null.
 
 20
-00:03:30,344 --> 00:03:43,264
-Das Gleichungssystem: d gleich acht. Drei a plus zwei b plus c gleich null. Siebenundzwanzig a plus neun b plus drei c plus d gleich fünf Komma sieben fünf. Und achtzehn a plus zwei b gleich null.
+00:03:17,407 --> 00:03:26,583
+Die Wendetangente hat die Steigung minus drei, also f Strich von eins gleich minus drei. Und der Punkt minus eins, sechs liefert f von minus eins gleich sechs.
 
 21
-00:03:43,964 --> 00:03:56,012
-Aus Gleichung vier folgt b gleich minus neun a. In Gleichung zwei eingesetzt: c gleich fünfzehn a. Alles in Gleichung drei: minus neun a gleich minus zwei Komma zwei fünf, also a gleich ein Viertel.
+00:03:27,283 --> 00:03:48,323
+Jetzt setzen wir ein. Eins: a plus b plus c plus d gleich zwei. Zwei: sechs a plus zwei b gleich null. Drei: drei a plus zwei b plus c gleich minus drei. Vier: minus a plus b minus c plus d gleich sechs. Achtung bei minus eins: Ungerade Potenzen werden negativ. Fertig, lösen war nicht verlangt.
 
 22
-00:03:56,712 --> 00:04:03,704
-Damit ist h von x gleich ein Viertel x hoch drei minus neun Viertel x Quadrat plus fünfzehn Viertel x plus acht.
+00:03:49,024 --> 00:04:00,656
+Aufgabe fünf. Der Graph ist achsensymmetrisch, also k von x gleich a x hoch vier plus b x Quadrat plus c. Die Ableitung ist vier a x hoch drei plus zwei b x.
 
 23
-00:04:04,404 --> 00:04:16,764
-Ableiten und Faktorisieren: h Strich gleich drei Viertel mal x minus eins mal x minus fünf. Bei eins liegt der Hochpunkt mit neun Komma sieben fünf Metern, bei fünf der Tiefpunkt mit eins Komma sieben fünf Metern.
+00:04:01,355 --> 00:04:17,451
+Bedingungen: Der Schnittpunkt mit der y Achse gibt c gleich eins. Der Tiefpunkt zwei, minus drei gibt sechzehn a plus vier b plus c gleich minus drei, und die waagrechte Tangente dort gibt zweiunddreißig a plus vier b gleich null. Wegen der Symmetrie reichen drei Bedingungen.
 
 24
-00:04:17,463 --> 00:04:33,519
-Die Ränder: Am Start acht Meter, danach steigt der Trail, also ein Randtiefpunkt. Am Ende drei Komma fünf Meter, der Trail steigt zum Rand hin, also ein Randhochpunkt. Die Wertemenge ist von eins Komma sieben fünf bis neun Komma sieben fünf. Der Trail liegt immer zwischen diesen Höhen.
+00:04:18,151 --> 00:04:31,863
+Wir setzen c gleich eins ein: sechzehn a plus vier b gleich minus vier. Ziehen wir diese Gleichung von Gleichung drei ab, fällt b weg: sechzehn a gleich vier, also a gleich ein Viertel. Eingesetzt ergibt sich b gleich minus zwei.
 
 25
-00:04:34,220 --> 00:04:48,004
-Das größte Gefälle liegt am Wendepunkt bei drei. h Strich von drei ist minus drei. Das heißt drei Meter Höhenverlust auf zehn Meter, also dreißig Prozent. Das ist weniger als fünfunddreißig Prozent. Die Vorgabe ist eingehalten.
+00:04:32,563 --> 00:04:43,699
+Also ist k von x gleich ein Viertel x hoch vier minus zwei x Quadrat plus eins. Zur Probe: k zwei Strich von zwei ist acht, also größer null. Es ist wirklich ein Tiefpunkt.
 
 26
-00:04:48,704 --> 00:05:02,055
-Die mittlere Änderungsrate zwischen Kuppe und Senke ist die Differenz der Höhen geteilt durch die Differenz der x Werte: minus acht durch vier, also minus zwei. Im Mittel fällt der Trail also zwanzig Prozent, weniger als an der steilsten Stelle.
+00:04:44,399 --> 00:04:58,560
+Aufgabe sechs: ein Flowtrail im Bikepark. x ist die waagrechte Entfernung in Einheiten von zehn Metern, h die Höhe in Metern. h von null gleich acht heißt: Der Start liegt acht Meter über dem Ziel. h Strich von eins gleich null heißt: Nach zehn Metern verläuft der Trail waagrecht, dort ist die Kuppe.
 
 27
-00:05:02,756 --> 00:05:07,100
-Zusammenfassung. Erst den Ansatz und die Ableitungen allgemein aufschreiben.
+00:04:59,259 --> 00:05:11,171
+h von drei gleich fünf Komma sieben fünf: Nach dreißig Metern ist der Trail fünf Komma sieben fünf Meter hoch. h zwei Strich von drei gleich null: Dort ändert sich die Krümmung, die Kuppe geht in die Senke über. Das ist ein Wendepunkt.
 
 28
-00:05:07,800 --> 00:05:11,432
-Extrempunkte und Wendepunkte liefern jeweils zwei Gleichungen.
+00:05:11,872 --> 00:05:25,128
+Das Gleichungssystem: d gleich acht. Drei a plus zwei b plus c gleich null. Siebenundzwanzig a plus neun b plus drei c plus d gleich fünf Komma sieben fünf. Und achtzehn a plus zwei b gleich null.
 
 29
-00:05:12,132 --> 00:05:16,675
-Beim Lösen mit den einfachen Gleichungen anfangen, einsetzen, und am Ende eine Probe machen.
+00:05:25,828 --> 00:05:37,748
+Aus Gleichung vier folgt b gleich minus neun a. In Gleichung zwei eingesetzt: c gleich fünfzehn a. Alles in Gleichung drei: minus neun a gleich minus zwei Komma zwei fünf, also a gleich ein Viertel.
 
 30
-00:05:17,375 --> 00:05:27,175
+00:05:38,448 --> 00:05:45,488
+Damit ist h von x gleich ein Viertel x hoch drei minus neun Viertel x Quadrat plus fünfzehn Viertel x plus acht.
+
+31
+00:05:46,188 --> 00:05:58,148
+Ableiten und Faktorisieren: h Strich gleich drei Viertel mal x minus eins mal x minus fünf. Bei eins liegt der Hochpunkt mit neun Komma sieben fünf Metern, bei fünf der Tiefpunkt mit eins Komma sieben fünf Metern.
+
+32
+00:05:58,848 --> 00:06:14,728
+Die Ränder: Am Start acht Meter, danach steigt der Trail, also ein Randtiefpunkt. Am Ende drei Komma fünf Meter, der Trail steigt zum Rand hin, also ein Randhochpunkt. Die Wertemenge ist von eins Komma sieben fünf bis neun Komma sieben fünf. Der Trail liegt immer zwischen diesen Höhen.
+
+33
+00:06:15,428 --> 00:06:29,212
+Das größte Gefälle liegt am Wendepunkt bei drei. h Strich von drei ist minus drei. Das heißt drei Meter Höhenverlust auf zehn Meter, also dreißig Prozent. Das ist weniger als fünfunddreißig Prozent. Die Vorgabe ist eingehalten.
+
+34
+00:06:29,912 --> 00:06:43,552
+Die mittlere Änderungsrate zwischen Kuppe und Senke ist die Differenz der Höhen geteilt durch die Differenz der x Werte: minus acht durch vier, also minus zwei. Im Mittel fällt der Trail also zwanzig Prozent, weniger als an der steilsten Stelle.
+
+35
+00:06:44,252 --> 00:06:48,500
+Zusammenfassung. Erst den Ansatz und die Ableitungen allgemein aufschreiben.
+
+36
+00:06:49,199 --> 00:06:52,735
+Extrempunkte und Wendepunkte liefern jeweils zwei Gleichungen.
+
+37
+00:06:53,435 --> 00:06:58,235
+Beim Lösen mit den einfachen Gleichungen anfangen, einsetzen, und am Ende eine Probe machen.
+
+38
+00:06:58,935 --> 00:07:08,512
 Und im Sachzusammenhang: h Strich ist die Steigung, der Wendepunkt ist die steilste Stelle, und die mittlere Änderungsrate ist die durchschnittliche Steigung. Im nächsten Video: Optimierung.
