@@ -1,147 +1,199 @@
 1
-00:00:00,000 --> 00:00:12,327
-Hallo! Video 1 von 7. In diesem Video geht es um das Thema: Zusammenhang der Graphen von f, f Strich und f zwei Strich. Wir lösen dabei Schritt für Schritt die Aufgaben 1 und 2 aus der gemischten Übung.
+00:00:00,000 --> 00:00:17,120
+Hallo! Video 1 von 7. In diesem Video geht es um das Thema: Zusammenhang der Graphen von f, f Strich und f zwei Strich. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgaben 1 und 2 aus der gemischten Übung.
 
 2
-00:00:13,527 --> 00:00:20,711
-Die wichtigste Idee zuerst. f Strich von x gibt an, wie steil der Graph von f an der Stelle x ist. f Strich ist also die Steigung von f.
+00:00:18,320 --> 00:00:31,472
+Bevor wir die Testaufgaben lösen, klären wir, was eine Ableitung überhaupt ist. Stell dir den Graphen als Wanderweg vor, den du von links nach rechts entlanggehst. Die Ableitung f Strich an einer Stelle sagt dir, wie steil der Weg genau dort ist.
 
 3
-00:00:21,411 --> 00:00:26,931
-Und f zwei Strich ist die Steigung von f Strich. f zwei Strich verrät uns, wie der Graph von f gekrümmt ist.
+00:00:32,171 --> 00:00:43,628
+Eine Kurve hat ja keine feste Steigung wie eine Gerade. Deshalb legt man an den Punkt eine Tangente, also eine Gerade, die den Graphen dort nur berührt. Die Steigung dieser Tangente ist die Ableitung an dieser Stelle.
 
 4
-00:00:27,631 --> 00:00:35,079
-Bei jeder Ableitung sinkt der Grad um eins. Aus einer Funktion vierten Grades wird eine Funktion dritten Grades, und daraus eine Parabel.
+00:00:44,327 --> 00:00:56,607
+Daraus folgt alles Weitere. Ist f Strich positiv, geht es bergauf, der Graph steigt. Ist f Strich negativ, geht es bergab, der Graph fällt. Und ist f Strich gleich null, ist der Weg dort genau waagrecht.
 
 5
-00:00:35,780 --> 00:00:47,787
-Rechts siehst du die drei Graphen aus Aufgabe eins untereinander. Oben f, in der Mitte f Strich, unten f zwei Strich. Wo f Strich oberhalb der x Achse liegt, steigt f. Wo f Strich unterhalb liegt, fällt f.
+00:00:57,307 --> 00:01:15,667
+Ein einfaches Beispiel: f von x gleich x Quadrat, die Normalparabel. Die Ableitung ist zwei x. Bei minus eins ist die Steigung minus zwei, die Parabel fällt. Bei null ist die Steigung null, das ist der Scheitel. Bei eins ist die Steigung zwei, die Parabel steigt. Genau so sieht die Parabel auch aus.
 
 6
-00:00:48,487 --> 00:00:55,519
-Hat f Strich eine Nullstelle mit Vorzeichenwechsel von minus nach plus, dann hat f dort einen Tiefpunkt. Genau das passiert hier bei x gleich null.
+00:01:16,367 --> 00:01:30,031
+Jetzt zur Krümmung. Stell dir vor, du fährst mit dem Fahrrad von links nach rechts auf dem Graphen. Musst du den Lenker nach links drehen, ist der Graph linksgekrümmt. Das sieht aus wie eine nach oben offene Schale. Dort ist f zwei Strich größer als null.
 
 7
-00:00:56,219 --> 00:00:59,851
-Wechselt das Vorzeichen von plus nach minus, dann ist es ein Hochpunkt.
+00:01:30,731 --> 00:01:37,396
+Musst du nach rechts lenken, ist der Graph rechtsgekrümmt, wie ein umgedrehter Hügel. Dort ist f zwei Strich kleiner als null.
 
 8
-00:01:00,551 --> 00:01:13,463
-Berührt der Graph von f Strich die x Achse nur, ohne Vorzeichenwechsel, dann ist das eine doppelte Nullstelle. f hat dort einen Terrassenpunkt. Das heißt: waagrechte Tangente, aber kein Extrempunkt. Das ist hier bei x gleich drei der Fall.
+00:01:38,096 --> 00:01:50,335
+Warum gehört das zur zweiten Ableitung? Auf einer Linkskurve wird die Steigung von links nach rechts immer größer. f Strich steigt also. Und dass f Strich steigt, erkennt man an der Ableitung von f Strich, also an f zwei Strich.
 
 9
-00:01:14,164 --> 00:01:25,188
-Ganz wichtig: Die Extrempunkte von f Strich sind die Wendepunkte von f. Der Hochpunkt von f Strich bei x gleich eins ist also ein Wendepunkt von f und kein Hochpunkt. Hier passieren die meisten Fehler.
+00:01:51,036 --> 00:02:03,371
+Wo die Linkskurve in eine Rechtskurve übergeht, oder umgekehrt, liegt ein Wendepunkt. Genau dort ist der Graph am steilsten, die Steigung ist also extremal. Deshalb gilt: Wendepunkte von f sind Extrempunkte von f Strich.
 
 10
-00:01:25,888 --> 00:01:35,088
-Für die Krümmung gilt: Wo f Strich steigt, ist f linksgekrümmt. Wo f Strich fällt, ist f rechtsgekrümmt. Merke: Alles rutscht bei jeder Ableitung eine Stufe weiter.
+00:02:04,072 --> 00:02:14,599
+Zum Schluss der Erklärung die besonderen Punkte. Ganz oben auf einem Hügel oder ganz unten in einem Tal geht es weder bergauf noch bergab. Die Tangente ist waagrecht, also ist f Strich dort null.
 
 11
-00:01:35,788 --> 00:01:53,884
-Jetzt lösen wir Aufgabe eins. Links von null ist f Strich negativ. Also fällt f im Intervall von minus unendlich bis null. Rechts von null ist f Strich größer oder gleich null, also steigt f ab null. Achtung: Der Terrassenpunkt bei drei unterbricht die Monotonie nicht, weil f Strich dort nur an einer einzigen Stelle null ist.
+00:02:15,300 --> 00:02:21,860
+Bei einem Hochpunkt geht es erst bergauf und danach bergab. f Strich wechselt also das Vorzeichen von plus nach minus.
 
 12
-00:01:54,584 --> 00:02:04,768
-f Strich steigt bis eins, fällt von eins bis drei und steigt danach wieder. Also ist f linksgekrümmt bis eins, rechtsgekrümmt zwischen eins und drei, und ab drei wieder linksgekrümmt.
+00:02:22,560 --> 00:02:28,671
+Bei einem Tiefpunkt ist es genau umgekehrt: erst bergab, dann bergauf. f Strich wechselt von minus nach plus.
 
 13
-00:02:05,468 --> 00:02:17,948
-Waagrechte Tangenten gibt es an den Nullstellen von f Strich. Bei null ein Tiefpunkt, weil das Vorzeichen von minus nach plus wechselt. Bei drei ein Terrassenpunkt, weil es eine doppelte Nullstelle ohne Vorzeichenwechsel ist.
+00:02:29,372 --> 00:02:39,092
+Und dann gibt es noch den Terrassenpunkt, wie bei x hoch drei. Dort ist der Graph kurz waagrecht, geht aber danach in dieselbe Richtung weiter. f Strich ist null, wechselt aber nicht das Vorzeichen.
 
 14
-00:02:18,647 --> 00:02:26,000
-Die Wendestellen von f sind die Extremstellen von f Strich, also eins und drei. Ein Terrassenpunkt ist übrigens immer auch ein Wendepunkt.
+00:02:39,792 --> 00:02:55,295
+Deshalb merke dir: f Strich gleich null allein reicht nicht für einen Extrempunkt. Du musst immer prüfen, ob ein Vorzeichenwechsel vorliegt, oder die zweite Ableitung verwenden. Mit diesem Wissen schauen wir uns jetzt an, wie man die Graphen von f, f Strich und f zwei Strich ineinander übersetzt.
 
 15
-00:02:26,699 --> 00:02:35,084
-Aufgabe eins Punkt drei. a: Hat f einen Hochpunkt? Falsch. Dafür bräuchte f Strich einen Vorzeichenwechsel von plus nach minus, den gibt es nicht.
+00:02:55,996 --> 00:03:03,164
+Die wichtigste Idee zuerst. f Strich von x gibt an, wie steil der Graph von f an der Stelle x ist. f Strich ist also die Steigung von f.
 
 16
-00:02:35,783 --> 00:02:49,584
-b ist eine typische Falle. Aus f Strich kennt man f nur bis auf eine Konstante. Man kann den Graphen von f beliebig nach oben oder unten verschieben, die Steigungen bleiben gleich. Ein einzelner Funktionswert ist deshalb nicht entscheidbar.
+00:03:03,864 --> 00:03:09,496
+Und f zwei Strich ist die Steigung von f Strich. f zwei Strich verrät uns, wie der Graph von f gekrümmt ist.
 
 17
-00:02:50,283 --> 00:02:57,699
-Ein Vergleich dagegen geht. Zwischen null und drei steigt f streng monoton. Also ist f von drei größer als f von null. Wahr.
+00:03:10,195 --> 00:03:17,515
+Bei jeder Ableitung sinkt der Grad um eins. Aus einer Funktion vierten Grades wird eine Funktion dritten Grades, und daraus eine Parabel.
 
 18
-00:02:58,399 --> 00:03:04,479
-d: Zwischen eins und drei fällt f Strich. Also ist f dort rechtsgekrümmt. Die Aussage ist falsch.
+00:03:18,216 --> 00:03:30,176
+Rechts siehst du die drei Graphen aus Aufgabe eins untereinander. Oben f, in der Mitte f Strich, unten f zwei Strich. Wo f Strich oberhalb der x Achse liegt, steigt f. Wo f Strich unterhalb liegt, fällt f.
 
 19
-00:03:05,179 --> 00:03:14,187
-e: Bei x gleich eins hat f Strich einen Hochpunkt oberhalb der x Achse, f Strich von eins ist zwei. Dort steigt f am stärksten in der Umgebung. Wahr.
+00:03:30,876 --> 00:03:38,051
+Hat f Strich eine Nullstelle mit Vorzeichenwechsel von minus nach plus, dann hat f dort einen Tiefpunkt. Genau das passiert hier bei x gleich null.
 
 20
-00:03:14,887 --> 00:03:24,687
-f: Global stärkste Zunahme? Falsch. Für x gegen unendlich geht f Strich gegen unendlich. Die Steigung wird also beliebig groß, es gibt keinen größten Wert.
+00:03:38,752 --> 00:03:42,560
+Wechselt das Vorzeichen von plus nach minus, dann ist es ein Hochpunkt.
 
 21
-00:03:25,387 --> 00:03:38,699
-g: Die Wertemenge ist nicht ganz R. f hat Grad vier mit positivem Leitkoeffizienten. Der Graph geht links und rechts nach oben, der tiefste Wert ist der Tiefpunkt bei null. Also ist die Wertemenge von y T bis unendlich.
+00:03:43,260 --> 00:03:55,628
+Berührt der Graph von f Strich die x Achse nur, ohne Vorzeichenwechsel, dann ist das eine doppelte Nullstelle. f hat dort einen Terrassenpunkt. Das heißt: waagrechte Tangente, aber kein Extrempunkt. Das ist hier bei x gleich drei der Fall.
 
 22
-00:03:39,399 --> 00:03:52,543
-Zum Skizzieren von f zwei Strich: Die Extremstellen von f Strich, also eins und drei, sind die Nullstellen von f zwei Strich. Weil f Strich zuerst steigt, dann fällt, dann steigt, ist f zwei Strich eine nach oben geöffnete Parabel.
+00:03:56,328 --> 00:04:07,672
+Ganz wichtig: Die Extrempunkte von f Strich sind die Wendepunkte von f. Der Hochpunkt von f Strich bei x gleich eins ist also ein Wendepunkt von f und kein Hochpunkt. Hier passieren die meisten Fehler.
 
 23
-00:03:53,243 --> 00:04:03,259
-Für f zeichnen wir zuerst den Tiefpunkt bei null und minus zwei. Dann steigt f, hat bei eins einen Wendepunkt und bei drei einen Terrassenpunkt. Danach steigt f immer steiler.
+00:04:08,372 --> 00:04:17,684
+Für die Krümmung gilt: Wo f Strich steigt, ist f linksgekrümmt. Wo f Strich fällt, ist f rechtsgekrümmt. Merke: Alles rutscht bei jeder Ableitung eine Stufe weiter.
 
 24
-00:04:03,959 --> 00:04:20,240
-Für Schnelle: f Strich hat eine einfache Nullstelle bei null und eine doppelte bei drei. Also ist f Strich von x gleich a mal x mal x minus drei zum Quadrat. Den Faktor a bekommen wir aus dem Punkt eins, zwei: a mal eins mal vier gleich zwei. Also ist a ein halb.
+00:04:18,384 --> 00:04:36,704
+Jetzt lösen wir Aufgabe eins. Links von null ist f Strich negativ. Also fällt f im Intervall von minus unendlich bis null. Rechts von null ist f Strich größer oder gleich null, also steigt f ab null. Achtung: Der Terrassenpunkt bei drei unterbricht die Monotonie nicht, weil f Strich dort nur an einer einzigen Stelle null ist.
 
 25
-00:04:20,939 --> 00:04:31,396
-Aufleiten ergibt f von x gleich ein Achtel x hoch vier minus x hoch drei plus neun Viertel x Quadrat plus c. Mit dem Tiefpunkt bei minus zwei ist c gleich minus zwei.
+00:04:37,403 --> 00:04:47,300
+f Strich steigt bis eins, fällt von eins bis drei und steigt danach wieder. Also ist f linksgekrümmt bis eins, rechtsgekrümmt zwischen eins und drei, und ab drei wieder linksgekrümmt.
 
 26
-00:04:32,096 --> 00:04:47,096
-In Aufgabe zwei ist der Graph von f gegeben. Er ist achsensymmetrisch zur y Achse. Dann ist f Strich punktsymmetrisch zum Ursprung, denn an den Stellen x und minus x sind die Steigungen gleich groß, aber mit umgekehrtem Vorzeichen. Aussage c ist also wahr.
+00:04:48,000 --> 00:05:00,367
+Waagrechte Tangenten gibt es an den Nullstellen von f Strich. Bei null ein Tiefpunkt, weil das Vorzeichen von minus nach plus wechselt. Bei drei ein Terrassenpunkt, weil es eine doppelte Nullstelle ohne Vorzeichenwechsel ist.
 
 27
-00:04:47,795 --> 00:04:58,187
-a: f hat drei Extrempunkte, bei minus zwei, null und zwei. Dort ist f Strich null. Als Funktion dritten Grades kann f Strich nicht mehr Nullstellen haben. Wahr.
+00:05:01,067 --> 00:05:08,371
+Die Wendestellen von f sind die Extremstellen von f Strich, also eins und drei. Ein Terrassenpunkt ist übrigens immer auch ein Wendepunkt.
 
 28
-00:04:58,887 --> 00:05:04,279
-b: Bei x gleich eins fällt der Graph. Also ist f Strich von eins negativ. Falsch.
+00:05:09,072 --> 00:05:17,487
+Aufgabe eins Punkt drei. a: Hat f einen Hochpunkt? Falsch. Dafür bräuchte f Strich einen Vorzeichenwechsel von plus nach minus, den gibt es nicht.
 
 29
-00:05:04,979 --> 00:05:12,307
-d: Bei null hat f einen Hochpunkt, dort ist f rechtsgekrümmt. Also ist f zwei Strich von null kleiner als null. Falsch.
+00:05:18,187 --> 00:05:31,651
+b ist eine typische Falle. Aus f Strich kennt man f nur bis auf eine Konstante. Man kann den Graphen von f beliebig nach oben oder unten verschieben, die Steigungen bleiben gleich. Ein einzelner Funktionswert ist deshalb nicht entscheidbar.
 
 30
-00:05:13,007 --> 00:05:21,935
-e: Bei etwa minus eins Komma zwei hat f einen Wendepunkt, an dem f am steilsten steigt. Das ist ein Hochpunkt von f Strich oberhalb der x Achse. Wahr.
+00:05:32,351 --> 00:05:39,783
+Ein Vergleich dagegen geht. Zwischen null und drei steigt f streng monoton. Also ist f von drei größer als f von null. Wahr.
 
 31
-00:05:22,635 --> 00:05:32,875
-f: Für x gegen minus unendlich fällt der Graph immer steiler, f Strich geht gegen minus unendlich. Bei plus eins Komma zwei gibt es nur eine lokal stärkste Abnahme. Falsch.
+00:05:40,483 --> 00:05:46,644
+d: Zwischen eins und drei fällt f Strich. Also ist f dort rechtsgekrümmt. Die Aussage ist falsch.
 
 32
-00:05:33,575 --> 00:05:39,655
-Um f Strich von eins zu schätzen, legen wir im Punkt eins, null Komma eins zwei fünf eine Tangente an den Graphen.
+00:05:47,343 --> 00:05:56,447
+e: Bei x gleich eins hat f Strich einen Hochpunkt oberhalb der x Achse, f Strich von eins ist zwei. Dort steigt f am stärksten in der Umgebung. Wahr.
 
 33
-00:05:40,355 --> 00:05:50,323
-Dann zeichnen wir ein Steigungsdreieck. Eine Einheit nach rechts, und die Tangente fällt um etwa eins Komma fünf. Also ist f Strich von eins ungefähr minus eins Komma fünf.
+00:05:57,147 --> 00:06:06,627
+f: Global stärkste Zunahme? Falsch. Für x gegen unendlich geht f Strich gegen unendlich. Die Steigung wird also beliebig groß, es gibt keinen größten Wert.
 
 34
-00:05:51,023 --> 00:05:56,519
-Zusammenfassung. Nullstellen von f Strich liefern Extrempunkte oder Terrassenpunkte von f.
+00:06:07,327 --> 00:06:20,159
+g: Die Wertemenge ist nicht ganz R. f hat Grad vier mit positivem Leitkoeffizienten. Der Graph geht links und rechts nach oben, der tiefste Wert ist der Tiefpunkt bei null. Also ist die Wertemenge von y T bis unendlich.
 
 35
-00:05:57,219 --> 00:05:59,971
-Extrempunkte von f Strich liefern Wendepunkte von f.
+00:06:20,859 --> 00:06:34,531
+Zum Skizzieren von f zwei Strich: Die Extremstellen von f Strich, also eins und drei, sind die Nullstellen von f zwei Strich. Weil f Strich zuerst steigt, dann fällt, dann steigt, ist f zwei Strich eine nach oben geöffnete Parabel.
 
 36
-00:06:00,671 --> 00:06:06,623
-Ein einzelner Funktionswert lässt sich aus f Strich nicht bestimmen, ein Vergleich über die Monotonie aber schon.
+00:06:35,231 --> 00:06:44,735
+Für f zeichnen wir zuerst den Tiefpunkt bei null und minus zwei. Dann steigt f, hat bei eins einen Wendepunkt und bei drei einen Terrassenpunkt. Danach steigt f immer steiler.
 
 37
-00:06:07,323 --> 00:06:15,147
+00:06:45,435 --> 00:07:01,347
+Für Schnelle: f Strich hat eine einfache Nullstelle bei null und eine doppelte bei drei. Also ist f Strich von x gleich a mal x mal x minus drei zum Quadrat. Den Faktor a bekommen wir aus dem Punkt eins, zwei: a mal eins mal vier gleich zwei. Also ist a ein halb.
+
+38
+00:07:02,048 --> 00:07:13,144
+Aufleiten ergibt f von x gleich ein Achtel x hoch vier minus x hoch drei plus neun Viertel x Quadrat plus c. Mit dem Tiefpunkt bei minus zwei ist c gleich minus zwei.
+
+39
+00:07:13,843 --> 00:07:29,115
+In Aufgabe zwei ist der Graph von f gegeben. Er ist achsensymmetrisch zur y Achse. Dann ist f Strich punktsymmetrisch zum Ursprung, denn an den Stellen x und minus x sind die Steigungen gleich groß, aber mit umgekehrtem Vorzeichen. Aussage c ist also wahr.
+
+40
+00:07:29,815 --> 00:07:39,887
+a: f hat drei Extrempunkte, bei minus zwei, null und zwei. Dort ist f Strich null. Als Funktion dritten Grades kann f Strich nicht mehr Nullstellen haben. Wahr.
+
+41
+00:07:40,587 --> 00:07:46,011
+b: Bei x gleich eins fällt der Graph. Also ist f Strich von eins negativ. Falsch.
+
+42
+00:07:46,711 --> 00:07:53,959
+d: Bei null hat f einen Hochpunkt, dort ist f rechtsgekrümmt. Also ist f zwei Strich von null kleiner als null. Falsch.
+
+43
+00:07:54,659 --> 00:08:03,363
+e: Bei etwa minus eins Komma zwei hat f einen Wendepunkt, an dem f am steilsten steigt. Das ist ein Hochpunkt von f Strich oberhalb der x Achse. Wahr.
+
+44
+00:08:04,063 --> 00:08:14,303
+f: Für x gegen minus unendlich fällt der Graph immer steiler, f Strich geht gegen minus unendlich. Bei plus eins Komma zwei gibt es nur eine lokal stärkste Abnahme. Falsch.
+
+45
+00:08:15,003 --> 00:08:21,179
+Um f Strich von eins zu schätzen, legen wir im Punkt eins, null Komma eins zwei fünf eine Tangente an den Graphen.
+
+46
+00:08:21,879 --> 00:08:31,799
+Dann zeichnen wir ein Steigungsdreieck. Eine Einheit nach rechts, und die Tangente fällt um etwa eins Komma fünf. Also ist f Strich von eins ungefähr minus eins Komma fünf.
+
+47
+00:08:32,499 --> 00:08:38,043
+Zusammenfassung. Nullstellen von f Strich liefern Extrempunkte oder Terrassenpunkte von f.
+
+48
+00:08:38,743 --> 00:08:41,671
+Extrempunkte von f Strich liefern Wendepunkte von f.
+
+49
+00:08:42,371 --> 00:08:48,131
+Ein einzelner Funktionswert lässt sich aus f Strich nicht bestimmen, ein Vergleich über die Monotonie aber schon.
+
+50
+00:08:48,831 --> 00:08:56,943
 Und bei global immer das Verhalten im Unendlichen prüfen. Im nächsten Video geht es um Randextrema und die Wertemenge. Bis gleich!
