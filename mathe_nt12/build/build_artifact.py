@@ -89,7 +89,7 @@ img.r {{ max-width: 46%; }}\nh2 {{ margin-top: 28px; }}
 <p>7 Erklärvideos zu allen Themen der Gemischten Übung, darunter das komplette Lernskript: jedes Thema von Grund auf erklärt, mit Rezepten, Musterbeispielen, typischen Fehlern und Übungen mit Lösungen.</p></header>
 <div class="wrap">
 <h2>Erklärvideos</h2>
-<p class="hinweis">Sprecher: männliche Computerstimme (Thorsten, neuronal). Untertitel sind eingeschaltet (über das Menü im Player abschaltbar). Reihenfolge = Reihenfolge im Test.</p>
+<p class="hinweis">Jedes Video erklärt zuerst das Thema mit einem einfachen Beispiel und löst dann die Testaufgaben. Sprecher: männliche Computerstimme (Thorsten). Untertitel sind eingeschaltet (über das Menü im Player abschaltbar). Reihenfolge = Reihenfolge im Test.</p>
 <div class="vgrid">
 {"".join(cards)}
 </div>

@@ -297,3 +297,61 @@ ax.text(-2.45, -0.6, "Rand-TP", fontsize=9); ax.text(-1.4, 3.0, "HP(−1|2)", fo
 ax.text(1.1, -2.8, "TP(1|−2)", fontsize=9); ax.text(2.0, 17.0, "(3|18) offen", fontsize=9)
 save(fig, "ue2_graph")
 print("extra ok")
+
+# ---------- Erklaerteil Optimierung: Rechteck mit Umfang 20 ----------
+fig, ax = plt.subplots(figsize=(5.2, 4.2))
+axes(ax, (-0.8, 11), (-3, 28), 1, 5)
+aa = np.linspace(0, 10, 300)
+ax.plot(aa, 10 * aa - aa**2, color=CF, lw=2.6)
+ax.plot([5], [25], "ko"); ax.text(5.3, 25.6, "Maximum (5|25)", fontsize=10)
+ax.plot([0, 10], [0, 0], "o", mfc="white", mec=CF, mew=2)
+ax.text(0.25, 1.5, "Rand: A→0", fontsize=9); ax.text(8.2, 1.5, "Rand: A→0", fontsize=9)
+ax.set_yticks(range(0, 30, 5)); ax.set_xticks(range(0, 11, 1))
+ax.set_xlabel("a in m"); ax.set_ylabel("A(a) in m²")
+ax.set_title("A(a) = 10a − a²", fontsize=11)
+save(fig, "e_rechteck")
+
+# ---------- Erklaerteil Baumdiagramm: Muenze zweimal ----------
+fig, ax = plt.subplots(figsize=(6, 4))
+ax.axis("off"); ax.set_xlim(-0.2, 3.4); ax.set_ylim(-0.3, 4.3)
+def _n(x, y, t, c=CF):
+    ax.text(x, y, t, ha="center", va="center", fontsize=13, color="white",
+            bbox=dict(boxstyle="circle,pad=0.3", fc=c, ec="none"))
+def _e(x0, y0, x1, y1, t):
+    ax.plot([x0, x1], [y0, y1], color="#555", lw=1.4)
+    ax.text((x0 + x1) / 2, (y0 + y1) / 2 + 0.18, t, ha="center", fontsize=11)
+_n(0, 2, "●", "#888")
+for y1, l1 in ((3, "K"), (1, "Z")):
+    _e(0.15, 2, 0.95, y1, "½"); _n(1.1, y1, l1)
+    for y2, l2 in ((y1 + 0.5, "K"), (y1 - 0.5, "Z")):
+        _e(1.25, y1, 2.05, y2, "½"); _n(2.2, y2, l2, CF1 if l2 != l1 else CF2)
+        ax.text(2.5, y2, f"{l1}{l2}:  ½·½ = ¼", va="center", fontsize=11)
+save(fig, "e_muenze")
+print("erklaer ok")
+
+# ---------- Hochformat-Varianten fuer die Videos ----------
+fig, axs = plt.subplots(3, 1, figsize=(4.6, 8.4))
+xx = np.linspace(-0.2, 3.2, 300)
+a = axs[0]; a.plot(xx, q(xx), color=CF, lw=2.6)
+for x0 in (0.5, 2.5):
+    m = (x0 - 1.5); xt = np.linspace(x0 - 0.7, x0 + 0.7, 5)
+    a.plot(xt, q(x0) + m * (xt - x0), color=CF1, lw=1.6); a.plot([x0], [q(x0)], "o", color=CF1)
+a.set_title("Steigung = Steigung der Tangente", fontsize=12)
+a = axs[1]; a.plot(xx, q(xx), color=CF, lw=2.6)
+a.set_title("linksgekrümmt: f″ > 0 (Linkskurve)", fontsize=12)
+a.annotate("", (2.6, 1.0), (0.4, 1.0), arrowprops=dict(arrowstyle="->", color=CF2, connectionstyle="arc3,rad=0.4", lw=1.8))
+a = axs[2]; a.plot(xx, -q(xx) + 2, color=CF, lw=2.6)
+a.set_title("rechtsgekrümmt: f″ < 0 (Rechtskurve)", fontsize=12)
+a.annotate("", (2.6, 1.0), (0.4, 1.0), arrowprops=dict(arrowstyle="->", color=CF2, connectionstyle="arc3,rad=-0.4", lw=1.8))
+for a in axs:
+    a.set_xticks([]); a.set_yticks([]); a.set_ylim(-0.2, 2.2)
+fig.tight_layout(); save(fig, "g_kruemmung_v")
+
+fig, axs = plt.subplots(3, 1, figsize=(4.6, 8.4))
+xx = np.linspace(-1.6, 1.6, 300)
+for a, fn, t in zip(axs, [lambda x: -x**2, lambda x: x**2, lambda x: x**3],
+                   ["Hochpunkt: f′ wechselt + → −", "Tiefpunkt: f′ wechselt − → +", "Terrassenpunkt: f′ = 0, kein VZW"]):
+    a.plot(xx, fn(xx), color=CF, lw=2.6); a.plot([0], [0], "ko")
+    a.plot([-0.6, 0.6], [0, 0], color=CF1, lw=2)
+    a.set_title(t, fontsize=12); a.set_xticks([]); a.set_yticks([]); a.set_ylim(-2.2, 2.2)
+fig.tight_layout(); save(fig, "g_extremarten_v")

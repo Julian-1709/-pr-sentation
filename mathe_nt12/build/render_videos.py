@@ -1,6 +1,6 @@
-"""Baut alle Erklaervideos: Folien (Playwright) + Sprache (espeak-ng/mbrola) + ffmpeg.
+"""Baut alle Erklaervideos: Folien (Playwright) + Sprache (Piper-Thorsten oder fertige Aufnahmen in audio_el/) + ffmpeg.
 
-Aufruf: python3 render_videos.py [video-id ...]
+Aufruf: python3 render_videos.py [video-id ...]   |   python3 render_videos.py --export [datei.json]
 """
 import json, os, re, subprocess, sys, wave, shutil
 
@@ -49,7 +49,22 @@ def _piper():
     return _VOICE
 
 
+# Optional: fertige Sprachaufnahmen (z. B. ElevenLabs-Stimme "Felix Brandt") verwenden.
+# Liegt in audio_el/ eine Datei <sha1 des Sprechtexts>.mp3, wird sie statt Piper benutzt.
+EL_DIR = os.environ.get("EL_DIR", os.path.join(HERE, "audio_el"))
+
+
+def el_key(text):
+    import hashlib
+    return hashlib.sha1(text.encode("utf-8")).hexdigest()[:16]
+
+
 def tts(text, out):
+    mp3 = os.path.join(EL_DIR, el_key(text) + ".mp3")
+    if os.path.exists(mp3):
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mp3, "-ac", "1", "-ar", "44100", out], check=True)
+        with wave.open(out) as w:
+            return w.getnframes() / w.getframerate()
     from piper_tts import SynthesisConfig
     cfg = SynthesisConfig(length_scale=LENGTH, noise_scale=0.5, noise_w_scale=0.6, sentence_silence=0.28)
     with wave.open(out, "wb") as w:
@@ -64,7 +79,7 @@ def frames_fuer(v, vdir):
     frames.append({"kind": "title", "farbe": v["farbe"], "kicker": kicker, "titel": v["titel"],
                    "aufgaben": v["aufgaben"], "out": os.path.join(vdir, "f000.png")})
     says.append(f"Hallo! {kicker}. In diesem Video geht es um das Thema: {v['titel'].replace('′', ' Strich').replace('″', ' zwei Strich').replace('‑', ' ')}. "
-                f"Wir lösen dabei Schritt für Schritt die {v['aufgaben'].replace('11.1', 'elf Punkt eins').replace('11.2', 'elf Punkt zwei').replace('11.3', 'elf Punkt drei')} aus der gemischten Übung.")
+                f"Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die {v['aufgaben'].replace('11.1', 'elf Punkt eins').replace('11.2', 'elf Punkt zwei').replace('11.3', 'elf Punkt drei')} aus der gemischten Übung.")
     total = sum(len(f["schritte"]) for f in v["folien"])
     n = 0
     for fi, fol in enumerate(v["folien"]):
@@ -123,7 +138,20 @@ def build(v):
     print(f"{v['file']}: {len(frames)} Schritte, {t / 60:.1f} min")
 
 
+def export_texte(path):
+    """Schreibt alle Sprechtexte mit Dateinamen (fuer die Aufnahme mit einer anderen Stimme)."""
+    rows = []
+    for v in VIDEOS:
+        _, says = frames_fuer(v, "/tmp")
+        rows += [{"video": v["id"], "datei": el_key(t) + ".mp3", "text": t} for t in says]
+    json.dump(rows, open(path, "w"), ensure_ascii=False, indent=1)
+    print(len(rows), "Texte,", sum(len(r["text"]) for r in rows), "Zeichen ->", path)
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--export"]:
+        export_texte(sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "sprechtexte.json"))
+        sys.exit()
     ids = sys.argv[1:]
     for v in VIDEOS:
         if not ids or v["id"] in ids:

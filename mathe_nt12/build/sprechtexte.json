@@ -1,0 +1,1232 @@
+[
+ {
+  "video": "01",
+  "datei": "3e3165584d6a2c1f.mp3",
+  "text": "Hallo! Video 1 von 7. In diesem Video geht es um das Thema: Zusammenhang der Graphen von f, f Strich und f zwei Strich. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgaben 1 und 2 aus der gemischten Übung."
+ },
+ {
+  "video": "01",
+  "datei": "33774de5a0dd3d66.mp3",
+  "text": "Bevor wir die Testaufgaben lösen, klären wir, was eine Ableitung überhaupt ist. Stell dir den Graphen als Wanderweg vor, den du von links nach rechts entlanggehst. Die Ableitung f Strich an einer Stelle sagt dir, wie steil der Weg genau dort ist."
+ },
+ {
+  "video": "01",
+  "datei": "6781e098fadf5757.mp3",
+  "text": "Eine Kurve hat ja keine feste Steigung wie eine Gerade. Deshalb legt man an den Punkt eine Tangente, also eine Gerade, die den Graphen dort nur berührt. Die Steigung dieser Tangente ist die Ableitung an dieser Stelle."
+ },
+ {
+  "video": "01",
+  "datei": "92bc35087977a0e7.mp3",
+  "text": "Daraus folgt alles Weitere. Ist f Strich positiv, geht es bergauf, der Graph steigt. Ist f Strich negativ, geht es bergab, der Graph fällt. Und ist f Strich gleich null, ist der Weg dort genau waagrecht."
+ },
+ {
+  "video": "01",
+  "datei": "8bb5b8bae09c79d5.mp3",
+  "text": "Ein einfaches Beispiel: f von x gleich x Quadrat, die Normalparabel. Die Ableitung ist zwei x. Bei minus eins ist die Steigung minus zwei, die Parabel fällt. Bei null ist die Steigung null, das ist der Scheitel. Bei eins ist die Steigung zwei, die Parabel steigt. Genau so sieht die Parabel auch aus."
+ },
+ {
+  "video": "01",
+  "datei": "77674c53f2ae8518.mp3",
+  "text": "Jetzt zur Krümmung. Stell dir vor, du fährst mit dem Fahrrad von links nach rechts auf dem Graphen. Musst du den Lenker nach links drehen, ist der Graph linksgekrümmt. Das sieht aus wie eine nach oben offene Schale. Dort ist f zwei Strich größer als null."
+ },
+ {
+  "video": "01",
+  "datei": "1dbb7c55c4bcad66.mp3",
+  "text": "Musst du nach rechts lenken, ist der Graph rechtsgekrümmt, wie ein umgedrehter Hügel. Dort ist f zwei Strich kleiner als null."
+ },
+ {
+  "video": "01",
+  "datei": "0fd92db018dc00c4.mp3",
+  "text": "Warum gehört das zur zweiten Ableitung? Auf einer Linkskurve wird die Steigung von links nach rechts immer größer. f Strich steigt also. Und dass f Strich steigt, erkennt man an der Ableitung von f Strich, also an f zwei Strich."
+ },
+ {
+  "video": "01",
+  "datei": "80c6ea56f4736cd6.mp3",
+  "text": "Wo die Linkskurve in eine Rechtskurve übergeht, oder umgekehrt, liegt ein Wendepunkt. Genau dort ist der Graph am steilsten, die Steigung ist also extremal. Deshalb gilt: Wendepunkte von f sind Extrempunkte von f Strich."
+ },
+ {
+  "video": "01",
+  "datei": "d69824c9a42e06aa.mp3",
+  "text": "Zum Schluss der Erklärung die besonderen Punkte. Ganz oben auf einem Hügel oder ganz unten in einem Tal geht es weder bergauf noch bergab. Die Tangente ist waagrecht, also ist f Strich dort null."
+ },
+ {
+  "video": "01",
+  "datei": "56d17fdeb5c78a04.mp3",
+  "text": "Bei einem Hochpunkt geht es erst bergauf und danach bergab. f Strich wechselt also das Vorzeichen von plus nach minus."
+ },
+ {
+  "video": "01",
+  "datei": "9155d07dfdd8efdd.mp3",
+  "text": "Bei einem Tiefpunkt ist es genau umgekehrt: erst bergab, dann bergauf. f Strich wechselt von minus nach plus."
+ },
+ {
+  "video": "01",
+  "datei": "c2006ad81470750d.mp3",
+  "text": "Und dann gibt es noch den Terrassenpunkt, wie bei x hoch drei. Dort ist der Graph kurz waagrecht, geht aber danach in dieselbe Richtung weiter. f Strich ist null, wechselt aber nicht das Vorzeichen."
+ },
+ {
+  "video": "01",
+  "datei": "b40f71a86d09c016.mp3",
+  "text": "Deshalb merke dir: f Strich gleich null allein reicht nicht für einen Extrempunkt. Du musst immer prüfen, ob ein Vorzeichenwechsel vorliegt, oder die zweite Ableitung verwenden. Mit diesem Wissen schauen wir uns jetzt an, wie man die Graphen von f, f Strich und f zwei Strich ineinander übersetzt."
+ },
+ {
+  "video": "01",
+  "datei": "99ab4fe1bc7a1846.mp3",
+  "text": "Die wichtigste Idee zuerst. f Strich von x gibt an, wie steil der Graph von f an der Stelle x ist. f Strich ist also die Steigung von f."
+ },
+ {
+  "video": "01",
+  "datei": "8a0cc1c82f300108.mp3",
+  "text": "Und f zwei Strich ist die Steigung von f Strich. f zwei Strich verrät uns, wie der Graph von f gekrümmt ist."
+ },
+ {
+  "video": "01",
+  "datei": "ff83bff4108767e0.mp3",
+  "text": "Bei jeder Ableitung sinkt der Grad um eins. Aus einer Funktion vierten Grades wird eine Funktion dritten Grades, und daraus eine Parabel."
+ },
+ {
+  "video": "01",
+  "datei": "6d543f076b61c071.mp3",
+  "text": "Rechts siehst du die drei Graphen aus Aufgabe eins untereinander. Oben f, in der Mitte f Strich, unten f zwei Strich. Wo f Strich oberhalb der x Achse liegt, steigt f. Wo f Strich unterhalb liegt, fällt f."
+ },
+ {
+  "video": "01",
+  "datei": "7b7770bd8b101fea.mp3",
+  "text": "Hat f Strich eine Nullstelle mit Vorzeichenwechsel von minus nach plus, dann hat f dort einen Tiefpunkt. Genau das passiert hier bei x gleich null."
+ },
+ {
+  "video": "01",
+  "datei": "e3dfdf9ad1890706.mp3",
+  "text": "Wechselt das Vorzeichen von plus nach minus, dann ist es ein Hochpunkt."
+ },
+ {
+  "video": "01",
+  "datei": "58d7a61c45233237.mp3",
+  "text": "Berührt der Graph von f Strich die x Achse nur, ohne Vorzeichenwechsel, dann ist das eine doppelte Nullstelle. f hat dort einen Terrassenpunkt. Das heißt: waagrechte Tangente, aber kein Extrempunkt. Das ist hier bei x gleich drei der Fall."
+ },
+ {
+  "video": "01",
+  "datei": "7346627f2fd90261.mp3",
+  "text": "Ganz wichtig: Die Extrempunkte von f Strich sind die Wendepunkte von f. Der Hochpunkt von f Strich bei x gleich eins ist also ein Wendepunkt von f und kein Hochpunkt. Hier passieren die meisten Fehler."
+ },
+ {
+  "video": "01",
+  "datei": "b857ba098361018a.mp3",
+  "text": "Für die Krümmung gilt: Wo f Strich steigt, ist f linksgekrümmt. Wo f Strich fällt, ist f rechtsgekrümmt. Merke: Alles rutscht bei jeder Ableitung eine Stufe weiter."
+ },
+ {
+  "video": "01",
+  "datei": "9229fc52b0d5dcea.mp3",
+  "text": "Jetzt lösen wir Aufgabe eins. Links von null ist f Strich negativ. Also fällt f im Intervall von minus unendlich bis null. Rechts von null ist f Strich größer oder gleich null, also steigt f ab null. Achtung: Der Terrassenpunkt bei drei unterbricht die Monotonie nicht, weil f Strich dort nur an einer einzigen Stelle null ist."
+ },
+ {
+  "video": "01",
+  "datei": "1cce770a0e22fd24.mp3",
+  "text": "f Strich steigt bis eins, fällt von eins bis drei und steigt danach wieder. Also ist f linksgekrümmt bis eins, rechtsgekrümmt zwischen eins und drei, und ab drei wieder linksgekrümmt."
+ },
+ {
+  "video": "01",
+  "datei": "60850551c82dfb58.mp3",
+  "text": "Waagrechte Tangenten gibt es an den Nullstellen von f Strich. Bei null ein Tiefpunkt, weil das Vorzeichen von minus nach plus wechselt. Bei drei ein Terrassenpunkt, weil es eine doppelte Nullstelle ohne Vorzeichenwechsel ist."
+ },
+ {
+  "video": "01",
+  "datei": "f9e6790ccbb0e1e2.mp3",
+  "text": "Die Wendestellen von f sind die Extremstellen von f Strich, also eins und drei. Ein Terrassenpunkt ist übrigens immer auch ein Wendepunkt."
+ },
+ {
+  "video": "01",
+  "datei": "7f4ad938fa3b7abf.mp3",
+  "text": "Aufgabe eins Punkt drei. a: Hat f einen Hochpunkt? Falsch. Dafür bräuchte f Strich einen Vorzeichenwechsel von plus nach minus, den gibt es nicht."
+ },
+ {
+  "video": "01",
+  "datei": "c7892d80278e959c.mp3",
+  "text": "b ist eine typische Falle. Aus f Strich kennt man f nur bis auf eine Konstante. Man kann den Graphen von f beliebig nach oben oder unten verschieben, die Steigungen bleiben gleich. Ein einzelner Funktionswert ist deshalb nicht entscheidbar."
+ },
+ {
+  "video": "01",
+  "datei": "19b7ddf517ef0b4c.mp3",
+  "text": "Ein Vergleich dagegen geht. Zwischen null und drei steigt f streng monoton. Also ist f von drei größer als f von null. Wahr."
+ },
+ {
+  "video": "01",
+  "datei": "a51d79b1b1e1f7ac.mp3",
+  "text": "d: Zwischen eins und drei fällt f Strich. Also ist f dort rechtsgekrümmt. Die Aussage ist falsch."
+ },
+ {
+  "video": "01",
+  "datei": "1943c42918c748bc.mp3",
+  "text": "e: Bei x gleich eins hat f Strich einen Hochpunkt oberhalb der x Achse, f Strich von eins ist zwei. Dort steigt f am stärksten in der Umgebung. Wahr."
+ },
+ {
+  "video": "01",
+  "datei": "dc0ca91dff947c1c.mp3",
+  "text": "f: Global stärkste Zunahme? Falsch. Für x gegen unendlich geht f Strich gegen unendlich. Die Steigung wird also beliebig groß, es gibt keinen größten Wert."
+ },
+ {
+  "video": "01",
+  "datei": "9ad927f8a97b993d.mp3",
+  "text": "g: Die Wertemenge ist nicht ganz R. f hat Grad vier mit positivem Leitkoeffizienten. Der Graph geht links und rechts nach oben, der tiefste Wert ist der Tiefpunkt bei null. Also ist die Wertemenge von y T bis unendlich."
+ },
+ {
+  "video": "01",
+  "datei": "2e8e1341af82000f.mp3",
+  "text": "Zum Skizzieren von f zwei Strich: Die Extremstellen von f Strich, also eins und drei, sind die Nullstellen von f zwei Strich. Weil f Strich zuerst steigt, dann fällt, dann steigt, ist f zwei Strich eine nach oben geöffnete Parabel."
+ },
+ {
+  "video": "01",
+  "datei": "7116ea95a8e16da6.mp3",
+  "text": "Für f zeichnen wir zuerst den Tiefpunkt bei null und minus zwei. Dann steigt f, hat bei eins einen Wendepunkt und bei drei einen Terrassenpunkt. Danach steigt f immer steiler."
+ },
+ {
+  "video": "01",
+  "datei": "81c1b8275225f688.mp3",
+  "text": "Für Schnelle: f Strich hat eine einfache Nullstelle bei null und eine doppelte bei drei. Also ist f Strich von x gleich a mal x mal x minus drei zum Quadrat. Den Faktor a bekommen wir aus dem Punkt eins, zwei: a mal eins mal vier gleich zwei. Also ist a ein halb."
+ },
+ {
+  "video": "01",
+  "datei": "2d887adea28110b9.mp3",
+  "text": "Aufleiten ergibt f von x gleich ein Achtel x hoch vier minus x hoch drei plus neun Viertel x Quadrat plus c. Mit dem Tiefpunkt bei minus zwei ist c gleich minus zwei."
+ },
+ {
+  "video": "01",
+  "datei": "cd03eaaeb5c7363f.mp3",
+  "text": "In Aufgabe zwei ist der Graph von f gegeben. Er ist achsensymmetrisch zur y Achse. Dann ist f Strich punktsymmetrisch zum Ursprung, denn an den Stellen x und minus x sind die Steigungen gleich groß, aber mit umgekehrtem Vorzeichen. Aussage c ist also wahr."
+ },
+ {
+  "video": "01",
+  "datei": "f0c0a3203121cc09.mp3",
+  "text": "a: f hat drei Extrempunkte, bei minus zwei, null und zwei. Dort ist f Strich null. Als Funktion dritten Grades kann f Strich nicht mehr Nullstellen haben. Wahr."
+ },
+ {
+  "video": "01",
+  "datei": "2b505d0e3ba1c438.mp3",
+  "text": "b: Bei x gleich eins fällt der Graph. Also ist f Strich von eins negativ. Falsch."
+ },
+ {
+  "video": "01",
+  "datei": "225a22bfa5fd44b5.mp3",
+  "text": "d: Bei null hat f einen Hochpunkt, dort ist f rechtsgekrümmt. Also ist f zwei Strich von null kleiner als null. Falsch."
+ },
+ {
+  "video": "01",
+  "datei": "c4aa89223a7a0572.mp3",
+  "text": "e: Bei etwa minus eins Komma zwei hat f einen Wendepunkt, an dem f am steilsten steigt. Das ist ein Hochpunkt von f Strich oberhalb der x Achse. Wahr."
+ },
+ {
+  "video": "01",
+  "datei": "692e97dffcf2092e.mp3",
+  "text": "f: Für x gegen minus unendlich fällt der Graph immer steiler, f Strich geht gegen minus unendlich. Bei plus eins Komma zwei gibt es nur eine lokal stärkste Abnahme. Falsch."
+ },
+ {
+  "video": "01",
+  "datei": "f5a24696ad422c16.mp3",
+  "text": "Um f Strich von eins zu schätzen, legen wir im Punkt eins, null Komma eins zwei fünf eine Tangente an den Graphen."
+ },
+ {
+  "video": "01",
+  "datei": "807351a601e5fae0.mp3",
+  "text": "Dann zeichnen wir ein Steigungsdreieck. Eine Einheit nach rechts, und die Tangente fällt um etwa eins Komma fünf. Also ist f Strich von eins ungefähr minus eins Komma fünf."
+ },
+ {
+  "video": "01",
+  "datei": "5bd6a3ca1b537808.mp3",
+  "text": "Zusammenfassung. Nullstellen von f Strich liefern Extrempunkte oder Terrassenpunkte von f."
+ },
+ {
+  "video": "01",
+  "datei": "4de2fb22de1a748d.mp3",
+  "text": "Extrempunkte von f Strich liefern Wendepunkte von f."
+ },
+ {
+  "video": "01",
+  "datei": "669a9f33554a9a16.mp3",
+  "text": "Ein einzelner Funktionswert lässt sich aus f Strich nicht bestimmen, ein Vergleich über die Monotonie aber schon."
+ },
+ {
+  "video": "01",
+  "datei": "3853fa857ff8e162.mp3",
+  "text": "Und bei global immer das Verhalten im Unendlichen prüfen. Im nächsten Video geht es um Randextrema und die Wertemenge. Bis gleich!"
+ },
+ {
+  "video": "02",
+  "datei": "f99ee82be295d221.mp3",
+  "text": "Hallo! Video 2 von 7. In diesem Video geht es um das Thema: Randextrema, Wertemenge und stärkste Abnahme. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgabe 3 aus der gemischten Übung."
+ },
+ {
+  "video": "02",
+  "datei": "d2a6407fcf6e0eb2.mp3",
+  "text": "In diesem Video geht es um Extrempunkte auf einer eingeschränkten Definitionsmenge. Dafür musst du zuerst zwei Begriffe auseinanderhalten. Ein lokaler Hochpunkt ist der höchste Punkt in seiner Umgebung, wie ein Hügel in einer Landschaft."
+ },
+ {
+  "video": "02",
+  "datei": "d1562aba4c794fd4.mp3",
+  "text": "Ein globaler Hochpunkt ist dagegen der höchste Punkt überhaupt, im gesamten Definitionsbereich. Es kann viele Hügel geben, aber nur einen höchsten Wert."
+ },
+ {
+  "video": "02",
+  "datei": "091024848a1c9064.mp3",
+  "text": "Ist die Definitionsmenge eingeschränkt, endet der Graph an den Rändern. Und dort kann der Graph höher oder tiefer liegen als bei jedem Hügel oder Tal. Dann spricht man von einem Randextremum. Wichtig: Am Rand muss f Strich nicht null sein. Deshalb findest du Randextrema nicht mit der Ableitung, sondern nur durch Einsetzen."
+ },
+ {
+  "video": "02",
+  "datei": "f773027d193f5f94.mp3",
+  "text": "Ein einfaches Beispiel. f von x gleich x hoch drei minus drei x, auf der Definitionsmenge von minus zwei einschließlich bis drei ausschließlich."
+ },
+ {
+  "video": "02",
+  "datei": "743342eca77103c1.mp3",
+  "text": "Ableitung: drei x Quadrat minus drei. Gleich null gesetzt ergibt x gleich plus eins oder minus eins. Bei minus eins liegt ein Hochpunkt mit y gleich zwei, bei plus eins ein Tiefpunkt mit y gleich minus zwei."
+ },
+ {
+  "video": "02",
+  "datei": "fca08b0b2c88454d.mp3",
+  "text": "Jetzt die Ränder. Am linken Rand ist f von minus zwei gleich minus zwei. Der rechte Rand drei gehört nicht dazu. Wir schauen nur, wohin die Werte laufen: f geht gegen achtzehn, erreicht diesen Wert aber nie."
+ },
+ {
+  "video": "02",
+  "datei": "9cad381989b430ab.mp3",
+  "text": "Vergleichen ergibt: Der kleinste Wert ist minus zwei, er wird am linken Rand und im Tiefpunkt angenommen. Ein globales Maximum gibt es nicht, denn achtzehn wird nie erreicht und jeder Wert davor kann noch übertroffen werden. Der Hochpunkt bei zwei ist nur lokal."
+ },
+ {
+  "video": "02",
+  "datei": "06a4c4ab1b9b8823.mp3",
+  "text": "Die Wertemenge geht deshalb von minus zwei einschließlich bis achtzehn ausschließlich. Ein offener Rand bei x führt also zu einer offenen Klammer bei y."
+ },
+ {
+  "video": "02",
+  "datei": "1dc98fc752fff580.mp3",
+  "text": "Ein weiterer Aufgabentyp fragt nach der stärksten Zunahme oder Abnahme. Zunahme bedeutet Steigung. Gesucht ist also nicht der höchste Funktionswert, sondern die größte oder kleinste Steigung, also das Maximum oder Minimum von f Strich."
+ },
+ {
+  "video": "02",
+  "datei": "005bd32eca2ef856.mp3",
+  "text": "Die Kandidaten sind die Wendestellen, denn dort hat f Strich seine Extremstellen. Dort ist f zwei Strich gleich null. Und genau wie eben musst du für global auch die Steigung an den Rändern prüfen."
+ },
+ {
+  "video": "02",
+  "datei": "12fecf8aeb21f7ef.mp3",
+  "text": "Gib in der Antwort immer an, an welcher Stelle die stärkste Abnahme ist, und wie groß die Steigung dort ist. Jetzt wenden wir genau dieses Vorgehen auf Aufgabe drei an."
+ },
+ {
+  "video": "02",
+  "datei": "e45b1822351d60b4.mp3",
+  "text": "In Aufgabe drei ist die Funktion g gegeben: null Komma null drei x hoch vier minus null Komma null acht x hoch drei minus null Komma neun x Quadrat. Wichtig ist die Definitionsmenge: von minus eins einschließlich bis sechs ausschließlich."
+ },
+ {
+  "video": "02",
+  "datei": "6843723a8a13ebf0.mp3",
+  "text": "Die eckige Klammer bei minus eins zeigt nach innen, also gehört minus eins dazu. Bei sechs zeigt die Klammer nach außen, die Stelle sechs gehört nicht dazu. Das ist für die Randextrema entscheidend."
+ },
+ {
+  "video": "02",
+  "datei": "40f1cd508e660557.mp3",
+  "text": "Das Rezept ist immer gleich. Erstens: g Strich gleich null setzen. Zweitens: prüfen, ob die Lösungen in der Definitionsmenge liegen. Drittens: die Art mit der zweiten Ableitung bestimmen."
+ },
+ {
+  "video": "02",
+  "datei": "cd07411f7bbb4d97.mp3",
+  "text": "Viertens: die Ränder einsetzen. Fünftens: bei einem offenen Rand den Grenzwert berechnen. Und sechstens: alle y Werte vergleichen, um die Wertemenge zu bekommen."
+ },
+ {
+  "video": "02",
+  "datei": "18f629ad6a0396c7.mp3",
+  "text": "Wir leiten ab: g Strich von x gleich null Komma eins zwei x hoch drei minus null Komma zwei vier x Quadrat minus eins Komma acht x. Wir klammern null Komma eins zwei x aus. Übrig bleibt x Quadrat minus zwei x minus fünfzehn."
+ },
+ {
+  "video": "02",
+  "datei": "cfef45774c52ee27.mp3",
+  "text": "Also ist x gleich null, oder wir lösen die Klammer mit der Mitternachtsformel. Die Wurzel aus vier plus sechzig ist acht. Wir bekommen fünf und minus drei. Minus drei liegt nicht in der Definitionsmenge, das schreiben wir auch so hin."
+ },
+ {
+  "video": "02",
+  "datei": "ab8dcf8be16ed93b.mp3",
+  "text": "Zweite Ableitung: g zwei Strich von null ist minus eins Komma acht, also kleiner null. Bei null liegt ein Hochpunkt, null, null."
+ },
+ {
+  "video": "02",
+  "datei": "9efcd0d171c4d5b9.mp3",
+  "text": "g zwei Strich von fünf ist vier Komma acht, also größer null. Bei fünf liegt ein Tiefpunkt mit dem y Wert minus dreizehn Komma sieben fünf."
+ },
+ {
+  "video": "02",
+  "datei": "0d0d4c30246b7793.mp3",
+  "text": "Jetzt die Ränder. g von minus eins ist minus null Komma sieben neun. Die Steigung dort ist positiv, der Graph steigt also vom Rand weg. Deshalb ist das ein Randtiefpunkt. Merke: Steigt der Graph vom linken Rand weg, ist es ein Randtiefpunkt. Fällt er vom Rand weg, ein Randhochpunkt."
+ },
+ {
+  "video": "02",
+  "datei": "26dacee10206dde5.mp3",
+  "text": "Am rechten Rand ist sechs ausgeschlossen. Wir berechnen nur den Grenzwert: minus zehn Komma acht. Der Punkt wird als offener Kreis gezeichnet und ist kein Randextremum."
+ },
+ {
+  "video": "02",
+  "datei": "9be1013ad5c6ec15.mp3",
+  "text": "Jetzt vergleichen wir alle y Werte. Der größte ist null beim Hochpunkt, der kleinste minus dreizehn Komma sieben fünf beim Tiefpunkt. Die Wertemenge ist also von minus dreizehn Komma sieben fünf bis null, beide Grenzen eingeschlossen."
+ },
+ {
+  "video": "02",
+  "datei": "580ae60198cbceef.mp3",
+  "text": "Warum verändert der ausgeschlossene rechte Rand die Wertemenge nicht? Der Grenzwert minus zehn Komma acht liegt zwischen null und minus dreizehn Komma sieben fünf."
+ },
+ {
+  "video": "02",
+  "datei": "6225d8e0be616d6e.mp3",
+  "text": "Zwischen null und fünf fällt der Graph ohne Lücke von null auf minus dreizehn Komma sieben fünf. Dabei nimmt er auch den Wert minus zehn Komma acht an. Also fehlt in der Wertemenge nichts."
+ },
+ {
+  "video": "02",
+  "datei": "71e21ea257e1d6f7.mp3",
+  "text": "Die Stelle stärkster Abnahme ist dort, wo die Steigung am kleinsten ist, also ein Tiefpunkt von g Strich. Dazu setzen wir g zwei Strich gleich null."
+ },
+ {
+  "video": "02",
+  "datei": "d012ae4a786f35b3.mp3",
+  "text": "Wir multiplizieren mit Hundert durch zwölf und bekommen drei x Quadrat minus vier x minus fünfzehn gleich null. Die Mitternachtsformel liefert drei und minus fünf Drittel. Minus fünf Drittel liegt nicht in der Definitionsmenge."
+ },
+ {
+  "video": "02",
+  "datei": "be0efee873ea7614.mp3",
+  "text": "Bei drei wechselt g zwei Strich das Vorzeichen von minus nach plus. Also hat g Strich dort einen Tiefpunkt. Die Steigung ist g Strich von drei gleich minus vier Komma drei zwei."
+ },
+ {
+  "video": "02",
+  "datei": "ad3eacfed9e06518.mp3",
+  "text": "Für global müssen wir auch die Steigungen an den Rändern prüfen. Sie sind plus eins Komma vier vier und plus sechs Komma vier acht, beide größer als minus vier Komma drei zwei. Also ist x gleich drei die Stelle global stärkster Abnahme."
+ },
+ {
+  "video": "02",
+  "datei": "49ea422691c33aba.mp3",
+  "text": "Die Tangente stellen wir mit der Formel auf: t von x gleich f Strich von x null mal x minus x null plus f von x null. Mit g von drei gleich minus sieben Komma acht drei ergibt sich t von x gleich minus vier Komma drei zwei x plus fünf Komma eins drei."
+ },
+ {
+  "video": "02",
+  "datei": "123d95437fde1528.mp3",
+  "text": "Und warum gibt es keine global stärkste Zunahme? Die Steigung g Strich fällt bis drei und steigt dann wieder. Die größten Steigungen liegen also an den Rändern."
+ },
+ {
+  "video": "02",
+  "datei": "12dd2d9317b18576.mp3",
+  "text": "Rechts kommt die Steigung dem Wert sechs Komma vier acht beliebig nahe, erreicht ihn aber nie, weil sechs nicht zur Definitionsmenge gehört. Es gibt also keinen größten Wert und damit keine global stärkste Zunahme."
+ },
+ {
+  "video": "02",
+  "datei": "d4ebd589a8bc81f9.mp3",
+  "text": "Zusammenfassung. Lösungen außerhalb der Definitionsmenge streichst du und schreibst das dazu."
+ },
+ {
+  "video": "02",
+  "datei": "9bae5d60a0b73c67.mp3",
+  "text": "Ränder immer prüfen. Die Art erkennst du daran, ob der Graph vom Rand weg steigt oder fällt."
+ },
+ {
+  "video": "02",
+  "datei": "17c509b8d1b357f7.mp3",
+  "text": "Bei einem offenen Rand gibt es nur einen Grenzwert und kein Extremum."
+ },
+ {
+  "video": "02",
+  "datei": "ed915bfab9ff10c7.mp3",
+  "text": "Und für global stärkste Abnahme oder Zunahme vergleichst du die Steigung am Wendepunkt mit den Steigungen an den Rändern. Weiter geht es mit Steckbriefaufgaben."
+ },
+ {
+  "video": "03",
+  "datei": "916b6d69b014c648.mp3",
+  "text": "Hallo! Video 3 von 7. In diesem Video geht es um das Thema: Steckbriefaufgaben und Sachzusammenhang. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgaben 4, 5 und 6 aus der gemischten Übung."
+ },
+ {
+  "video": "03",
+  "datei": "119cc7dad0b74dd8.mp3",
+  "text": "Bevor wir rechnen, die Idee dahinter. Ein Funktionsterm wie a x Quadrat plus b x plus c hat Unbekannte, nämlich die Zahlen a, b und c. Jede Information über den Graphen, zum Beispiel ein Punkt, liefert eine Gleichung für diese Unbekannten."
+ },
+ {
+  "video": "03",
+  "datei": "8e2563433e301da2.mp3",
+  "text": "Um drei Unbekannte eindeutig zu bestimmen, braucht man drei Gleichungen. Diese bilden ein lineares Gleichungssystem, das wir dann lösen."
+ },
+ {
+  "video": "03",
+  "datei": "3b9096e3225c5bb9.mp3",
+  "text": "Zum Lösen eliminierst du nacheinander Variablen. Entweder du löst eine Gleichung nach einer Variable auf und setzt sie ein, oder du addierst oder subtrahierst Gleichungen so, dass eine Variable wegfällt."
+ },
+ {
+  "video": "03",
+  "datei": "f64b9a0bfae5ea70.mp3",
+  "text": "Ein einfaches Beispiel. Gesucht ist eine Parabel mit dem Scheitel eins, zwei, die durch den Punkt null, drei geht."
+ },
+ {
+  "video": "03",
+  "datei": "c40c57579b07de72.mp3",
+  "text": "Der Ansatz für eine Parabel ist a x Quadrat plus b x plus c. Die Ableitung schreiben wir gleich dazu: zwei a x plus b."
+ },
+ {
+  "video": "03",
+  "datei": "4bb674685516aa05.mp3",
+  "text": "Jetzt übersetzen. Der Punkt null, drei liefert c gleich drei. Der Scheitel liefert zwei Gleichungen: f von eins gleich zwei, also a plus b plus c gleich zwei. Und weil der Scheitel ein Extrempunkt ist, ist dort die Steigung null: zwei a plus b gleich null."
+ },
+ {
+  "video": "03",
+  "datei": "fdd2ae590814e3d7.mp3",
+  "text": "Mit c gleich drei wird die zweite Gleichung zu a plus b gleich minus eins. Ziehen wir diese Gleichung von zwei a plus b gleich null ab, fällt b weg und es bleibt a gleich eins. Eingesetzt ergibt sich b gleich minus zwei."
+ },
+ {
+  "video": "03",
+  "datei": "87428a4e84fb3611.mp3",
+  "text": "Die Lösung lautet f von x gleich x Quadrat minus zwei x plus drei. Mach immer die Probe: f von eins ist zwei, und f Strich von eins ist null. Passt. Genauso funktionieren auch die Aufgaben im Test, nur mit mehr Unbekannten."
+ },
+ {
+  "video": "03",
+  "datei": "7b59bdb752e84e6c.mp3",
+  "text": "Bei einer Steckbriefaufgabe kennst du Eigenschaften eines Graphen, zum Beispiel Punkte, Extrempunkte oder Wendepunkte. Gesucht ist der Funktionsterm."
+ },
+ {
+  "video": "03",
+  "datei": "0277e1b36c74dbdc.mp3",
+  "text": "Zuerst brauchst du den allgemeinen Ansatz. Für Grad drei: a x hoch drei plus b x Quadrat plus c x plus d. Das sind vier Unbekannte, also brauchst du vier Bedingungen."
+ },
+ {
+  "video": "03",
+  "datei": "8ac310f1764a61f5.mp3",
+  "text": "Ist der Graph achsensymmetrisch zur y Achse, kommen nur gerade Potenzen vor. Bei Grad vier also a x hoch vier plus b x Quadrat plus c. Punktsymmetrisch zum Ursprung heißt: nur ungerade Potenzen."
+ },
+ {
+  "video": "03",
+  "datei": "ddce9483572ff5db.mp3",
+  "text": "Schreib immer zuerst die Ableitungen allgemein auf. Bei Grad drei: f Strich gleich drei a x Quadrat plus zwei b x plus c, und f zwei Strich gleich sechs a x plus zwei b."
+ },
+ {
+  "video": "03",
+  "datei": "8cbdbd0f9ef16387.mp3",
+  "text": "Jetzt übersetzen wir Text in Gleichungen. Ein Punkt auf dem Graphen bedeutet: f von x null gleich y null."
+ },
+ {
+  "video": "03",
+  "datei": "e283307260377162.mp3",
+  "text": "Ein Extrempunkt liefert zwei Gleichungen: den Punkt selbst, und dass die Steigung dort null ist."
+ },
+ {
+  "video": "03",
+  "datei": "20770649b6a80153.mp3",
+  "text": "Ein Wendepunkt liefert ebenfalls zwei Gleichungen: den Punkt, und f zwei Strich gleich null."
+ },
+ {
+  "video": "03",
+  "datei": "cd7f4bc1fd04b67e.mp3",
+  "text": "Eine Wendetangente mit Steigung m bedeutet: f Strich an der Wendestelle ist m."
+ },
+ {
+  "video": "03",
+  "datei": "558ef0be078e2030.mp3",
+  "text": "Ein Terrassenpunkt liefert sogar drei Gleichungen. Und wenn der Graph die x Achse berührt, ist dort sowohl f als auch f Strich null."
+ },
+ {
+  "video": "03",
+  "datei": "2a19314d0863f729.mp3",
+  "text": "Aufgabe vier. Der Wendepunkt eins, zwei liefert f von eins gleich zwei und f zwei Strich von eins gleich null."
+ },
+ {
+  "video": "03",
+  "datei": "1a2605340b28e7ef.mp3",
+  "text": "Die Wendetangente hat die Steigung minus drei, also f Strich von eins gleich minus drei. Und der Punkt minus eins, sechs liefert f von minus eins gleich sechs."
+ },
+ {
+  "video": "03",
+  "datei": "22ee05d4e6d8488a.mp3",
+  "text": "Jetzt setzen wir ein. Eins: a plus b plus c plus d gleich zwei. Zwei: sechs a plus zwei b gleich null. Drei: drei a plus zwei b plus c gleich minus drei. Vier: minus a plus b minus c plus d gleich sechs. Achtung bei minus eins: Ungerade Potenzen werden negativ. Fertig, lösen war nicht verlangt."
+ },
+ {
+  "video": "03",
+  "datei": "4f4d366c3ef00e39.mp3",
+  "text": "Aufgabe fünf. Der Graph ist achsensymmetrisch, also k von x gleich a x hoch vier plus b x Quadrat plus c. Die Ableitung ist vier a x hoch drei plus zwei b x."
+ },
+ {
+  "video": "03",
+  "datei": "bc723ce71199fa04.mp3",
+  "text": "Bedingungen: Der Schnittpunkt mit der y Achse gibt c gleich eins. Der Tiefpunkt zwei, minus drei gibt sechzehn a plus vier b plus c gleich minus drei, und die waagrechte Tangente dort gibt zweiunddreißig a plus vier b gleich null. Wegen der Symmetrie reichen drei Bedingungen."
+ },
+ {
+  "video": "03",
+  "datei": "9666d447c2697e9a.mp3",
+  "text": "Wir setzen c gleich eins ein: sechzehn a plus vier b gleich minus vier. Ziehen wir diese Gleichung von Gleichung drei ab, fällt b weg: sechzehn a gleich vier, also a gleich ein Viertel. Eingesetzt ergibt sich b gleich minus zwei."
+ },
+ {
+  "video": "03",
+  "datei": "022d87a1073c50f9.mp3",
+  "text": "Also ist k von x gleich ein Viertel x hoch vier minus zwei x Quadrat plus eins. Zur Probe: k zwei Strich von zwei ist acht, also größer null. Es ist wirklich ein Tiefpunkt."
+ },
+ {
+  "video": "03",
+  "datei": "991cf6d9be111c40.mp3",
+  "text": "Aufgabe sechs: ein Flowtrail im Bikepark. x ist die waagrechte Entfernung in Einheiten von zehn Metern, h die Höhe in Metern. h von null gleich acht heißt: Der Start liegt acht Meter über dem Ziel. h Strich von eins gleich null heißt: Nach zehn Metern verläuft der Trail waagrecht, dort ist die Kuppe."
+ },
+ {
+  "video": "03",
+  "datei": "1c4a24b6e5abd8ee.mp3",
+  "text": "h von drei gleich fünf Komma sieben fünf: Nach dreißig Metern ist der Trail fünf Komma sieben fünf Meter hoch. h zwei Strich von drei gleich null: Dort ändert sich die Krümmung, die Kuppe geht in die Senke über. Das ist ein Wendepunkt."
+ },
+ {
+  "video": "03",
+  "datei": "b70f9e877fcaf32e.mp3",
+  "text": "Das Gleichungssystem: d gleich acht. Drei a plus zwei b plus c gleich null. Siebenundzwanzig a plus neun b plus drei c plus d gleich fünf Komma sieben fünf. Und achtzehn a plus zwei b gleich null."
+ },
+ {
+  "video": "03",
+  "datei": "8ce45919940eeb18.mp3",
+  "text": "Aus Gleichung vier folgt b gleich minus neun a. In Gleichung zwei eingesetzt: c gleich fünfzehn a. Alles in Gleichung drei: minus neun a gleich minus zwei Komma zwei fünf, also a gleich ein Viertel."
+ },
+ {
+  "video": "03",
+  "datei": "3e3c3a4065c9a51f.mp3",
+  "text": "Damit ist h von x gleich ein Viertel x hoch drei minus neun Viertel x Quadrat plus fünfzehn Viertel x plus acht."
+ },
+ {
+  "video": "03",
+  "datei": "00df931ee7fc4446.mp3",
+  "text": "Ableiten und Faktorisieren: h Strich gleich drei Viertel mal x minus eins mal x minus fünf. Bei eins liegt der Hochpunkt mit neun Komma sieben fünf Metern, bei fünf der Tiefpunkt mit eins Komma sieben fünf Metern."
+ },
+ {
+  "video": "03",
+  "datei": "fd847504c5c7c087.mp3",
+  "text": "Die Ränder: Am Start acht Meter, danach steigt der Trail, also ein Randtiefpunkt. Am Ende drei Komma fünf Meter, der Trail steigt zum Rand hin, also ein Randhochpunkt. Die Wertemenge ist von eins Komma sieben fünf bis neun Komma sieben fünf. Der Trail liegt immer zwischen diesen Höhen."
+ },
+ {
+  "video": "03",
+  "datei": "6922848e5fbc02d1.mp3",
+  "text": "Das größte Gefälle liegt am Wendepunkt bei drei. h Strich von drei ist minus drei. Das heißt drei Meter Höhenverlust auf zehn Meter, also dreißig Prozent. Das ist weniger als fünfunddreißig Prozent. Die Vorgabe ist eingehalten."
+ },
+ {
+  "video": "03",
+  "datei": "7abee8170769bfe1.mp3",
+  "text": "Die mittlere Änderungsrate zwischen Kuppe und Senke ist die Differenz der Höhen geteilt durch die Differenz der x Werte: minus acht durch vier, also minus zwei. Im Mittel fällt der Trail also zwanzig Prozent, weniger als an der steilsten Stelle."
+ },
+ {
+  "video": "03",
+  "datei": "4c0c1148f0a89a82.mp3",
+  "text": "Zusammenfassung. Erst den Ansatz und die Ableitungen allgemein aufschreiben."
+ },
+ {
+  "video": "03",
+  "datei": "04db8c8388f024fc.mp3",
+  "text": "Extrempunkte und Wendepunkte liefern jeweils zwei Gleichungen."
+ },
+ {
+  "video": "03",
+  "datei": "f8556d802664a0bb.mp3",
+  "text": "Beim Lösen mit den einfachen Gleichungen anfangen, einsetzen, und am Ende eine Probe machen."
+ },
+ {
+  "video": "03",
+  "datei": "e2f3cce99b4c99fc.mp3",
+  "text": "Und im Sachzusammenhang: h Strich ist die Steigung, der Wendepunkt ist die steilste Stelle, und die mittlere Änderungsrate ist die durchschnittliche Steigung. Im nächsten Video: Optimierung."
+ },
+ {
+  "video": "04",
+  "datei": "0e4685e2474c2162.mp3",
+  "text": "Hallo! Video 4 von 7. In diesem Video geht es um das Thema: Optimierung – Extremwertaufgaben. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgaben 7, 8 und 9 aus der gemischten Übung."
+ },
+ {
+  "video": "04",
+  "datei": "ffebfd4672a756d5.mp3",
+  "text": "Bei einer Optimierungsaufgabe soll eine Größe so groß oder so klein wie möglich werden, zum Beispiel ein Volumen, eine Fläche oder Kosten. Mathematisch suchen wir also das globale Maximum oder Minimum einer Funktion."
+ },
+ {
+  "video": "04",
+  "datei": "4a4bd0aed9c650b7.mp3",
+  "text": "Das Problem: Die Größe hängt meist von zwei Variablen ab, zum Beispiel Länge und Breite. Ableiten können wir aber nur eine Funktion mit einer Variable. Deshalb brauchen wir die Nebenbedingung aus dem Text, die beide Variablen verbindet."
+ },
+ {
+  "video": "04",
+  "datei": "aa961c4b24912288.mp3",
+  "text": "Und warum prüft man die Ränder? Weil die Ableitung nur Hügel und Täler findet. Das absolute Maximum könnte aber auch am Rand des sinnvollen Bereichs liegen. Erst der Vergleich zeigt, welcher Wert wirklich der größte ist."
+ },
+ {
+  "video": "04",
+  "datei": "9c04cf0c72ca2b57.mp3",
+  "text": "Ein einfaches Beispiel. Ein rechteckiges Beet soll mit zwanzig Metern Zaun umrandet werden. Wie lang müssen die Seiten sein, damit die Fläche möglichst groß wird?"
+ },
+ {
+  "video": "04",
+  "datei": "e66f4913d5928c50.mp3",
+  "text": "Die Hauptbedingung ist die Fläche: A gleich a mal b. Die Nebenbedingung ist der Umfang: zwei a plus zwei b gleich zwanzig. Nach b aufgelöst: b gleich zehn minus a."
+ },
+ {
+  "video": "04",
+  "datei": "463506fadd37cb6d.mp3",
+  "text": "Eingesetzt ergibt sich die Zielfunktion A von a gleich zehn a minus a Quadrat. Die Seite a muss größer als null und kleiner als zehn sein, sonst gibt es kein Rechteck."
+ },
+ {
+  "video": "04",
+  "datei": "6a36bff981a1c3bb.mp3",
+  "text": "Ableiten: zehn minus zwei a. Gleich null gesetzt ergibt a gleich fünf. Die zweite Ableitung ist minus zwei, also negativ. Es ist ein Maximum."
+ },
+ {
+  "video": "04",
+  "datei": "f84935a42c662b55.mp3",
+  "text": "An den Rändern geht die Fläche gegen null, also ist das Maximum bei fünf das absolute Maximum. Mit b gleich fünf ergibt sich eine Fläche von fünfundzwanzig Quadratmetern. Antwort: Das Beet muss ein Quadrat mit fünf Metern Seitenlänge sein. Genau nach diesem Rezept lösen wir jetzt die Testaufgaben."
+ },
+ {
+  "video": "04",
+  "datei": "3b676de6d3c96b08.mp3",
+  "text": "Optimierungsaufgaben laufen immer nach demselben Rezept. Erstens eine Skizze. Zweitens die Hauptbedingung: die Formel für die Größe, die möglichst groß oder klein werden soll. Sie enthält meistens zwei Variablen."
+ },
+ {
+  "video": "04",
+  "datei": "0bb03fd76c629f37.mp3",
+  "text": "Drittens die Nebenbedingung. Sie steht im Text, zum Beispiel: Es gibt genau zwölf Quadratmeter Blech. Diese lösen wir nach der störenden Variable auf."
+ },
+ {
+  "video": "04",
+  "datei": "905671eff108ba47.mp3",
+  "text": "Viertens setzen wir ein und erhalten die Zielfunktion mit nur einer Variable. Fünftens legen wir die Definitionsmenge fest."
+ },
+ {
+  "video": "04",
+  "datei": "9afed586e900d0ec.mp3",
+  "text": "Sechstens ableiten, gleich null setzen, die Art bestimmen. Siebtens die Ränder prüfen, denn nur so weißt du, ob es das absolute Maximum ist. Und achtens: alle gesuchten Größen berechnen und einen Antwortsatz schreiben."
+ },
+ {
+  "video": "04",
+  "datei": "380e2cf1d4f5abe9.mp3",
+  "text": "Aufgabe sieben: ein oben offenes Becken mit quadratischer Grundfläche. Hauptbedingung: Volumen gleich x Quadrat mal h."
+ },
+ {
+  "video": "04",
+  "datei": "b2ad19bc04c1f4c5.mp3",
+  "text": "Nebenbedingung: Das Blech reicht für den Boden, x Quadrat, und vier Seitenwände, jeweils x mal h. Zusammen zwölf. Aufgelöst nach h: h gleich zwölf minus x Quadrat, geteilt durch vier x."
+ },
+ {
+  "video": "04",
+  "datei": "e157b4a7d49ab432.mp3",
+  "text": "Eingesetzt kürzt sich ein x weg. Wir erhalten V von x gleich drei x minus ein Viertel x hoch drei. Die Definitionsmenge ist laut Text von eins bis zwei Komma sechs."
+ },
+ {
+  "video": "04",
+  "datei": "ef2225e6a333cefc.mp3",
+  "text": "Ableitung: drei minus drei Viertel x Quadrat gleich null. Also x Quadrat gleich vier und x gleich zwei. Minus zwei liegt nicht in der Definitionsmenge."
+ },
+ {
+  "video": "04",
+  "datei": "bd5a3de8170d9b5d.mp3",
+  "text": "Die zweite Ableitung bei zwei ist minus drei, also ein Hochpunkt mit Volumen vier. Die Ränder liefern zwei Komma sieben fünf und etwa drei Komma vier eins. Beide sind kleiner, also ist vier das absolute Maximum."
+ },
+ {
+  "video": "04",
+  "datei": "a33808fbab327bf0.mp3",
+  "text": "Die Höhe ist zwölf minus vier, geteilt durch acht, also ein Meter. Das größte Becken ist zwei mal zwei mal ein Meter groß und fasst vier Kubikmeter."
+ },
+ {
+  "video": "04",
+  "datei": "4f68926d1a44346a.mp3",
+  "text": "In sieben Punkt drei soll die Seitenlänge mindestens zwei Komma fünf Meter sein. Der Hochpunkt liegt jetzt außerhalb. Für x größer zwei ist V Strich negativ, V fällt dort streng monoton. Also liegt das Maximum am linken Rand."
+ },
+ {
+  "video": "04",
+  "datei": "0bae2d780d6aef93.mp3",
+  "text": "Für x gleich zwei Komma fünf ist das Volumen etwa drei Komma fünf neun Kubikmeter, die Höhe null Komma fünf sieben fünf Meter."
+ },
+ {
+  "video": "04",
+  "datei": "22273bfe49b56f84.mp3",
+  "text": "Aufgabe acht: Aus einem Betonzylinder wird ein Kegel ausgespart. Hauptbedingung ist das Kegelvolumen: ein Drittel pi r Quadrat h. Nebenbedingung: Durchmesser plus Höhe ergibt sechzig, also zwei r plus h gleich sechzig, und h gleich sechzig minus zwei r."
+ },
+ {
+  "video": "04",
+  "datei": "c995c1c99e491293.mp3",
+  "text": "Einsetzen ergibt V von r gleich pi mal zwanzig r Quadrat minus zwei Drittel r hoch drei, mit r zwischen zehn und fünfundzwanzig."
+ },
+ {
+  "video": "04",
+  "datei": "20c8fda49ae09d19.mp3",
+  "text": "Die Ableitung ist zwei pi r mal zwanzig minus r. Null ist sie bei r gleich zwanzig. Die zweite Ableitung ist dort negativ, also ein Maximum."
+ },
+ {
+  "video": "04",
+  "datei": "7273fa41d175eb76.mp3",
+  "text": "Radius und Höhe sind dann jeweils zwanzig Zentimeter. Das Volumen ist achttausend Drittel pi, ungefähr achttausenddreihundertachtundsiebzig Kubikzentimeter, also etwa acht Komma vier Liter. Die Randwerte sind kleiner."
+ },
+ {
+  "video": "04",
+  "datei": "7a74afe431de347c.mp3",
+  "text": "Der Beton ist Zylinder minus Kegel, also zwei Drittel pi r Quadrat h. Das sind etwa sechzehn Komma acht Liter."
+ },
+ {
+  "video": "04",
+  "datei": "8ab3caf1a278dd91.mp3",
+  "text": "Aufgabe neun: Das Haus ist ein liegendes Prisma. Volumen gleich Stirnfläche mal Länge zwei x. Die Stirnfläche besteht aus dem Rechteck x mal y und dem Dreieck ein halb mal x mal ein halb x."
+ },
+ {
+  "video": "04",
+  "datei": "4381db1d87657c77.mp3",
+  "text": "Nebenbedingung: Breite plus Wandhöhe plus Dachhöhe ergibt sechs. Also y gleich sechs minus eins Komma fünf x."
+ },
+ {
+  "video": "04",
+  "datei": "d1de56d0db9eb88c.mp3",
+  "text": "Eingesetzt ergibt sich V von x gleich minus zwei Komma fünf x hoch drei plus zwölf x Quadrat. Die Definitionsmenge: x größer null und y größer null, also x kleiner vier. Offenes Intervall von null bis vier."
+ },
+ {
+  "video": "04",
+  "datei": "821a984aaceca13b.mp3",
+  "text": "Die Ableitung ist null bei x gleich drei Komma zwei. Das Volumen ist dort vierzig Komma neun sechs. An den Rändern geht das Volumen gegen null beziehungsweise gegen zweiunddreißig, beides kleiner. Also absolutes Maximum."
+ },
+ {
+  "video": "04",
+  "datei": "7660df11a607058d.mp3",
+  "text": "Das Haus ist dann drei Komma zwei Meter breit, die Wand ist eins Komma zwei Meter hoch, der First zwei Komma acht Meter, und das Haus ist sechs Komma vier Meter lang."
+ },
+ {
+  "video": "04",
+  "datei": "151e8a040a3eaad8.mp3",
+  "text": "Zusammenfassung: Hauptbedingung, Nebenbedingung, Zielfunktion und Definitionsmenge."
+ },
+ {
+  "video": "04",
+  "datei": "a99a73f568131e32.mp3",
+  "text": "Ränder immer vergleichen, sonst ist das Maximum nicht sicher absolut."
+ },
+ {
+  "video": "04",
+  "datei": "cac4068d2c0e36b0.mp3",
+  "text": "Liegt der Hochpunkt außerhalb, argumentierst du mit der Monotonie, und das Maximum liegt am Rand."
+ },
+ {
+  "video": "04",
+  "datei": "5a00a6b1c35ae22a.mp3",
+  "text": "Und die Volumenformeln musst du sicher können. Weiter geht es mit Stochastik und dem Baumdiagramm."
+ },
+ {
+  "video": "05",
+  "datei": "618b95824dc2a0dc.mp3",
+  "text": "Hallo! Video 5 von 7. In diesem Video geht es um das Thema: Baumdiagramm und Pfadregeln. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgabe 10 aus der gemischten Übung."
+ },
+ {
+  "video": "05",
+  "datei": "f4e2aa47ba1d5dad.mp3",
+  "text": "Bevor wir zur Aufgabe kommen, die Grundlagen. Ein Baumdiagramm stellt ein Zufallsexperiment dar, das in mehreren Stufen abläuft. Jede Stufe ist eine Verzweigung, an jedem Ast steht die Wahrscheinlichkeit für dieses Ergebnis."
+ },
+ {
+  "video": "05",
+  "datei": "695f7f2358a6def2.mp3",
+  "text": "Beispiel: Wir werfen eine Münze zweimal. K steht für Kopf, Z für Zahl. Es entstehen vier Pfade: Kopf Kopf, Kopf Zahl, Zahl Kopf und Zahl Zahl."
+ },
+ {
+  "video": "05",
+  "datei": "189e2890e91e027e.mp3",
+  "text": "Warum multipliziert man entlang eines Pfades? In der Hälfte aller Fälle kommt zuerst Kopf. Und davon wieder in der Hälfte der Fälle noch einmal Kopf. Die Hälfte von der Hälfte ist ein Viertel. Multiplizieren heißt also: Anteil vom Anteil."
+ },
+ {
+  "video": "05",
+  "datei": "c5dfe43d24b5ffad.mp3",
+  "text": "Und warum addiert man? Das Ereignis genau einmal Kopf tritt bei zwei verschiedenen Pfaden ein: Kopf Zahl oder Zahl Kopf. Beide Möglichkeiten zählen, also addieren wir: ein Viertel plus ein Viertel gleich ein halb."
+ },
+ {
+  "video": "05",
+  "datei": "1ba4e43d5e6a05d6.mp3",
+  "text": "Und mindestens einmal Kopf? Das Gegenteil davon ist keinmal Kopf, also nur der Pfad Zahl Zahl. Deshalb ist die Wahrscheinlichkeit eins minus ein Viertel, also drei Viertel. Das ist das Gegenereignis."
+ },
+ {
+  "video": "05",
+  "datei": "82d1e270ad868700.mp3",
+  "text": "Ganz wichtig ist der Unterschied zwischen mit und ohne Zurücklegen. Legt man das gezogene Los zurück, sieht die Box beim nächsten Zug genauso aus wie vorher. Die Wahrscheinlichkeiten bleiben gleich."
+ },
+ {
+  "video": "05",
+  "datei": "a0e505cdee2af8a2.mp3",
+  "text": "Ohne Zurücklegen ist nach jedem Zug ein Los weniger in der Box. Der Nenner wird also um eins kleiner. Und der Zähler hängt davon ab, was vorher gezogen wurde. Genau diese Situation haben wir im Test."
+ },
+ {
+  "video": "05",
+  "datei": "4ed1523dbe750b8b.mp3",
+  "text": "In Aufgabe zehn liegen zehn Lose in einer Box, vier Gewinne und sechs Nieten. Mia zieht drei Lose nacheinander, ohne sie zurückzulegen."
+ },
+ {
+  "video": "05",
+  "datei": "392173c45a501e86.mp3",
+  "text": "Ohne Zurücklegen heißt: Nach jedem Zug ist ein Los weniger in der Box. Deshalb ändern sich Zähler und Nenner von Stufe zu Stufe."
+ },
+ {
+  "video": "05",
+  "datei": "f38c0b70bc6816cd.mp3",
+  "text": "Beim ersten Zug ist die Wahrscheinlichkeit für Gewinn vier Zehntel, für Niete sechs Zehntel. Wurde ein Gewinn gezogen, sind noch drei Gewinne unter neun Losen. Also drei Neuntel für Gewinn und sechs Neuntel für Niete."
+ },
+ {
+  "video": "05",
+  "datei": "d84a8c7a4b950774.mp3",
+  "text": "Zur Kontrolle: Die Wahrscheinlichkeiten an den Ästen eines Knotens ergeben zusammen immer eins."
+ },
+ {
+  "video": "05",
+  "datei": "a9ebd7028e50ac23.mp3",
+  "text": "Die erste Pfadregel: Die Wahrscheinlichkeit eines Pfades erhältst du, indem du die Wahrscheinlichkeiten entlang des Pfades multiplizierst."
+ },
+ {
+  "video": "05",
+  "datei": "6c3bc2e6fc3101a7.mp3",
+  "text": "Die zweite Pfadregel: Gehören mehrere Pfade zu einem Ereignis, addierst du ihre Wahrscheinlichkeiten."
+ },
+ {
+  "video": "05",
+  "datei": "5e4a81d0edca4f0f.mp3",
+  "text": "Und der wichtigste Trick: das Gegenereignis. Eins minus die Wahrscheinlichkeit des Gegenereignisses. Das lohnt sich immer dann, wenn das Gegenereignis weniger Pfade hat."
+ },
+ {
+  "video": "05",
+  "datei": "41a1cfc542da3d88.mp3",
+  "text": "Gesucht ist die Wahrscheinlichkeit für ein oder zwei Gewinnlose. Das sind sechs Pfade, ziemlich viel. Das Gegenereignis ist: kein Gewinn oder drei Gewinne. Das sind nur zwei Pfade, nämlich Niete Niete Niete und Gewinn Gewinn Gewinn."
+ },
+ {
+  "video": "05",
+  "datei": "3604c5fef270ef4a.mp3",
+  "text": "Niete Niete Niete: sechs Zehntel mal fünf Neuntel mal vier Achtel. Das sind hundertzwanzig durch siebenhundertzwanzig, gekürzt ein Sechstel."
+ },
+ {
+  "video": "05",
+  "datei": "00f273ccd8544fe8.mp3",
+  "text": "Gewinn Gewinn Gewinn: vier Zehntel mal drei Neuntel mal zwei Achtel. Das sind vierundzwanzig durch siebenhundertzwanzig, also ein Dreißigstel."
+ },
+ {
+  "video": "05",
+  "datei": "57bbeb4190d5b0e3.mp3",
+  "text": "Also ist die gesuchte Wahrscheinlichkeit eins minus ein Sechstel minus ein Dreißigstel. Auf den Nenner dreißig gebracht: eins minus sechs Dreißigstel, das sind vierundzwanzig Dreißigstel, also vier Fünftel oder null Komma acht."
+ },
+ {
+  "video": "05",
+  "datei": "7f0b362849abe48f.mp3",
+  "text": "Ein Tipp für den direkten Weg: Alle Pfade mit genau einem Gewinn haben dieselbe Wahrscheinlichkeit, nur die Zähler stehen in anderer Reihenfolge. Du rechnest also drei mal einen Pfad. Genau ein Gewinn ergibt ein halb, genau zwei Gewinne drei Zehntel. Zusammen wieder null Komma acht."
+ },
+ {
+  "video": "05",
+  "datei": "a90b7098f573c940.mp3",
+  "text": "Warum ist das keine Bernoulli Kette? Bei einer Bernoulli Kette muss die Trefferwahrscheinlichkeit auf jeder Stufe gleich sein. Hier ändert sie sich: vier Zehntel, dann drei Neuntel oder vier Neuntel."
+ },
+ {
+  "video": "05",
+  "datei": "3da611e7ba40e111.mp3",
+  "text": "Legt Mia jedes Los zurück, bleibt die Wahrscheinlichkeit null Komma vier. Dann ist es eine Bernoulli Kette. Gegenereignis wieder: eins minus null Komma sechs hoch drei minus null Komma vier hoch drei. Das ergibt null Komma sieben zwei."
+ },
+ {
+  "video": "05",
+  "datei": "004ff99652fa74f7.mp3",
+  "text": "Bei tausend Losen mit vierhundert Gewinnen ändert sich die Wahrscheinlichkeit durch das Ziehen kaum: von null Komma vier auf etwa null Komma drei neun neun vier. Sie ist praktisch konstant, deshalb darf man näherungsweise mit der Bernoulli Formel rechnen. Exakt ergäbe sich null Komma sieben zwei null sieben zwei statt null Komma sieben zwei."
+ },
+ {
+  "video": "05",
+  "datei": "66e31e5d15583048.mp3",
+  "text": "Zusammenfassung: Entlang eines Pfades multiplizieren, über mehrere Pfade addieren."
+ },
+ {
+  "video": "05",
+  "datei": "e8bad45d03bc1688.mp3",
+  "text": "Das Gegenereignis spart oft viel Arbeit."
+ },
+ {
+  "video": "05",
+  "datei": "ec33dafe51c0715a.mp3",
+  "text": "Ohne Taschenrechner: Brüche vor dem Multiplizieren kürzen."
+ },
+ {
+  "video": "05",
+  "datei": "e6e8a870d2b18c27.mp3",
+  "text": "Und ohne Zurücklegen ist es keine Bernoulli Kette, außer die Gesamtheit ist sehr groß. Im nächsten Video: die Bernoulli Kette mit dem Tafelwerk."
+ },
+ {
+  "video": "06",
+  "datei": "e0203ed26201399d.mp3",
+  "text": "Hallo! Video 6 von 7. In diesem Video geht es um das Thema: Bernoulli Kette, Binomialverteilung und Tafelwerk. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgaben elf Punkt eins und elf Punkt zwei aus der gemischten Übung."
+ },
+ {
+  "video": "06",
+  "datei": "b1fd570e07978099.mp3",
+  "text": "Bevor wir die Formel benutzen, verstehen wir, woher sie kommt. Beispiel: Wir würfeln dreimal. Ein Treffer ist eine Sechs, die Wahrscheinlichkeit dafür ist ein Sechstel. Wie wahrscheinlich sind genau zwei Sechsen?"
+ },
+ {
+  "video": "06",
+  "datei": "7006e363c59c6370.mp3",
+  "text": "Wir suchen alle Pfade mit genau zwei Treffern: Treffer Treffer Niete, Treffer Niete Treffer und Niete Treffer Treffer. Das sind drei Pfade. Genau diese Anzahl liefert der Binomialkoeffizient drei über zwei."
+ },
+ {
+  "video": "06",
+  "datei": "51666570f4466801.mp3",
+  "text": "Jeder dieser Pfade hat dieselbe Wahrscheinlichkeit: zweimal ein Sechstel für die Treffer und einmal fünf Sechstel für die Niete. Die Reihenfolge ändert am Produkt nichts."
+ },
+ {
+  "video": "06",
+  "datei": "0183a975b9614fb9.mp3",
+  "text": "Also ist die Wahrscheinlichkeit drei mal ein Sechsunddreißigstel mal fünf Sechstel, das sind fünfzehn durch zweihundertsechzehn, ungefähr null Komma null sechs neun."
+ },
+ {
+  "video": "06",
+  "datei": "e8569927efc7f156.mp3",
+  "text": "Und genau das ist die Bernoulli Formel: Anzahl der passenden Pfade mal die Wahrscheinlichkeit eines Pfades. Bei fünfzig Stufen kann man das nicht mehr von Hand zählen. Deshalb gibt es das Tafelwerk."
+ },
+ {
+  "video": "06",
+  "datei": "235a3fb2beb9196a.mp3",
+  "text": "Eine Bernoulli Kette liegt vor, wenn drei Dinge erfüllt sind. Erstens: Jede Stufe hat genau zwei Ausgänge, Treffer oder Niete."
+ },
+ {
+  "video": "06",
+  "datei": "17843abf041b0e06.mp3",
+  "text": "Zweitens: Die Trefferwahrscheinlichkeit p ist auf jeder Stufe gleich, die Stufen sind unabhängig."
+ },
+ {
+  "video": "06",
+  "datei": "4b27af4b57fc82cd.mp3",
+  "text": "Und drittens: Uns interessiert nur die Anzahl der Treffer, nicht ihre Reihenfolge."
+ },
+ {
+  "video": "06",
+  "datei": "5a560e91594b94e9.mp3",
+  "text": "In Aufgabe elf werden fünfzig Becher ausgegeben. Zwanzig Prozent werden nicht zurückgebracht. X zählt die nicht zurückgebrachten Becher. Also n gleich fünfzig und p gleich null Komma zwei."
+ },
+ {
+  "video": "06",
+  "datei": "a34b658750a3ec94.mp3",
+  "text": "Die Bernoulli Formel: Die Wahrscheinlichkeit für genau k Treffer ist n über k, mal p hoch k, mal eins minus p hoch n minus k."
+ },
+ {
+  "video": "06",
+  "datei": "ec26c29583b0c052.mp3",
+  "text": "Der Binomialkoeffizient n über k zählt, wie viele Pfade genau k Treffer haben. Jeder dieser Pfade hat dieselbe Wahrscheinlichkeit."
+ },
+ {
+  "video": "06",
+  "datei": "64e72345eb38bb20.mp3",
+  "text": "Im Tafelwerk steht außerdem die kumulierte Verteilung F. F von n, p, k ist die Wahrscheinlichkeit für höchstens k Treffer, also die Summe von null bis k."
+ },
+ {
+  "video": "06",
+  "datei": "4177b77ba0f339ac.mp3",
+  "text": "Der Erwartungswert ist n mal p, hier zehn. Im Diagramm siehst du: Die höchsten Balken liegen um zehn herum."
+ },
+ {
+  "video": "06",
+  "datei": "7c294e0a1182fac3.mp3",
+  "text": "Jetzt das Wichtigste: die Übersetzung vom Text zum Tafelwerk. Höchstens k heißt X kleiner gleich k, das ist direkt F von k."
+ },
+ {
+  "video": "06",
+  "datei": "5daa6ed92cecd55f.mp3",
+  "text": "Weniger als k heißt höchstens k minus eins, also F von k minus eins."
+ },
+ {
+  "video": "06",
+  "datei": "da0383d9931fb38a.mp3",
+  "text": "Mindestens k heißt: eins minus höchstens k minus eins. Also eins minus F von k minus eins. Hier passieren die meisten Fehler!"
+ },
+ {
+  "video": "06",
+  "datei": "7f4113667f492c98.mp3",
+  "text": "Mehr als k heißt mindestens k plus eins, also eins minus F von k."
+ },
+ {
+  "video": "06",
+  "datei": "4031d77e8cd3aab2.mp3",
+  "text": "Zwischen a und b einschließlich: F von b minus F von a minus eins. Und genau k: B von k, oder F von k minus F von k minus eins."
+ },
+ {
+  "video": "06",
+  "datei": "f37bc522192d3e6c.mp3",
+  "text": "Jetzt Aufgabe elf Punkt eins. a: genau zehn Becher. B von fünfzig, null Komma zwei, zehn gleich null Komma eins drei neun acht zwei."
+ },
+ {
+  "video": "06",
+  "datei": "7b7aa29f273bc6d6.mp3",
+  "text": "b: höchstens acht. Direkt F von acht: null Komma drei null sieben drei drei."
+ },
+ {
+  "video": "06",
+  "datei": "a228ffa3055d6bcd.mp3",
+  "text": "c: mindestens zwölf. Eins minus F von elf, nicht von zwölf! Eins minus null Komma sieben eins null sechs sieben ergibt null Komma zwei acht neun drei drei."
+ },
+ {
+  "video": "06",
+  "datei": "f785fe30f29e61e7.mp3",
+  "text": "d: mehr als fünf und weniger als fünfzehn heißt sechs bis vierzehn. F von vierzehn minus F von fünf: null Komma acht neun eins zwei fünf."
+ },
+ {
+  "video": "06",
+  "datei": "3ed07e5ea04a5f34.mp3",
+  "text": "e ist eine Falle: Mindestens achtzig Prozent werden zurückgebracht. Achtzig Prozent von fünfzig sind vierzig. Mindestens vierzig zurück heißt höchstens zehn nicht zurück. Also F von zehn gleich null Komma fünf acht drei fünf sechs."
+ },
+ {
+  "video": "06",
+  "datei": "fb63d3bfa61693c7.mp3",
+  "text": "f: Mehr als fünfundvierzig zurück heißt mindestens sechsundvierzig zurück, also höchstens vier nicht zurück. F von vier gleich null Komma null eins acht fünf null. Merke: zurück plus nicht zurück ergibt immer n."
+ },
+ {
+  "video": "06",
+  "datei": "80c2ee1443b3737f.mp3",
+  "text": "In elf Punkt zwei geht es rückwärts: vom Term zum Text. a: X kleiner acht heißt weniger als acht Becher werden nicht zurückgebracht. F von sieben gleich null Komma eins neun null vier eins."
+ },
+ {
+  "video": "06",
+  "datei": "9c935e6ed4ebd25a.mp3",
+  "text": "b: eins minus F von vierzehn heißt mehr als vierzehn nicht zurück. c: null Komma acht hoch fünfzig heißt, alle fünfzig Becher werden zurückgebracht. Das ist ungefähr null Komma null null null null eins."
+ },
+ {
+  "video": "06",
+  "datei": "858f39450cf55d31.mp3",
+  "text": "d: eins minus null Komma acht hoch fünfzig ist das Gegenereignis von alle zurück, also mindestens ein Becher wird nicht zurückgebracht."
+ },
+ {
+  "video": "06",
+  "datei": "e57d7d6f90995d57.mp3",
+  "text": "e: Das ist die Bernoulli Formel für genau drei nicht zurückgebrachte Becher. f: F von zwölf minus F von neun heißt mindestens zehn und höchstens zwölf."
+ },
+ {
+  "video": "06",
+  "datei": "66553f9fdbe53aaf.mp3",
+  "text": "g: genau zehn oder genau elf. h: eins minus B von null minus B von eins heißt mindestens zwei."
+ },
+ {
+  "video": "06",
+  "datei": "7b322df7e51d94d8.mp3",
+  "text": "i: mindestens zehn, also eins minus F von neun. Und j ist knifflig: eins minus F von zehn ist mindestens elf, dazu kommt genau zehn. Zusammen also wieder mindestens zehn, gleiches Ergebnis wie i."
+ },
+ {
+  "video": "06",
+  "datei": "399ac5eebd2506e2.mp3",
+  "text": "Zusammenfassung: Immer erst in X kleiner gleich übersetzen, dann im Tafelwerk nachschlagen."
+ },
+ {
+  "video": "06",
+  "datei": "adb3734ce49147b6.mp3",
+  "text": "Mindestens k ist eins minus F von k minus eins."
+ },
+ {
+  "video": "06",
+  "datei": "54f74baded1b42b0.mp3",
+  "text": "Bei Formulierungen mit dem Gegenteil umformulieren: zurück plus nicht zurück ergibt n."
+ },
+ {
+  "video": "06",
+  "datei": "bd8c6b8e77157c3d.mp3",
+  "text": "Und auf fünf Nachkommastellen runden. Im letzten Video klären wir, wann die Bernoulli Formel nicht direkt funktioniert."
+ },
+ {
+  "video": "07",
+  "datei": "eb10bfe9c8c20891.mp3",
+  "text": "Hallo! Video 7 von 7. In diesem Video geht es um das Thema: Bernoulli Kette – oder doch nicht?. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgaben elf Punkt drei und 12 aus der gemischten Übung."
+ },
+ {
+  "video": "07",
+  "datei": "9e0d21d25f4e750c.mp3",
+  "text": "In diesem Video geht es darum, zu erkennen, wann man die Bernoulli Formel benutzen darf. Drei schnelle Beispiele zum Einstieg. Erstens: Zehnmal würfeln, gefragt ist die Anzahl der Sechsen. Zwei Ausgänge, p bleibt ein Sechstel, nur die Anzahl zählt. Das ist eine Bernoulli Kette."
+ },
+ {
+  "video": "07",
+  "datei": "0379b271d9539d8f.mp3",
+  "text": "Zweitens: Lose ohne Zurücklegen ziehen. Nach jedem Zug ändert sich die Wahrscheinlichkeit. Damit ist p nicht konstant, und es ist keine Bernoulli Kette. Hier hilft das Baumdiagramm."
+ },
+ {
+  "video": "07",
+  "datei": "40448950ca7810ad.mp3",
+  "text": "Drittens: Zuerst zwei Sechsen, danach keine Sechs mehr. Hier ist die Reihenfolge genau vorgeschrieben. Es gibt nur einen einzigen passenden Pfad, also rechnest du ohne Binomialkoeffizient. Diese Unterscheidung schauen wir uns jetzt genauer an."
+ },
+ {
+  "video": "07",
+  "datei": "f29621f78844e3e5.mp3",
+  "text": "Die Bernoulli Formel zählt mit dem Binomialkoeffizienten alle möglichen Reihenfolgen. Das passt nur, wenn die Reihenfolge wirklich egal ist."
+ },
+ {
+  "video": "07",
+  "datei": "b0cb98ae760aa188.mp3",
+  "text": "Ist die Reihenfolge festgelegt, gibt es nur einen einzigen Pfad. Dann rechnest du nur p hoch k mal q hoch n minus k, ohne Binomialkoeffizient. Dabei ist q gleich eins minus p."
+ },
+ {
+  "video": "07",
+  "datei": "ca873d1ae9944d16.mp3",
+  "text": "Ist die Reihenfolge nur eingeschränkt, zum Beispiel direkt nacheinander, dann zählst du die passenden Pfade selbst."
+ },
+ {
+  "video": "07",
+  "datei": "f8a9ceb98ab067b3.mp3",
+  "text": "Aufgabe elf Punkt drei, mit p gleich null Komma zwei für nicht zurück. a: Von zehn Bechern genau zwei nicht zurück. Die Reihenfolge ist egal, also Bernoulli: zehn über zwei mal null Komma zwei hoch zwei mal null Komma acht hoch acht. Das sind null Komma drei null eins neun neun."
+ },
+ {
+  "video": "07",
+  "datei": "f5c69966a8755d0f.mp3",
+  "text": "b: genau zwei, und zwar der erste und der letzte. Jetzt ist die Reihenfolge komplett festgelegt, es gibt nur einen Pfad. Also null Komma zwei hoch zwei mal null Komma acht hoch acht, ohne den Binomialkoeffizienten. Ergebnis null Komma null null sechs sieben eins."
+ },
+ {
+  "video": "07",
+  "datei": "239178715d06698a.mp3",
+  "text": "c: von fünf Bechern höchstens einer nicht zurück. Bernoulli: genau null plus genau einer. Null Komma acht hoch fünf plus fünf mal null Komma zwei mal null Komma acht hoch vier ergibt null Komma sieben drei sieben zwei acht."
+ },
+ {
+  "video": "07",
+  "datei": "7dcd76bf27e90595.mp3",
+  "text": "d: genau drei nicht zurück, und die drei direkt nacheinander. Wie viele Möglichkeiten gibt es für einen Dreierblock in zehn Plätzen? Er kann an Platz eins bis Platz acht beginnen, also acht Möglichkeiten. Allgemein: zehn minus drei plus eins. Also acht mal null Komma zwei hoch drei mal null Komma acht hoch sieben, etwa null Komma null eins drei vier zwei."
+ },
+ {
+  "video": "07",
+  "datei": "2152ae23b3fd4f7b.mp3",
+  "text": "e: Die ersten drei werden zurückgebracht, der vierte nicht, der Rest ist egal. Die egalen Becher tragen den Faktor eins bei. Also nur null Komma acht hoch drei mal null Komma zwei, das ist null Komma eins null zwei vier."
+ },
+ {
+  "video": "07",
+  "datei": "dd94ad872d4023d8.mp3",
+  "text": "f: Von fünf Bechern wird keiner zurückgebracht. Das ist genau ein Pfad, oder Bernoulli mit k gleich fünf: null Komma zwei hoch fünf gleich null Komma null null null drei zwei."
+ },
+ {
+  "video": "07",
+  "datei": "0052392f2c63e911.mp3",
+  "text": "g zum Grübeln: Die ersten fünf werden zurückgebracht, das ist ein fester Pfad, null Komma acht hoch fünf. Danach folgt eine Bernoulli Kette der Länge zehn mit genau zwei Treffern. Die beiden Teile multiplizieren wir: null Komma drei zwei sieben sechs acht mal null Komma drei null eins neun neun, etwa null Komma null neun acht neun sechs."
+ },
+ {
+  "video": "07",
+  "datei": "583e8668bb7a6f48.mp3",
+  "text": "Aufgabe zwölf Punkt eins: Zwölf Becher, drei davon mit Riss. Vier werden herausgenommen. Das ist ohne Zurücklegen, die Wahrscheinlichkeit ändert sich von Zug zu Zug. Also keine Bernoulli Kette."
+ },
+ {
+  "video": "07",
+  "datei": "6afc46597488e3e3.mp3",
+  "text": "Mit den Pfadregeln: Der Becher mit Riss kann beim ersten, zweiten, dritten oder vierten Zug kommen, also vier Pfade. Jeder hat die Wahrscheinlichkeit drei mal neun mal acht mal sieben, geteilt durch zwölf mal elf mal zehn mal neun. Insgesamt achtundzwanzig Fünfundfünfzigstel, etwa null Komma fünf null neun null neun."
+ },
+ {
+  "video": "07",
+  "datei": "a6e55b286c146810.mp3",
+  "text": "Alternativ geht die Lottoformel: drei über eins mal neun über drei, geteilt durch zwölf über vier. Das ergibt dasselbe."
+ },
+ {
+  "video": "07",
+  "datei": "f40173773d80322e.mp3",
+  "text": "Aufgabe zwölf Punkt zwei: Bestellungen sind klein, mittel oder groß. a: genau vier groß. Wir unterscheiden nur groß und nicht groß, also zwei Ausgänge. Bernoulli mit p gleich null Komma zwei: null Komma null acht acht null acht."
+ },
+ {
+  "video": "07",
+  "datei": "6ed07c4a778e2547.mp3",
+  "text": "b: genau fünf klein, drei mittel und zwei groß. Jetzt werden drei Ausgänge gleichzeitig unterschieden. Das ist keine Bernoulli Kette."
+ },
+ {
+  "video": "07",
+  "datei": "0f269bf42901829d.mp3",
+  "text": "Wir zählen die Pfade: Erst wählen wir die fünf Plätze für klein aus zehn, das sind zweihundertzweiundfünfzig Möglichkeiten. Dann aus den restlichen fünf die drei Plätze für mittel, zehn Möglichkeiten. Insgesamt zweitausendfünfhundertzwanzig Pfade."
+ },
+ {
+  "video": "07",
+  "datei": "b6e89a1f10a4f1b1.mp3",
+  "text": "Jeder Pfad hat die Wahrscheinlichkeit null Komma fünf hoch fünf mal null Komma drei hoch drei mal null Komma zwei hoch zwei. Mal zweitausendfünfhundertzwanzig ergibt etwa null Komma null acht fünf null fünf."
+ },
+ {
+  "video": "07",
+  "datei": "3e2a711a12dabce4.mp3",
+  "text": "Zusammenfassung: Nur die Anzahl wichtig, p konstant und zwei Ausgänge, dann Bernoulli."
+ },
+ {
+  "video": "07",
+  "datei": "135f7f6966855dbe.mp3",
+  "text": "Feste Reihenfolge: ein Pfad, kein Binomialkoeffizient."
+ },
+ {
+  "video": "07",
+  "datei": "76ddee7ddc2279f4.mp3",
+  "text": "Eingeschränkte Reihenfolge: Positionen zählen. Fester Teil und Bernoulli Teil kannst du multiplizieren."
+ },
+ {
+  "video": "07",
+  "datei": "dcf039cdf73fdf00.mp3",
+  "text": "Ohne Zurücklegen helfen Pfadregeln oder die Lottoformel, und bei drei Ausgängen zählst du die Pfade. Damit kannst du alle Aufgaben aus dem Test lösen. Viel Erfolg!"
+ }
+]

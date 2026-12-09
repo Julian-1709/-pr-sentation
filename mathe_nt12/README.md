@@ -13,6 +13,7 @@ Alles zur „Gemischten Übung Analysis & Stochastik“:
 | `videos/Video_5_Baumdiagramm_Pfadregeln.mp4` | Baumdiagramm & Pfadregeln, ohne Hilfsmittel (Aufgabe 10) |
 | `videos/Video_6_Bernoulli_Kette_Tafelwerk.mp4` | Bernoulli-Kette, Binomialverteilung, Tafelwerk (Aufgaben 11.1, 11.2) |
 | `videos/Video_7_Bernoulli_oder_nicht.mp4` | Bernoulli-Kette – oder doch nicht? (Aufgaben 11.3, 12) |
+| | Jedes Video: erst **Erklärteil** (Grundidee, Warum, einfaches Beispiel zum Mitrechnen), dann die Testaufgaben Schritt für Schritt |
 | `videos/*.srt` | Untertitel (Sprechertext) zu jedem Video |
 | `build/build_artifact.py` | erzeugt `web/` = Web-Version (alle Videos + Lernzettel auf einer Seite, auch als claude.ai-Artifact veröffentlicht) |
 
@@ -25,5 +26,13 @@ python3 graphs.py                         # Grafiken
 node pdf.js lernskript.html ../Lernzettel_Analysis_Stochastik.pdf
 node pdf.js lernzettel.html ../Spickzettel_Kurzfassung.pdf
 python3 render_videos.py                  # Videos (Stimme: Piper „Thorsten“ in build/voices, CC0; braucht piper-tts, ffmpeg, Playwright)
+python3 render_videos.py --export         # alle Sprechtexte -> build/sprechtexte.json (Dateiname je Text)
+```
+
+**Andere Stimme (z. B. ElevenLabs „Felix Brandt“):** Für jeden Eintrag in `build/sprechtexte.json` die Aufnahme als
+`build/audio_el/<datei>.mp3` ablegen und `python3 render_videos.py` erneut ausführen – vorhandene Aufnahmen
+werden automatisch statt der Computerstimme verwendet (fehlende Texte spricht weiter Thorsten).
+
+```bash
 python3 build_artifact.py                 # Web-Version
 ```
