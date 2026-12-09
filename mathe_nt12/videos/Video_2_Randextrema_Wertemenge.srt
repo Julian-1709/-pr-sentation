@@ -1,99 +1,143 @@
 1
-00:00:00,000 --> 00:00:11,832
-Hallo! Video 2 von 7. In diesem Video geht es um das Thema: Randextrema, Wertemenge und stärkste Abnahme. Wir lösen dabei Schritt für Schritt die Aufgabe 3 aus der gemischten Übung.
+00:00:00,000 --> 00:00:16,128
+Hallo! Video 2 von 7. In diesem Video geht es um das Thema: Randextrema, Wertemenge und stärkste Abnahme. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgabe 3 aus der gemischten Übung.
 
 2
-00:00:13,032 --> 00:00:26,576
-In Aufgabe drei ist die Funktion g gegeben: null Komma null drei x hoch vier minus null Komma null acht x hoch drei minus null Komma neun x Quadrat. Wichtig ist die Definitionsmenge: von minus eins einschließlich bis sechs ausschließlich.
+00:00:17,327 --> 00:00:30,176
+In diesem Video geht es um Extrempunkte auf einer eingeschränkten Definitionsmenge. Dafür musst du zuerst zwei Begriffe auseinanderhalten. Ein lokaler Hochpunkt ist der höchste Punkt in seiner Umgebung, wie ein Hügel in einer Landschaft.
 
 3
-00:00:27,275 --> 00:00:37,915
-Die eckige Klammer bei minus eins zeigt nach innen, also gehört minus eins dazu. Bei sechs zeigt die Klammer nach außen, die Stelle sechs gehört nicht dazu. Das ist für die Randextrema entscheidend.
+00:00:30,875 --> 00:00:39,171
+Ein globaler Hochpunkt ist dagegen der höchste Punkt überhaupt, im gesamten Definitionsbereich. Es kann viele Hügel geben, aber nur einen höchsten Wert.
 
 4
-00:00:38,615 --> 00:00:49,823
-Das Rezept ist immer gleich. Erstens: g Strich gleich null setzen. Zweitens: prüfen, ob die Lösungen in der Definitionsmenge liegen. Drittens: die Art mit der zweiten Ableitung bestimmen.
+00:00:39,871 --> 00:00:57,344
+Ist die Definitionsmenge eingeschränkt, endet der Graph an den Rändern. Und dort kann der Graph höher oder tiefer liegen als bei jedem Hügel oder Tal. Dann spricht man von einem Randextremum. Wichtig: Am Rand muss f Strich nicht null sein. Deshalb findest du Randextrema nicht mit der Ableitung, sondern nur durch Einsetzen.
 
 5
-00:00:50,524 --> 00:01:00,140
-Viertens: die Ränder einsetzen. Fünftens: bei einem offenen Rand den Grenzwert berechnen. Und sechstens: alle y Werte vergleichen, um die Wertemenge zu bekommen.
+00:00:58,043 --> 00:01:05,979
+Ein einfaches Beispiel. f von x gleich x hoch drei minus drei x, auf der Definitionsmenge von minus zwei einschließlich bis drei ausschließlich.
 
 6
-00:01:00,840 --> 00:01:15,432
-Wir leiten ab: g Strich von x gleich null Komma eins zwei x hoch drei minus null Komma zwei vier x Quadrat minus eins Komma acht x. Wir klammern null Komma eins zwei x aus. Übrig bleibt x Quadrat minus zwei x minus fünfzehn.
+00:01:06,679 --> 00:01:19,959
+Ableitung: drei x Quadrat minus drei. Gleich null gesetzt ergibt x gleich plus eins oder minus eins. Bei minus eins liegt ein Hochpunkt mit y gleich zwei, bei plus eins ein Tiefpunkt mit y gleich minus zwei.
 
 7
-00:01:16,132 --> 00:01:28,987
-Also ist x gleich null, oder wir lösen die Klammer mit der Mitternachtsformel. Die Wurzel aus vier plus sechzig ist acht. Wir bekommen fünf und minus drei. Minus drei liegt nicht in der Definitionsmenge, das schreiben wir auch so hin.
+00:01:20,659 --> 00:01:32,507
+Jetzt die Ränder. Am linken Rand ist f von minus zwei gleich minus zwei. Der rechte Rand drei gehört nicht dazu. Wir schauen nur, wohin die Werte laufen: f geht gegen achtzehn, erreicht diesen Wert aber nie.
 
 8
-00:01:29,688 --> 00:01:37,152
-Zweite Ableitung: g zwei Strich von null ist minus eins Komma acht, also kleiner null. Bei null liegt ein Hochpunkt, null, null.
+00:01:33,207 --> 00:01:47,176
+Vergleichen ergibt: Der kleinste Wert ist minus zwei, er wird am linken Rand und im Tiefpunkt angenommen. Ein globales Maximum gibt es nicht, denn achtzehn wird nie erreicht und jeder Wert davor kann noch übertroffen werden. Der Hochpunkt bei zwei ist nur lokal.
 
 9
-00:01:37,852 --> 00:01:46,468
-g zwei Strich von fünf ist vier Komma acht, also größer null. Bei fünf liegt ein Tiefpunkt mit dem y Wert minus dreizehn Komma sieben fünf.
+00:01:47,876 --> 00:01:56,219
+Die Wertemenge geht deshalb von minus zwei einschließlich bis achtzehn ausschließlich. Ein offener Rand bei x führt also zu einer offenen Klammer bei y.
 
 10
-00:01:47,168 --> 00:02:03,520
-Jetzt die Ränder. g von minus eins ist minus null Komma sieben neun. Die Steigung dort ist positiv, der Graph steigt also vom Rand weg. Deshalb ist das ein Randtiefpunkt. Merke: Steigt der Graph vom linken Rand weg, ist es ein Randtiefpunkt. Fällt er vom Rand weg, ein Randhochpunkt.
+00:01:56,920 --> 00:02:11,111
+Ein weiterer Aufgabentyp fragt nach der stärksten Zunahme oder Abnahme. Zunahme bedeutet Steigung. Gesucht ist also nicht der höchste Funktionswert, sondern die größte oder kleinste Steigung, also das Maximum oder Minimum von f Strich.
 
 11
-00:02:04,219 --> 00:02:14,012
-Am rechten Rand ist sechs ausgeschlossen. Wir berechnen nur den Grenzwert: minus zehn Komma acht. Der Punkt wird als offener Kreis gezeichnet und ist kein Randextremum.
+00:02:11,812 --> 00:02:21,844
+Die Kandidaten sind die Wendestellen, denn dort hat f Strich seine Extremstellen. Dort ist f zwei Strich gleich null. Und genau wie eben musst du für global auch die Steigung an den Rändern prüfen.
 
 12
-00:02:14,711 --> 00:02:27,495
-Jetzt vergleichen wir alle y Werte. Der größte ist null beim Hochpunkt, der kleinste minus dreizehn Komma sieben fünf beim Tiefpunkt. Die Wertemenge ist also von minus dreizehn Komma sieben fünf bis null, beide Grenzen eingeschlossen.
+00:02:22,544 --> 00:02:31,288
+Gib in der Antwort immer an, an welcher Stelle die stärkste Abnahme ist, und wie groß die Steigung dort ist. Jetzt wenden wir genau dieses Vorgehen auf Aufgabe drei an.
 
 13
-00:02:28,195 --> 00:02:36,668
-Warum verändert der ausgeschlossene rechte Rand die Wertemenge nicht? Der Grenzwert minus zehn Komma acht liegt zwischen null und minus dreizehn Komma sieben fünf.
+00:02:31,987 --> 00:02:45,403
+In Aufgabe drei ist die Funktion g gegeben: null Komma null drei x hoch vier minus null Komma null acht x hoch drei minus null Komma neun x Quadrat. Wichtig ist die Definitionsmenge: von minus eins einschließlich bis sechs ausschließlich.
 
 14
-00:02:37,367 --> 00:02:47,400
-Zwischen null und fünf fällt der Graph ohne Lücke von null auf minus dreizehn Komma sieben fünf. Dabei nimmt er auch den Wert minus zehn Komma acht an. Also fehlt in der Wertemenge nichts.
+00:02:46,103 --> 00:02:56,471
+Die eckige Klammer bei minus eins zeigt nach innen, also gehört minus eins dazu. Bei sechs zeigt die Klammer nach außen, die Stelle sechs gehört nicht dazu. Das ist für die Randextrema entscheidend.
 
 15
-00:02:48,099 --> 00:02:56,251
-Die Stelle stärkster Abnahme ist dort, wo die Steigung am kleinsten ist, also ein Tiefpunkt von g Strich. Dazu setzen wir g zwei Strich gleich null.
+00:02:57,171 --> 00:03:08,651
+Das Rezept ist immer gleich. Erstens: g Strich gleich null setzen. Zweitens: prüfen, ob die Lösungen in der Definitionsmenge liegen. Drittens: die Art mit der zweiten Ableitung bestimmen.
 
 16
-00:02:56,951 --> 00:03:10,391
-Wir multiplizieren mit Hundert durch zwölf und bekommen drei x Quadrat minus vier x minus fünfzehn gleich null. Die Mitternachtsformel liefert drei und minus fünf Drittel. Minus fünf Drittel liegt nicht in der Definitionsmenge.
+00:03:09,352 --> 00:03:18,872
+Viertens: die Ränder einsetzen. Fünftens: bei einem offenen Rand den Grenzwert berechnen. Und sechstens: alle y Werte vergleichen, um die Wertemenge zu bekommen.
 
 17
-00:03:11,091 --> 00:03:22,035
-Bei drei wechselt g zwei Strich das Vorzeichen von minus nach plus. Also hat g Strich dort einen Tiefpunkt. Die Steigung ist g Strich von drei gleich minus vier Komma drei zwei.
+00:03:19,572 --> 00:03:33,812
+Wir leiten ab: g Strich von x gleich null Komma eins zwei x hoch drei minus null Komma zwei vier x Quadrat minus eins Komma acht x. Wir klammern null Komma eins zwei x aus. Übrig bleibt x Quadrat minus zwei x minus fünfzehn.
 
 18
-00:03:22,735 --> 00:03:36,223
-Für global müssen wir auch die Steigungen an den Rändern prüfen. Sie sind plus eins Komma vier vier und plus sechs Komma vier acht, beide größer als minus vier Komma drei zwei. Also ist x gleich drei die Stelle global stärkster Abnahme.
+00:03:34,512 --> 00:03:47,015
+Also ist x gleich null, oder wir lösen die Klammer mit der Mitternachtsformel. Die Wurzel aus vier plus sechzig ist acht. Wir bekommen fünf und minus drei. Minus drei liegt nicht in der Definitionsmenge, das schreiben wir auch so hin.
 
 19
-00:03:36,923 --> 00:03:51,331
-Die Tangente stellen wir mit der Formel auf: t von x gleich f Strich von x null mal x minus x null plus f von x null. Mit g von drei gleich minus sieben Komma acht drei ergibt sich t von x gleich minus vier Komma drei zwei x plus fünf Komma eins drei.
+00:03:47,716 --> 00:03:55,355
+Zweite Ableitung: g zwei Strich von null ist minus eins Komma acht, also kleiner null. Bei null liegt ein Hochpunkt, null, null.
 
 20
-00:03:52,031 --> 00:04:01,119
-Und warum gibt es keine global stärkste Zunahme? Die Steigung g Strich fällt bis drei und steigt dann wieder. Die größten Steigungen liegen also an den Rändern.
+00:03:56,056 --> 00:04:04,384
+g zwei Strich von fünf ist vier Komma acht, also größer null. Bei fünf liegt ein Tiefpunkt mit dem y Wert minus dreizehn Komma sieben fünf.
 
 21
-00:04:01,819 --> 00:04:12,804
-Rechts kommt die Steigung dem Wert sechs Komma vier acht beliebig nahe, erreicht ihn aber nie, weil sechs nicht zur Definitionsmenge gehört. Es gibt also keinen größten Wert und damit keine global stärkste Zunahme.
+00:04:05,084 --> 00:04:21,867
+Jetzt die Ränder. g von minus eins ist minus null Komma sieben neun. Die Steigung dort ist positiv, der Graph steigt also vom Rand weg. Deshalb ist das ein Randtiefpunkt. Merke: Steigt der Graph vom linken Rand weg, ist es ein Randtiefpunkt. Fällt er vom Rand weg, ein Randhochpunkt.
 
 22
-00:04:13,503 --> 00:04:19,063
-Zusammenfassung. Lösungen außerhalb der Definitionsmenge streichst du und schreibst das dazu.
+00:04:22,567 --> 00:04:32,536
+Am rechten Rand ist sechs ausgeschlossen. Wir berechnen nur den Grenzwert: minus zehn Komma acht. Der Punkt wird als offener Kreis gezeichnet und ist kein Randextremum.
 
 23
-00:04:19,764 --> 00:04:25,036
-Ränder immer prüfen. Die Art erkennst du daran, ob der Graph vom Rand weg steigt oder fällt.
+00:04:33,235 --> 00:04:46,579
+Jetzt vergleichen wir alle y Werte. Der größte ist null beim Hochpunkt, der kleinste minus dreizehn Komma sieben fünf beim Tiefpunkt. Die Wertemenge ist also von minus dreizehn Komma sieben fünf bis null, beide Grenzen eingeschlossen.
 
 24
-00:04:25,735 --> 00:04:29,495
-Bei einem offenen Rand gibt es nur einen Grenzwert und kein Extremum.
+00:04:47,279 --> 00:04:56,343
+Warum verändert der ausgeschlossene rechte Rand die Wertemenge nicht? Der Grenzwert minus zehn Komma acht liegt zwischen null und minus dreizehn Komma sieben fünf.
 
 25
-00:04:30,195 --> 00:04:38,475
+00:04:57,043 --> 00:05:07,043
+Zwischen null und fünf fällt der Graph ohne Lücke von null auf minus dreizehn Komma sieben fünf. Dabei nimmt er auch den Wert minus zehn Komma acht an. Also fehlt in der Wertemenge nichts.
+
+26
+00:05:07,743 --> 00:05:15,991
+Die Stelle stärkster Abnahme ist dort, wo die Steigung am kleinsten ist, also ein Tiefpunkt von g Strich. Dazu setzen wir g zwei Strich gleich null.
+
+27
+00:05:16,691 --> 00:05:29,859
+Wir multiplizieren mit Hundert durch zwölf und bekommen drei x Quadrat minus vier x minus fünfzehn gleich null. Die Mitternachtsformel liefert drei und minus fünf Drittel. Minus fünf Drittel liegt nicht in der Definitionsmenge.
+
+28
+00:05:30,559 --> 00:05:41,279
+Bei drei wechselt g zwei Strich das Vorzeichen von minus nach plus. Also hat g Strich dort einen Tiefpunkt. Die Steigung ist g Strich von drei gleich minus vier Komma drei zwei.
+
+29
+00:05:41,979 --> 00:05:55,259
+Für global müssen wir auch die Steigungen an den Rändern prüfen. Sie sind plus eins Komma vier vier und plus sechs Komma vier acht, beide größer als minus vier Komma drei zwei. Also ist x gleich drei die Stelle global stärkster Abnahme.
+
+30
+00:05:55,959 --> 00:06:10,415
+Die Tangente stellen wir mit der Formel auf: t von x gleich f Strich von x null mal x minus x null plus f von x null. Mit g von drei gleich minus sieben Komma acht drei ergibt sich t von x gleich minus vier Komma drei zwei x plus fünf Komma eins drei.
+
+31
+00:06:11,115 --> 00:06:20,043
+Und warum gibt es keine global stärkste Zunahme? Die Steigung g Strich fällt bis drei und steigt dann wieder. Die größten Steigungen liegen also an den Rändern.
+
+32
+00:06:20,743 --> 00:06:31,439
+Rechts kommt die Steigung dem Wert sechs Komma vier acht beliebig nahe, erreicht ihn aber nie, weil sechs nicht zur Definitionsmenge gehört. Es gibt also keinen größten Wert und damit keine global stärkste Zunahme.
+
+33
+00:06:32,139 --> 00:06:37,524
+Zusammenfassung. Lösungen außerhalb der Definitionsmenge streichst du und schreibst das dazu.
+
+34
+00:06:38,223 --> 00:06:43,656
+Ränder immer prüfen. Die Art erkennst du daran, ob der Graph vom Rand weg steigt oder fällt.
+
+35
+00:06:44,355 --> 00:06:48,372
+Bei einem offenen Rand gibt es nur einen Grenzwert und kein Extremum.
+
+36
+00:06:49,072 --> 00:06:57,415
 Und für global stärkste Abnahme oder Zunahme vergleichst du die Steigung am Wendepunkt mit den Steigungen an den Rändern. Weiter geht es mit Steckbriefaufgaben.
