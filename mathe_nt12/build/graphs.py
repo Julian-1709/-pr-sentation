@@ -355,3 +355,52 @@ for a, fn, t in zip(axs, [lambda x: -x**2, lambda x: x**2, lambda x: x**3],
     a.plot([-0.6, 0.6], [0, 0], color=CF1, lw=2)
     a.set_title(t, fontsize=12); a.set_xticks([]); a.set_yticks([]); a.set_ylim(-2.2, 2.2)
 fig.tight_layout(); save(fig, "g_extremarten_v")
+
+# ---------- Aufgabe 1: Monotonie und Kruemmung mit gestricheltem G_f ----------
+from matplotlib.lines import Line2D
+xa = np.linspace(-1.2, 5.2, 700)
+def _a1_base(ax):
+    axes(ax, (-1.2, 5.2), (-2.6, 4.6))
+    ax.plot(xa, f1p(xa), color=CF1, lw=2.8, zorder=3)
+    ax.plot(xa, f1(xa), color=CF, lw=2.2, ls="--", zorder=3)
+    ax.legend(handles=[Line2D([], [], color=CF1, lw=2.8, label="$G_{f'}$ (gegeben)"),
+                       Line2D([], [], color=CF, lw=2.2, ls="--", label="$G_f$ (gesucht)")],
+              loc="upper center", bbox_to_anchor=(0.5, -0.07), ncol=2, frameon=False, fontsize=11)
+
+fig, ax = plt.subplots(figsize=(7.4, 5.0))
+_a1_base(ax)
+ax.axvspan(-1.2, 0, color="#e05a47", alpha=.10, lw=0)
+ax.axvspan(0, 5.2, color=CF2, alpha=.10, lw=0)
+ax.fill_between(xa, f1p(xa), 0, where=f1p(xa) < 0, color="#e05a47", alpha=.30, lw=0)
+ax.fill_between(xa, f1p(xa), 0, where=f1p(xa) > 0, color=CF2, alpha=.25, lw=0)
+for xv in (0, 3):
+    ax.axvline(xv, color=GREY, ls=":", lw=1.3)
+ax.text(-0.6, 1.4, "$f'<0$\n$G_f$ fällt ↘", ha="center", fontsize=10.5, color="#b03a2e", fontweight="bold")
+ax.text(1.75, 2.75, "$f'>0$  ⇒  $G_f$ steigt ↗", ha="center", fontsize=10.5, color="#1e6b40", fontweight="bold")
+ax.text(4.35, 1.05, "$f'>0$\nsteigt ↗", ha="center", fontsize=10, color="#1e6b40", fontweight="bold")
+ax.plot([0], [f1(0)], "o", color=CF, ms=7, zorder=4); ax.text(0.12, -2.45, "TP: VZW − → +", color=CF, fontsize=9.5)
+ax.plot([3], [f1(3)], "D", color=CF, ms=6, zorder=4); ax.text(3.08, 1.75, "TEP: $f'(3)=0$,\nkein VZW", color=CF, fontsize=9)
+ax.plot([0, 3], [0, 0], "o", color=CF1, ms=6, zorder=4)
+ax.set_title("Monotonie: Liegt $G_{f'}$ über oder unter der x‑Achse?", fontsize=12)
+save(fig, "a1_monotonie")
+
+fig, ax = plt.subplots(figsize=(7.4, 5.0))
+_a1_base(ax)
+ax.axvspan(-1.2, 1, color=CF2, alpha=.10, lw=0)
+ax.axvspan(1, 3, color="#e05a47", alpha=.10, lw=0)
+ax.axvspan(3, 5.2, color=CF2, alpha=.10, lw=0)
+for xv in (1, 3):
+    ax.axvline(xv, color=GREY, ls=":", lw=1.3)
+ax.plot([1], [2], "s", color=CF1, ms=7, zorder=4); ax.text(1.08, 2.15, "HP von $G_{f'}$", color=CF1, fontsize=9.5)
+ax.plot([3], [0], "s", color=CF1, ms=7, zorder=4); ax.text(3.08, -0.45, "TP von $G_{f'}$", color=CF1, fontsize=9.5)
+ax.annotate("", (0.75, 1.75), (0.1, 0.35), arrowprops=dict(arrowstyle="->", color="#1e6b40", lw=2))
+ax.annotate("", (2.7, 0.2), (1.4, 1.8), arrowprops=dict(arrowstyle="->", color="#b03a2e", lw=2))
+ax.annotate("", (4.15, 2.9), (3.4, 0.25), arrowprops=dict(arrowstyle="->", color="#1e6b40", lw=2))
+ax.text(-0.15, 3.45, "$G_{f'}$ steigt\n⇒ $G_f$ links‑\ngekrümmt", ha="center", fontsize=9.5, color="#1e6b40", fontweight="bold")
+ax.text(2.0, 3.45, "$G_{f'}$ fällt\n⇒ $G_f$ rechts‑\ngekrümmt", ha="center", fontsize=9.5, color="#b03a2e", fontweight="bold")
+ax.text(4.55, -1.6, "$G_{f'}$ steigt\n⇒ links‑\ngekrümmt", ha="center", fontsize=9.5, color="#1e6b40", fontweight="bold")
+ax.plot([1], [f1(1)], "o", color=CF, ms=6, zorder=4); ax.text(1.08, f1(1) - 0.45, "WP", color=CF, fontsize=9.5)
+ax.plot([3], [f1(3)], "o", color=CF, ms=6, zorder=4); ax.text(2.92, f1(3) + 0.3, "WP (= TEP)", color=CF, fontsize=9.5, ha="right")
+ax.set_title("Krümmung: Steigt oder fällt $G_{f'}$?", fontsize=12)
+save(fig, "a1_kruemmung")
+print("a1 mono/kruemm ok")

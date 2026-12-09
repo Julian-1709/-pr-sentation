@@ -81,10 +81,46 @@ $f'$ ist die Steigung von $f$. Deshalb: $f'&gt;0$ ⇒ $G_f$ steigt; $f'&lt;0$ �
 
 <h3>1.1 Monotonie und Krümmung</h3>
 <p><span class="k">Ergebnis:</span> streng monoton fallend in $]-\infty;0]$, streng monoton steigend in $[0;+\infty[$; linksgekrümmt in $]-\infty;1]$ und $[3;+\infty[$, rechtsgekrümmt in $[1;3]$.</p>
-<div class="step"><div class="n">1</div><div><b>Monotonie = Vorzeichen von $f'$.</b> Für $x&lt;0$ liegt $G_{f'}$ unter der x‑Achse, also $f'(x)&lt;0$ ⇒ $G_f$ fällt. Für $x&gt;0$ liegt $G_{f'}$ über der Achse (bei $x=3$ berührt er sie nur) ⇒ $G_f$ steigt.</div></div>
-<div class="step"><div class="n">2</div><div><b>Warum stört $x=3$ nicht?</b> Dort ist $f'(3)=0$, aber nur an einem einzigen Punkt. Davor und danach ist $f'&gt;0$. Ein einzelner Punkt mit Steigung 0 unterbricht das „streng steigend“ nicht. Deshalb ist es <b>ein</b> Intervall $[0;+\infty[$.</div></div>
-<div class="step"><div class="n">3</div><div><b>Grenzen mit eckiger Klammer:</b> Die Grenze $0$ gehört zu beiden Intervallen dazu (man schreibt bei Monotonie die Randstelle mit ein).</div></div>
-<div class="step"><div class="n">4</div><div><b>Krümmung = steigt oder fällt $G_{f'}$?</b> $G_{f'}$ steigt bis zum Hochpunkt bei $x=1$, fällt bis zum Tiefpunkt bei $x=3$ und steigt danach wieder. Also: links‑, rechts‑, linksgekrümmt mit den Grenzen 1 und 3.</div></div>
+
+<h4>Teil A: Monotonie – wo steigt, wo fällt $G_f$?</h4>
+<div class="box why"><span class="t">Was heißt Monotonie – und warum hilft $f'$?</span>
+<b>Monoton steigend</b> heißt: Wenn du auf dem Graphen von links nach rechts läufst, geht es bergauf. <b>Monoton fallend</b>: es geht bergab. Ob es bergauf oder bergab geht, sagt dir die <b>Steigung</b> – und die Steigung an jeder Stelle ist genau $f'(x)$. Deshalb musst du nur schauen, ob die Werte von $f'$ <b>positiv oder negativ</b> sind, also ob $G_{f'}$ <b>über oder unter der x‑Achse</b> liegt:
+<br>$G_{f'}$ über der x‑Achse ($f'&gt;0$) ⇒ $G_f$ steigt &nbsp;·&nbsp; $G_{f'}$ unter der x‑Achse ($f'&lt;0$) ⇒ $G_f$ fällt.</div>
+<img src="img/a1_monotonie.svg" style="width:82%">
+<p class="note" style="text-align:center">Durchgezogen: der gegebene Graph $G_{f'}$. Gestrichelt: der dazu passende Graph $G_f$ (mit Tiefpunkt bei $y=-2$). Rot = $f'&lt;0$, grün = $f'&gt;0$.</p>
+<div class="step"><div class="n">1</div><div><b>Nullstellen von $f'$ ablesen</b> – nur dort kann das Vorzeichen wechseln: $x=0$ und $x=3$. Sie teilen die x‑Achse in drei Bereiche: links von 0, zwischen 0 und 3, rechts von 3.</div></div>
+<div class="step"><div class="n">2</div><div><b>In jedem Bereich das Vorzeichen bestimmen</b> (über oder unter der Achse?) und in eine Vorzeichentabelle schreiben:
+<table style="margin:1.5mm 0;text-align:center"><tr><th>$x$</th><th>$x&lt;0$</th><th>$x=0$</th><th>$0&lt;x&lt;3$</th><th>$x=3$</th><th>$x&gt;3$</th></tr>
+<tr><td>$f'(x)$</td><td>$-$ (unter Achse)</td><td>$0$</td><td>$+$ (über Achse)</td><td>$0$ (berührt)</td><td>$+$ (über Achse)</td></tr>
+<tr><td>$G_f$</td><td>fällt ↘</td><td>Tiefpunkt</td><td>steigt ↗</td><td>Terrassenpunkt</td><td>steigt ↗</td></tr></table></div></div>
+<div class="step"><div class="n">3</div><div><b>Bereiche mit gleichem Verhalten zusammenfassen.</b> Zwischen 0 und 3 steigt $G_f$, rechts von 3 auch. Bei $x=3$ ist die Steigung nur an diesem <b>einen Punkt</b> 0 (der Graph wird kurz waagrecht, siehe gestrichelte Kurve), danach steigt er sofort weiter. Ein einzelner waagrechter Punkt unterbricht „streng steigend“ nicht ⇒ <b>ein</b> Intervall $[0;+\infty[$.</div></div>
+<div class="step"><div class="n">4</div><div><b>Intervalle aufschreiben.</b> Die Grenzstelle 0 wird in beide Intervalle mit eckiger Klammer nach innen geschrieben: $]-\infty;0]$ und $[0;+\infty[$. Bei $\pm\infty$ steht die Klammer immer nach außen. „Maximal“ heißt: so groß wie möglich, nicht unnötig zerstückeln.</div></div>
+<div class="box"><span class="t">Kontrolle am gestrichelten Graphen</span>Links von 0 geht die gestrichelte Kurve bergab, bei 0 ist ihr tiefster Punkt, danach geht sie die ganze Zeit bergauf – mit einer kurzen „Terrasse“ bei $x=3$. Genau das sagt die Vorzeichentabelle.</div>
+
+<h4>Teil B: Krümmung – Linkskurve oder Rechtskurve?</h4>
+<div class="box why"><span class="t">Was heißt Krümmung – und warum schaut man, ob $G_{f'}$ steigt?</span>
+Stell dir vor, du fährst mit dem Fahrrad von links nach rechts auf $G_f$. Musst du nach <b>links</b> lenken, ist $G_f$ <b>linksgekrümmt</b> (Form wie ein Tal ∪). Musst du nach <b>rechts</b> lenken, ist $G_f$ <b>rechtsgekrümmt</b> (Form wie ein Hügel ∩).<br>
+Auf einer Linkskurve wird die Steigung von links nach rechts immer <b>größer</b> (erst steil bergab, dann flacher, dann bergauf). „Die Steigung wird größer“ heißt: <b>$f'$ steigt</b>. Auf einer Rechtskurve wird die Steigung immer kleiner ⇒ <b>$f'$ fällt</b>. Also:
+<br>$G_{f'}$ steigt ⇒ $G_f$ linksgekrümmt &nbsp;·&nbsp; $G_{f'}$ fällt ⇒ $G_f$ rechtsgekrümmt.</div>
+<img src="img/a1_kruemmung.svg" style="width:82%">
+<p class="note" style="text-align:center">Pfeile: Richtung von $G_{f'}$ (bergauf/bergab). Grün = $G_{f'}$ steigt ⇒ $G_f$ linksgekrümmt; rot = $G_{f'}$ fällt ⇒ $G_f$ rechtsgekrümmt.</p>
+<div class="box warn"><span class="t">Achtung: Jetzt ist eine andere Frage wichtig!</span>Bei der Monotonie fragst du: <b>Wo liegt</b> $G_{f'}$ (über/unter der Achse)? Bei der Krümmung fragst du: <b>In welche Richtung läuft</b> $G_{f'}$ (bergauf/bergab)? Ob $G_{f'}$ dabei über oder unter der Achse ist, spielt für die Krümmung <b>keine</b> Rolle.</div>
+<div class="step"><div class="n">1</div><div><b>Extrempunkte von $G_{f'}$ ablesen</b> – dort ändert $G_{f'}$ seine Richtung: Hochpunkt bei $x=1$, Tiefpunkt bei $x=3$.</div></div>
+<div class="step"><div class="n">2</div><div><b>Richtung in jedem Bereich bestimmen:</b>
+<table style="margin:1.5mm 0;text-align:center"><tr><th>$x$</th><th>$x&lt;1$</th><th>$x=1$</th><th>$1&lt;x&lt;3$</th><th>$x=3$</th><th>$x&gt;3$</th></tr>
+<tr><td>$G_{f'}$</td><td>steigt ↗</td><td>Hochpunkt</td><td>fällt ↘</td><td>Tiefpunkt</td><td>steigt ↗</td></tr>
+<tr><td>$f''(x)$</td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td></tr>
+<tr><td>$G_f$</td><td>linksgekrümmt</td><td>Wendepunkt</td><td>rechtsgekrümmt</td><td>Wendepunkt</td><td>linksgekrümmt</td></tr></table>
+(Die Zeile $f''$ ist nur zur Info: $f''$ ist die Steigung von $f'$, also positiv, wo $G_{f'}$ steigt.)</div></div>
+<div class="step"><div class="n">3</div><div><b>Intervalle aufschreiben:</b> linksgekrümmt in $]-\infty;1]$ und $[3;+\infty[$, rechtsgekrümmt in $[1;3]$. Hier bleiben es zwei getrennte Intervalle für „links“, weil dazwischen ein echtes Stück Rechtskurve liegt.</div></div>
+<div class="box"><span class="t">Kontrolle am gestrichelten Graphen</span>Vom Tiefpunkt bis $x=1$ ist die gestrichelte Kurve wie ein Tal gebogen (Linkskurve), zwischen 1 und 3 wie ein Hügel (Rechtskurve, sie wird immer flacher bis zur Terrasse), danach wieder wie ein Tal. An den Stellen 1 und 3 wechselt die Krümmung – das sind die Wendepunkte.</div>
+<div class="box"><span class="t">Merktabelle: immer eine Stufe weiter</span>
+<table style="margin:1mm 0"><tr><th>Am Graphen von $f'$ siehst du …</th><th>… das bedeutet für $G_f$</th></tr>
+<tr><td>über der x‑Achse / unter der x‑Achse</td><td>steigt / fällt (Monotonie)</td></tr>
+<tr><td>Nullstelle mit Vorzeichenwechsel</td><td>Hoch‑ oder Tiefpunkt</td></tr>
+<tr><td>Nullstelle ohne Vorzeichenwechsel (Berührpunkt)</td><td>Terrassenpunkt</td></tr>
+<tr><td>steigt / fällt</td><td>linksgekrümmt / rechtsgekrümmt (Krümmung)</td></tr>
+<tr><td>Hoch‑ oder Tiefpunkt</td><td>Wendepunkt</td></tr></table></div>
 
 <h3>1.2 Waagrechte Tangenten und Wendestellen</h3>
 <p><span class="k">Ergebnis:</span> $x=0$ Tiefpunkt, $x=3$ Terrassenpunkt; Wendestellen $x=1$ und $x=3$.</p>
