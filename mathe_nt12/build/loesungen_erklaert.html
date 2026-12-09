@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Lösungen erklärt – Mathe NT12</title>
+<link rel="stylesheet" href="node_modules/katex/dist/katex.min.css">
+<script src="node_modules/katex/dist/katex.min.js"></script>
+<script src="node_modules/katex/dist/contrib/auto-render.min.js"></script>
+<style>
+  @page { size: A4; margin: 13mm 14mm 14mm 14mm; }
+  :root { --f:#1f5fa8; --f1:#d9730d; --f2:#2e8b57; --ink:#1d2530; --mut:#5b6573; --bg:#f4f7fb; --warn:#b03a2e; }
+  * { box-sizing: border-box; }
+  body { font-family: "DejaVu Sans", Arial, sans-serif; color: var(--ink); font-size: 10.3pt; line-height: 1.5; margin: 0; }
+  h1 { font-size: 22pt; margin: 0 0 2mm; color: var(--f); line-height: 1.15; }
+  h2 { font-size: 15pt; color: #fff; background: var(--f); padding: 2mm 3.5mm; border-radius: 2mm; margin: 0 0 3mm; break-after: avoid; }
+  h2.sto { background: var(--f2); }
+  h2.gr { background: #44505f; }
+  section { break-before: auto; margin-top: 6mm; }
+  section.pb { break-before: page; }
+  section.first { break-before: auto; }
+  h3 { font-size: 12pt; color: var(--f); margin: 4.5mm 0 1.5mm; break-after: avoid; border-bottom: 1px solid #d5deea; padding-bottom: 0.8mm; }
+  .sto h3 { color: var(--f2); border-color: #cfe5d7; }
+  h4 { font-size: 10.6pt; margin: 3mm 0 1mm; break-after: avoid; }
+  p { margin: 1.3mm 0; }
+  ul, ol { margin: 1.2mm 0 1.2mm 2mm; padding-left: 5mm; }
+  li { margin: 0.8mm 0; }
+  table { border-collapse: collapse; width: 100%; margin: 2mm 0; font-size: 9.6pt; }
+  tr { break-inside: avoid; }
+  th, td { border: 1px solid #cfd6df; padding: 1.3mm 2mm; vertical-align: top; text-align: left; }
+  th { background: #e8eef6; }
+  .sto th { background: #e2f0e7; }
+  img { display: block; margin: 2mm auto; max-width: 100%; break-inside: avoid; }
+  img.r { float: right; width: 42%; margin: 0 0 2mm 4mm; }
+  .clr { clear: both; }
+  .box { overflow: hidden; border-radius: 1.6mm; padding: 2.2mm 3.5mm; margin: 2.5mm 0; break-inside: avoid; background: var(--bg); border-left: 3.5px solid var(--f); }
+  .sto .box { background: #f2f8f4; border-color: var(--f2); }
+  .box .t { font-weight: bold; display: block; margin-bottom: 0.8mm; }
+  .why { background: #eef3fb; border-color: #6b8fc9; }
+  .why .t { color: #3d64a3; }
+  .warn { background: #fbf1f0 !important; border-color: var(--warn) !important; }
+  .warn .t { color: var(--warn); }
+  .ex { background: #fdf6ee !important; border-color: var(--f1) !important; break-inside: auto; }
+  .ex .t { color: var(--f1); }
+  .ue { background: #fff !important; border: 1.5px dashed #9aa7b8 !important; border-left-width: 1.5px !important; }
+  .ue .t { color: #44505f; }
+  .sol { font-size: 9.3pt; color: #39424e; background: #f6f7f9 !important; border-color: #9aa7b8 !important; }
+  .step { display: grid; grid-template-columns: 7mm 1fr; gap: 1mm 2mm; margin: 1.4mm 0; break-inside: avoid; }
+  .step .n { width: 6mm; height: 6mm; border-radius: 50%; background: var(--f); color: #fff; font-size: 8.5pt; font-weight: bold; text-align: center; line-height: 6mm; }
+  .sto .step .n { background: var(--f2); }
+  .ex .step .n { background: var(--f1); }
+  .note { color: var(--mut); font-size: 9pt; }
+  .k { font-weight: bold; color: var(--f); }
+  .sto .k { color: var(--f2); }
+  .toc { columns: 2; column-gap: 8mm; margin: 3mm 0; }
+  .toc div { break-inside: avoid; margin: 1mm 0; }
+  .katex { font-size: 1.06em; }
+  .katex-display { margin: 1.2mm 0; }
+</style>
+</head>
+<body>
+<section class="first">
+<h1>Lösungen erklärt: Gemischte Übung</h1>
+<p class="note" style="font-size:10.5pt">Mathe NT12 · Analysis &amp; Stochastik. Zu jeder Teilaufgabe steht zuerst kurz, was im Lösungsblatt steht (<span class="k">Ergebnis</span>), und danach genau, <b>wie man darauf kommt</b>: welche Überlegung dahintersteckt und jede Rechnung Zeile für Zeile.</p>
+<div class="box"><span class="t">So liest du die Kästen</span>
+<span class="k">Ergebnis</span> = was im Lösungsblatt steht · <span style="color:#3d64a3;font-weight:bold">Warum?</span> = die Begründung dahinter · <span style="color:var(--warn);font-weight:bold">Achtung</span> = hier passieren typische Fehler. Am besten deckst du die Erklärung ab, versuchst den Schritt selbst und vergleichst dann.</div>
+</section>
+
+<!-- ===================================================== 1 -->
+<section>
+<h2>Aufgabe 1 · Vom Graphen von f′ auf f schließen</h2>
+<img class="r" src="img/a1_fstrich.svg">
+<p><b>Gegeben:</b> der Graph von $f'$ (nicht von $f$!). $f$ hat Grad 4, also hat $f'$ Grad 3. Aus dem Bild liest du ab:</p>
+<ul>
+<li>Nullstellen von $f'$: $x=0$ (Graph schneidet die x‑Achse, also einfache Nullstelle) und $x=3$ (Graph berührt die x‑Achse nur, also doppelte Nullstelle).</li>
+<li>Links von 0 liegt $G_{f'}$ unter der x‑Achse ($f'&lt;0$), rechts von 0 darüber ($f'\ge0$).</li>
+<li>$G_{f'}$ hat einen Hochpunkt bei $(1|2)$ und einen Tiefpunkt bei $(3|0)$.</li>
+</ul>
+<div class="box why"><span class="t">Warum? Die Übersetzungsregeln</span>
+$f'$ ist die Steigung von $f$. Deshalb: $f'&gt;0$ ⇒ $G_f$ steigt; $f'&lt;0$ ⇒ $G_f$ fällt. $G_{f'}$ steigt ⇒ $G_f$ linksgekrümmt; $G_{f'}$ fällt ⇒ $G_f$ rechtsgekrümmt. Nullstelle von $f'$ ⇒ waagrechte Tangente bei $f$. Extremstelle von $f'$ ⇒ Wendestelle von $f$.</div>
+<div class="clr"></div>
+
+<h3>1.1 Monotonie und Krümmung</h3>
+<p><span class="k">Ergebnis:</span> streng monoton fallend in $]-\infty;0]$, streng monoton steigend in $[0;+\infty[$; linksgekrümmt in $]-\infty;1]$ und $[3;+\infty[$, rechtsgekrümmt in $[1;3]$.</p>
+<div class="step"><div class="n">1</div><div><b>Monotonie = Vorzeichen von $f'$.</b> Für $x&lt;0$ liegt $G_{f'}$ unter der x‑Achse, also $f'(x)&lt;0$ ⇒ $G_f$ fällt. Für $x&gt;0$ liegt $G_{f'}$ über der Achse (bei $x=3$ berührt er sie nur) ⇒ $G_f$ steigt.</div></div>
+<div class="step"><div class="n">2</div><div><b>Warum stört $x=3$ nicht?</b> Dort ist $f'(3)=0$, aber nur an einem einzigen Punkt. Davor und danach ist $f'&gt;0$. Ein einzelner Punkt mit Steigung 0 unterbricht das „streng steigend“ nicht. Deshalb ist es <b>ein</b> Intervall $[0;+\infty[$.</div></div>
+<div class="step"><div class="n">3</div><div><b>Grenzen mit eckiger Klammer:</b> Die Grenze $0$ gehört zu beiden Intervallen dazu (man schreibt bei Monotonie die Randstelle mit ein).</div></div>
+<div class="step"><div class="n">4</div><div><b>Krümmung = steigt oder fällt $G_{f'}$?</b> $G_{f'}$ steigt bis zum Hochpunkt bei $x=1$, fällt bis zum Tiefpunkt bei $x=3$ und steigt danach wieder. Also: links‑, rechts‑, linksgekrümmt mit den Grenzen 1 und 3.</div></div>
+
+<h3>1.2 Waagrechte Tangenten und Wendestellen</h3>
+<p><span class="k">Ergebnis:</span> $x=0$ Tiefpunkt, $x=3$ Terrassenpunkt; Wendestellen $x=1$ und $x=3$.</p>
+<div class="step"><div class="n">1</div><div>Waagrechte Tangente heißt Steigung 0, also <b>$f'(x)=0$</b>. Das sind die Nullstellen von $G_{f'}$: $x=0$ und $x=3$.</div></div>
+<div class="step"><div class="n">2</div><div><b>Art bei $x=0$:</b> $f'$ wechselt das Vorzeichen von $-$ nach $+$: erst fällt $G_f$, dann steigt er ⇒ <b>Tiefpunkt</b>.</div></div>
+<div class="step"><div class="n">3</div><div><b>Art bei $x=3$:</b> $G_{f'}$ berührt die Achse nur, $f'$ bleibt vorher und nachher positiv (kein Vorzeichenwechsel) ⇒ $G_f$ ist kurz waagrecht und steigt weiter ⇒ <b>Terrassenpunkt</b>.</div></div>
+<div class="step"><div class="n">4</div><div><b>Wendestellen</b> = Extremstellen von $f'$: Hochpunkt von $G_{f'}$ bei $x=1$, Tiefpunkt bei $x=3$. Der Terrassenpunkt ist also zugleich ein Wendepunkt.</div></div>
+<div class="box warn"><span class="t">Achtung</span>Der Hochpunkt von $G_{f'}$ bei $x=1$ ist <b>kein</b> Hochpunkt von $G_f$, sondern eine Wendestelle!</div>
+
+<h3>1.3 Wahr, falsch oder nicht entscheidbar</h3>
+<table>
+<tr><th style="width:23%">Aussage</th><th style="width:16%">Ergebnis</th><th>So kommt man darauf</th></tr>
+<tr><td>a) $G_f$ hat einen Hochpunkt</td><td>falsch</td><td>Ein Hochpunkt bräuchte eine Nullstelle von $f'$ mit Vorzeichenwechsel von $+$ nach $-$. Bei $x=0$ wechselt es von $-$ nach $+$ (Tiefpunkt), bei $x=3$ gar nicht. Also gibt es keinen.</td></tr>
+<tr><td>b) $f(0)&lt;0$</td><td>nicht entscheidbar</td><td>$G_{f'}$ verrät nur Steigungen. Verschiebt man $G_f$ nach oben oder unten, ändern sich die Steigungen nicht. Zu einem $f'$ gehören also unendlich viele $f$ (mit $+c$). Der Wert $f(0)$ kann positiv oder negativ sein.</td></tr>
+<tr><td>c) $f(3)&gt;f(0)$</td><td>wahr</td><td>Ein <b>Vergleich</b> geht: In $[0;3]$ ist $G_f$ streng monoton steigend (aus 1.1). Wer steigt, ist rechts höher als links ⇒ $f(3)&gt;f(0)$, egal wie weit man verschiebt.</td></tr>
+<tr><td>d) linksgekrümmt in $]1;3[$</td><td>falsch</td><td>In $]1;3[$ fällt $G_{f'}$ ⇒ $G_f$ ist dort rechtsgekrümmt.</td></tr>
+<tr><td>e) lokal stärkste Zunahme bei $x=1$</td><td>wahr</td><td>„Zunahme“ = Steigung. Stärkste Zunahme = größter Wert von $f'$ in der Umgebung = Hochpunkt von $G_{f'}$. Der liegt bei $x=1$ und ist mit $f'(1)=2&gt;0$ wirklich eine Zunahme (positiv).</td></tr>
+<tr><td>f) global stärkste Zunahme</td><td>falsch</td><td>Global heißt: größter Wert von $f'$ auf ganz $\mathbb R$. Rechts geht $G_{f'}$ immer weiter nach oben ($f'(x)\to+\infty$). Jede Steigung wird noch übertroffen, es gibt keine größte.</td></tr>
+<tr><td>g) $W_f=\mathbb R$</td><td>falsch</td><td>$f$ hat Grad 4 mit positivem Leitkoeffizienten (weil $f'\to+\infty$ für $x\to+\infty$): Der Graph kommt links von oben und geht rechts nach oben. Der tiefste Punkt ist der Tiefpunkt bei $x=0$ (einziger Tiefpunkt, global). Darunter kommt nichts ⇒ $W_f=[y_T;+\infty[$.</td></tr>
+</table>
+
+<h3>1.4 Skizzen von $G_{f''}$ und $G_f$</h3>
+<img class="r" src="img/a1_fstrich_f2strich.svg" style="width:38%">
+<div class="step"><div class="n">1</div><div><b>$G_{f''}$:</b> $f''$ ist die Steigung von $f'$. Die Extremstellen von $f'$ (1 und 3) sind deshalb die <b>Nullstellen</b> von $f''$. $f'$ hat Grad 3, also hat $f''$ Grad 2 ⇒ Parabel. Links von 1 steigt $G_{f'}$ ($f''&gt;0$), zwischen 1 und 3 fällt er ($f''&lt;0$), danach steigt er ($f''&gt;0$) ⇒ <b>nach oben geöffnete Parabel</b> durch $(1|0)$ und $(3|0)$.</div></div>
+<div class="step"><div class="n">2</div><div><b>$G_f$:</b> Tiefpunkt $(0|-2)$ einzeichnen (das $y_T=-2$ ist vorgegeben). Von dort steigt der Graph, ist bis $x=1$ linksgekrümmt, wechselt bei 1 (Wendepunkt) in eine Rechtskurve, wird bei $x=3$ waagrecht (Terrassenpunkt) und steigt danach immer steiler.</div></div>
+<div class="clr"></div>
+
+<h3>1.5 Für Schnelle: Term von $f'$ und $f$</h3>
+<p><span class="k">Ergebnis:</span> $f'(x)=\tfrac12x(x-3)^2=\tfrac12x^3-3x^2+\tfrac92x$; $f(x)=\tfrac18x^4-x^3+\tfrac94x^2+c$.</p>
+<div class="step"><div class="n">1</div><div><b>Produktform aus den Nullstellen:</b> Einfache Nullstelle 0 ⇒ Faktor $x$. Doppelte Nullstelle 3 ⇒ Faktor $(x-3)^2$. Zusammen Grad 3, passt. Davor ein Streckfaktor $a$: $f'(x)=a\cdot x\cdot(x-3)^2$.</div></div>
+<div class="step"><div class="n">2</div><div><b>$a$ aus einem weiteren Punkt:</b> $(1|2)$ liegt auf $G_{f'}$: $a\cdot1\cdot(1-3)^2=a\cdot4=2$ ⇒ $a=\tfrac12$.</div></div>
+<div class="step"><div class="n">3</div><div><b>Ausmultiplizieren:</b> $(x-3)^2=x^2-6x+9$. Mal $\tfrac12x$: $\tfrac12x^3-3x^2+\tfrac92x$.</div></div>
+<div class="step"><div class="n">4</div><div><b>„Aufleiten“</b> (umgekehrt ableiten: Exponent $+1$, durch den neuen Exponenten teilen): $\tfrac12\cdot\tfrac{x^4}{4}=\tfrac18x^4$; $-3\cdot\tfrac{x^3}{3}=-x^3$; $\tfrac92\cdot\tfrac{x^2}2=\tfrac94x^2$; plus Konstante $c$. Mit $T(0|-2)$: $f(0)=c=-2$.</div></div>
+<p class="note">Probe: $f'(x)=\tfrac48x^3-3x^2+\tfrac{18}4x=\tfrac12x^3-3x^2+\tfrac92x$ ✓</p>
+</section>
+
+<!-- ===================================================== 2 -->
+<section>
+<h2>Aufgabe 2 · Vom Graphen von f auf f′ schließen</h2>
+<img class="r" src="img/a2_f.svg" style="width:40%">
+<p><b>Gegeben:</b> $G_f$, Grad 4, achsensymmetrisch zur y‑Achse. Ablesen: Tiefpunkte bei $x=-2$ und $x=2$, Hochpunkt bei $x=0$; Wendestellen ungefähr bei $x\approx\pm1{,}2$.</p>
+<h3>2.1 Wahr oder falsch</h3>
+<div class="clr"></div>
+<table>
+<tr><th style="width:24%">Aussage</th><th style="width:10%">Ergebnis</th><th>So kommt man darauf</th></tr>
+<tr><td>a) $f'$ hat genau 3 Nullstellen</td><td>wahr</td><td>Nullstellen von $f'$ = Stellen mit waagrechter Tangente = die drei Extremstellen $-2$, $0$, $2$. Mehr geht nicht: $f'$ hat Grad 3, und eine Funktion 3. Grades hat höchstens 3 Nullstellen.</td></tr>
+<tr><td>b) $f'(1)&gt;0$</td><td>falsch</td><td>Bei $x=1$ (zwischen Hochpunkt 0 und Tiefpunkt 2) geht der Graph bergab ⇒ Steigung negativ ⇒ $f'(1)&lt;0$.</td></tr>
+<tr><td>c) $G_{f'}$ punktsymmetrisch</td><td>wahr</td><td>Wegen der Achsensymmetrie ist der Graph links das Spiegelbild von rechts. Wo er rechts mit Steigung $m$ fällt, steigt er links mit Steigung $-m$: $f'(-x)=-f'(x)$. Genau das bedeutet punktsymmetrisch zum Ursprung.</td></tr>
+<tr><td>d) $f''(0)&gt;0$</td><td>falsch</td><td>Bei $x=0$ ist ein Hochpunkt, der Graph sieht dort aus wie ein Hügel ⇒ rechtsgekrümmt ⇒ $f''(0)&lt;0$.</td></tr>
+<tr><td>e) $G_{f'}$ hat HP über der x‑Achse</td><td>wahr</td><td>Zwischen $-2$ und $0$ steigt $G_f$; am steilsten bei der Wendestelle $x\approx-1{,}2$. Dort ist $f'$ am größten und positiv ⇒ Hochpunkt von $G_{f'}$ oberhalb der x‑Achse.</td></tr>
+<tr><td>f) global stärkste Abnahme</td><td>falsch</td><td>Für $x\to-\infty$ kommt der Graph von oben und fällt dort immer steiler ($f'\to-\infty$). Es gibt keine kleinste Steigung. Bei $x\approx1{,}2$ ist die Abnahme nur <b>lokal</b> am stärksten.</td></tr>
+</table>
+<h3>2.2 $f'(1)$ mit einer Tangente schätzen</h3>
+<img class="r" src="img/a2_tangente.svg" style="width:36%">
+<p><span class="k">Ergebnis:</span> $f'(1)\approx-1{,}5$.</p>
+<div class="step"><div class="n">1</div><div>Punkt auf dem Graphen bei $x=1$ suchen: $(1|0{,}125)$.</div></div>
+<div class="step"><div class="n">2</div><div>Mit dem Lineal eine Gerade anlegen, die den Graphen dort nur <b>berührt</b> (Tangente).</div></div>
+<div class="step"><div class="n">3</div><div>Steigungsdreieck: 1 Kästchen­einheit nach rechts ($\Delta x=1$), ablesen, wie weit die Tangente fällt: $\Delta y\approx-1{,}5$ ⇒ $m=\tfrac{\Delta y}{\Delta x}\approx-1{,}5$. Ein Schätzwert, kleine Abweichungen sind okay.</div></div>
+<div class="clr"></div>
+<h3>2.3 Skizze von $G_{f'}$ und $G_{f''}$</h3>
+<img class="r" src="img/a2_alle.svg" style="width:40%">
+<div class="step"><div class="n">1</div><div><b>$G_{f'}$:</b> Nullstellen bei $-2$, $0$, $2$ (Extremstellen von $f$). Vorzeichen: links von $-2$ fällt $f$ ⇒ $f'&lt;0$; zwischen $-2$ und $0$ steigt ⇒ $f'&gt;0$; zwischen 0 und 2 fällt ⇒ $f'&lt;0$; rechts von 2 steigt ⇒ $f'&gt;0$. Extrema von $G_{f'}$ bei den Wendestellen $\pm1{,}2$.</div></div>
+<div class="step"><div class="n">2</div><div><b>$G_{f''}$:</b> Nullstellen bei den Wendestellen $\approx\pm1{,}2$. Bei 0 ist $f$ rechtsgekrümmt ⇒ $f''(0)&lt;0$ ⇒ nach oben geöffnete Parabel mit Scheitel unten bei etwa $(0|-2)$.</div></div>
+<div class="clr"></div>
+</section>
+
+<!-- ===================================================== 3 -->
+<section>
+<h2>Aufgabe 3 · Randextrema, Wertemenge, stärkste Abnahme</h2>
+<img class="r" src="img/a3_g.svg" style="width:40%">
+<p>$g(x)=0{,}03x^4-0{,}08x^3-0{,}9x^2$ mit $D_g=[-1;6[$: Der linke Rand $-1$ gehört dazu, der rechte Rand $6$ <b>nicht</b> (Klammer nach außen).</p>
+<h3>3.1 Extrempunkte und Wertemenge</h3>
+<p><span class="k">Ergebnis:</span> HOP$(0|0)$, TIP$(5|-13{,}75)$, Randtiefpunkt $(-1|-0{,}79)$, kein Randextremum bei 6; $W_g=[-13{,}75;0]$.</p>
+<div class="step"><div class="n">1</div><div><b>Ableiten</b> (Exponent nach vorne, Exponent minus 1): $0{,}03\cdot4=0{,}12$, $0{,}08\cdot3=0{,}24$, $0{,}9\cdot2=1{,}8$ ⇒ $g'(x)=0{,}12x^3-0{,}24x^2-1{,}8x$.</div></div>
+<div class="step"><div class="n">2</div><div><b>Gleich null setzen und ausklammern:</b> In jedem Summanden steckt $0{,}12x$: $0{,}24:0{,}12=2$ und $1{,}8:0{,}12=15$ ⇒ $0{,}12x\,(x^2-2x-15)=0$. Ein Produkt ist null, wenn ein Faktor null ist ⇒ $x=0$ oder $x^2-2x-15=0$.</div></div>
+<div class="step"><div class="n">3</div><div><b>Mitternachtsformel</b> mit $a=1$, $b=-2$, $c=-15$: $x=\dfrac{2\pm\sqrt{(-2)^2-4\cdot1\cdot(-15)}}{2}=\dfrac{2\pm\sqrt{4+60}}{2}=\dfrac{2\pm8}{2}$ ⇒ $x=5$ oder $x=-3$. <b>$-3\notin D_g$</b> (liegt links von $-1$) ⇒ fällt weg.</div></div>
+<div class="step"><div class="n">4</div><div><b>Art mit der 2. Ableitung:</b> $g''(x)=0{,}36x^2-0{,}48x-1{,}8$. $g''(0)=-1{,}8&lt;0$ ⇒ rechtsgekrümmt ⇒ Hochpunkt. $g''(5)=0{,}36\cdot25-0{,}48\cdot5-1{,}8=9-2{,}4-1{,}8=4{,}8&gt;0$ ⇒ Tiefpunkt.</div></div>
+<div class="step"><div class="n">5</div><div><b>y‑Werte:</b> $g(0)=0$. $g(5)=0{,}03\cdot625-0{,}08\cdot125-0{,}9\cdot25=18{,}75-10-22{,}5=-13{,}75$.</div></div>
+<div class="step"><div class="n">6</div><div><b>Linker Rand:</b> $g(-1)=0{,}03\cdot1-0{,}08\cdot(-1)-0{,}9\cdot1=0{,}03+0{,}08-0{,}9=-0{,}79$. Art: $g'(-1)=-0{,}12-0{,}24+1{,}8=1{,}44&gt;0$, der Graph <b>steigt</b> vom Rand weg ⇒ der Rand liegt tiefer als die Punkte direkt daneben ⇒ <b>Randtiefpunkt</b> (lokal).</div></div>
+<div class="step"><div class="n">7</div><div><b>Rechter Rand (offen):</b> $6$ darf nicht eingesetzt werden, man schaut, wohin die Werte laufen: $\lim_{x\to6}g(x)=0{,}03\cdot1296-0{,}08\cdot216-0{,}9\cdot36=38{,}88-17{,}28-32{,}4=-10{,}8$. Wird nie erreicht ⇒ kein Randextremum.</div></div>
+<div class="step"><div class="n">8</div><div><b>Wertemenge:</b> Kleinster y‑Wert: $-13{,}75$ (Tiefpunkt). Größter: $0$ (Hochpunkt; der Rand $-0{,}79$ und der Grenzwert $-10{,}8$ sind kleiner) ⇒ $W_g=[-13{,}75;0]$.</div></div>
+
+<h3>3.2 Warum ändert der offene Rand nichts?</h3>
+<p>Der Wert $-10{,}8$ wird bei $x=6$ nicht angenommen. Aber er liegt zwischen $0$ und $-13{,}75$. Zwischen $x=0$ und $x=5$ fällt der Graph <b>ohne Lücke</b> von 0 auf $-13{,}75$ und trifft dabei jeden Wert dazwischen, also auch $-10{,}8$. Kein y‑Wert fehlt ⇒ $W_g$ bleibt $[-13{,}75;0]$.</p>
+
+<h3>3.3 Global stärkste Abnahme und Tangente</h3>
+<p><span class="k">Ergebnis:</span> bei $x=3$ mit $g'(3)=-4{,}32$; Tangente $t(x)=-4{,}32x+5{,}13$.</p>
+<div class="box why"><span class="t">Warum $g''=0$?</span>„Stärkste Abnahme“ = kleinste Steigung = Tiefpunkt von $g'$. Extremstellen von $g'$ findet man, indem man <b>$g'$ ableitet</b> (das ist $g''$) und null setzt.</div>
+<div class="step"><div class="n">1</div><div>$0{,}36x^2-0{,}48x-1{,}8=0$. Durch $0{,}12$ teilen (macht die Zahlen schön): $3x^2-4x-15=0$.</div></div>
+<div class="step"><div class="n">2</div><div>Mitternachtsformel: $x=\dfrac{4\pm\sqrt{16-4\cdot3\cdot(-15)}}{6}=\dfrac{4\pm\sqrt{196}}{6}=\dfrac{4\pm14}{6}$ ⇒ $x=3$ oder $x=-\tfrac{10}{6}=-\tfrac53\approx-1{,}67\notin D_g$.</div></div>
+<div class="step"><div class="n">3</div><div>Art: $g''$ ist eine nach oben geöffnete Parabel ⇒ bei $x=3$ wechselt $g''$ von $-$ nach $+$ ⇒ $g'$ fällt erst, steigt dann ⇒ <b>Tiefpunkt von $G_{g'}$</b>. Wert: $g'(3)=0{,}12\cdot3\cdot(9-6-15)=0{,}36\cdot(-12)=-4{,}32$.</div></div>
+<div class="step"><div class="n">4</div><div><b>Ränder von $g'$ prüfen (wegen „global“):</b> $g'(-1)=1{,}44$; $\lim_{x\to6}g'(x)=0{,}12\cdot6\cdot(36-12-15)=0{,}72\cdot9=6{,}48$. Beide größer als $-4{,}32$ ⇒ $x=3$ ist die global stärkste Abnahme.</div></div>
+<div class="step"><div class="n">5</div><div><b>Tangente</b> $t(x)=m(x-x_0)+y_0$: $m=g'(3)=-4{,}32$, $y_0=g(3)=0{,}03\cdot81-0{,}08\cdot27-0{,}9\cdot9=2{,}43-2{,}16-8{,}1=-7{,}83$. $t(x)=-4{,}32(x-3)-7{,}83=-4{,}32x+12{,}96-7{,}83=-4{,}32x+5{,}13$.</div></div>
+
+<h3>3.4 Zeichnen</h3>
+<p>Wertetabelle mit dem Funktionsterm ausrechnen (z. B. $g(1)=0{,}03-0{,}08-0{,}9=-0{,}95$), Punkte eintragen, verbinden. Bei $(-1|-0{,}79)$ ein voller Punkt (gehört dazu), bei $(6|-10{,}8)$ ein <b>offener Kreis</b> (gehört nicht dazu). Die Tangente durch $(3|-7{,}83)$ mit Steigung $-4{,}32$.</p>
+
+<h3>3.5 Keine global stärkste Zunahme</h3>
+<div class="step"><div class="n">1</div><div>Aus 3.3: Links von 3 ist $g''&lt;0$ (z. B. $g''(0)=-1{,}8$) ⇒ $g'$ fällt; rechts von 3 ist $g''&gt;0$ ⇒ $g'$ steigt. Die größten Steigungen liegen also an den <b>Rändern</b>.</div></div>
+<div class="step"><div class="n">2</div><div>Links: $g'(-1)=1{,}44$. Rechts: $g'$ läuft gegen $6{,}48$, aber $x=6$ gehört nicht dazu. Man kommt $6{,}48$ beliebig nah, erreicht es aber nie ⇒ es gibt keinen größten Wert ⇒ keine global stärkste Zunahme.</div></div>
+</section>
+
+<!-- ===================================================== 4/5 -->
+<section>
+<h2>Aufgaben 4 und 5 · Steckbriefaufgaben</h2>
+<h3>Aufgabe 4: Gleichungssystem aufstellen</h3>
+<p><b>Gegeben:</b> Grad 3, Wendepunkt $W(1|2)$, Wendetangente mit Steigung $-3$, Punkt $P(-1|6)$.</p>
+<div class="step"><div class="n">1</div><div><b>Ansatz</b> Grad 3: $f(x)=ax^3+bx^2+cx+d$ (4 Unbekannte ⇒ 4 Gleichungen nötig). Gleich die Ableitungen dazu: $f'(x)=3ax^2+2bx+c$, $f''(x)=6ax+2b$.</div></div>
+<div class="step"><div class="n">2</div><div><b>Text übersetzen:</b>
+<table style="margin:1mm 0"><tr><th>Information</th><th>Bedingung</th><th>Einsetzen ergibt</th></tr>
+<tr><td>$W(1|2)$ liegt auf $G_f$</td><td>$f(1)=2$</td><td>I: $a+b+c+d=2$</td></tr>
+<tr><td>$W$ ist Wendepunkt</td><td>$f''(1)=0$</td><td>II: $6a+2b=0$</td></tr>
+<tr><td>Wendetangente hat Steigung $-3$</td><td>$f'(1)=-3$</td><td>III: $3a+2b+c=-3$</td></tr>
+<tr><td>$P(-1|6)$ liegt auf $G_f$</td><td>$f(-1)=6$</td><td>IV: $-a+b-c+d=6$</td></tr></table></div></div>
+<div class="step"><div class="n">3</div><div>Bei IV aufpassen: $(-1)^3=-1$, $(-1)^2=+1$ ⇒ $a\cdot(-1)+b\cdot1+c\cdot(-1)+d$.</div></div>
+
+<h3>Aufgabe 5: Symmetrischer Graph 4. Grades</h3>
+<p><span class="k">Ergebnis:</span> $k(x)=\tfrac14x^4-2x^2+1$.</p>
+<div class="step"><div class="n">1</div><div><b>Ansatz:</b> achsensymmetrisch zur y‑Achse ⇒ nur gerade Potenzen: $k(x)=ax^4+bx^2+c$, $k'(x)=4ax^3+2bx$. Nur 3 Unbekannte!</div></div>
+<div class="step"><div class="n">2</div><div><b>Bedingungen:</b> schneidet die y‑Achse bei 1 ⇒ $k(0)=1$ ⇒ I: $c=1$. Tiefpunkt $T(2|-3)$ ⇒ $k(2)=-3$ ⇒ II: $16a+4b+c=-3$ (denn $2^4=16$, $2^2=4$) und $k'(2)=0$ ⇒ III: $4a\cdot8+2b\cdot2=32a+4b=0$.</div></div>
+<div class="step"><div class="n">3</div><div><b>Lösen:</b> I in II: $16a+4b=-4$. Aus III: $4b=-32a$. Einsetzen: $16a-32a=-4$ ⇒ $-16a=-4$ ⇒ $a=\tfrac14$. Dann $4b=-32\cdot\tfrac14=-8$ ⇒ $b=-2$.</div></div>
+<div class="step"><div class="n">4</div><div><b>Probe:</b> $k(2)=\tfrac14\cdot16-2\cdot4+1=4-8+1=-3$ ✓; $k'(2)=\tfrac14\cdot4\cdot8-2\cdot2\cdot2=8-8=0$ ✓; $k''(x)=3x^2-4$, $k''(2)=12-4=8&gt;0$ ⇒ wirklich Tiefpunkt ✓.</div></div>
+</section>
+
+<!-- ===================================================== 6 -->
+<section>
+<h2>Aufgabe 6 · Der Flowtrail (Sachzusammenhang)</h2>
+<img class="r" src="img/a6_trail.svg" style="width:42%">
+<p>$x$ = waagrechte Entfernung in <b>Einheiten von 10 m</b>, $h(x)$ = Höhe in m. Also bedeutet $x=1$: 10 m nach dem Start.</p>
+<h3>6.1 Bedeutung der Bedingungen</h3>
+<ul>
+<li>$h(0)=8$: Bei $x=0$ (Start) ist die Höhe 8 m.</li>
+<li>$h'(1)=0$: Bei $x=1$ (also 10 m) ist die Steigung 0 ⇒ der Trail ist dort waagrecht (hier: Kuppe).</li>
+<li>$h(3)=5{,}75$: Nach 30 m ist der Trail 5,75 m hoch.</li>
+<li>$h''(3)=0$: Nach 30 m wechselt die Krümmung ⇒ Wendepunkt: Übergang von der Kuppe (Rechtskurve) in die Senke (Linkskurve).</li>
+</ul>
+<div class="clr"></div>
+<h3>6.2 Funktionsterm</h3>
+<div class="step"><div class="n">1</div><div>Ansatz $h(x)=ax^3+bx^2+cx+d$, $h'(x)=3ax^2+2bx+c$, $h''(x)=6ax+2b$. Einsetzen:<br>
+I $h(0)=8$: $d=8$ · II $h'(1)=0$: $3a+2b+c=0$ · III $h(3)=5{,}75$: $27a+9b+3c+d=5{,}75$ · IV $h''(3)=0$: $18a+2b=0$.</div></div>
+<div class="step"><div class="n">2</div><div>Aus IV: $2b=-18a$ ⇒ $b=-9a$. In II: $3a-18a+c=0$ ⇒ $c=15a$.</div></div>
+<div class="step"><div class="n">3</div><div>Alles in III (mit $d=8$): $27a+9\cdot(-9a)+3\cdot15a+8=5{,}75$ ⇒ $27a-81a+45a=-2{,}25$ ⇒ $-9a=-2{,}25$ ⇒ $a=0{,}25=\tfrac14$.</div></div>
+<div class="step"><div class="n">4</div><div>$b=-\tfrac94$, $c=\tfrac{15}4$, $d=8$ ⇒ $h(x)=\tfrac14x^3-\tfrac94x^2+\tfrac{15}4x+8$.</div></div>
+<h3>6.3 Wertemenge</h3>
+<p><span class="k">Ergebnis:</span> HOP$(1|9{,}75)$, TIP$(5|1{,}75)$, Ränder $h(0)=8$ (Randtiefpunkt), $h(6)=3{,}5$ (Randhochpunkt); $W_h=[1{,}75;9{,}75]$.</p>
+<div class="step"><div class="n">1</div><div>$h'(x)=\tfrac34x^2-\tfrac92x+\tfrac{15}4$. $\tfrac34$ ausklammern: $\tfrac34(x^2-6x+5)$ (denn $\tfrac92:\tfrac34=6$, $\tfrac{15}4:\tfrac34=5$). $x^2-6x+5=(x-1)(x-5)$ (zwei Zahlen mit Produkt 5 und Summe 6) ⇒ $x=1$, $x=5$.</div></div>
+<div class="step"><div class="n">2</div><div>$h''(x)=\tfrac32x-\tfrac92$: $h''(1)=-3&lt;0$ ⇒ HOP; $h''(5)=3&gt;0$ ⇒ TIP. $h(1)=\tfrac14-\tfrac94+\tfrac{15}4+8=\tfrac74+8=9{,}75$; $h(5)=\tfrac{125-225+75}{4}+8=-6{,}25+8=1{,}75$.</div></div>
+<div class="step"><div class="n">3</div><div>Ränder: $h(0)=8$; danach steigt der Graph (zur Kuppe) ⇒ der Rand ist tiefer als die Nachbarpunkte ⇒ Randtiefpunkt. $h(6)=\tfrac{216-324+90}{4}+8=-4{,}5+8=3{,}5$; der Graph steigt zum Rand hin (nach der Senke) ⇒ Randhochpunkt.</div></div>
+<div class="step"><div class="n">4</div><div>Vergleich aller y‑Werte $8;\ 9{,}75;\ 1{,}75;\ 3{,}5$ ⇒ kleinster $1{,}75$, größter $9{,}75$. Im Sachzusammenhang: Der Trail liegt zwischen 1,75 m und 9,75 m über dem Ziel.</div></div>
+<h3>6.4 Gefälle höchstens 35 %?</h3>
+<p><span class="k">Ergebnis:</span> größtes Gefälle 30 % bei $x=3$ ⇒ Vorgabe eingehalten.</p>
+<div class="step"><div class="n">1</div><div>Größtes Gefälle = kleinste (negativste) Steigung = Tiefpunkt von $h'$: $h''(x)=0$ ⇒ $\tfrac32x=\tfrac92$ ⇒ $x=3$. $h'(3)=\tfrac34(3-1)(3-5)=\tfrac34\cdot2\cdot(-2)=-3$.</div></div>
+<div class="step"><div class="n">2</div><div>Ränder zur Kontrolle: $h'(0)=\tfrac{15}4=3{,}75$ und $h'(6)=\tfrac34\cdot5\cdot1=3{,}75$, beide positiv (bergauf) ⇒ $-3$ ist global das stärkste Gefälle.</div></div>
+<div class="step"><div class="n">3</div><div><b>In Prozent umrechnen:</b> Steigung $-3$ heißt: pro <b>1 Einheit</b> $x$ (= 10 m) geht es 3 m runter. Laut Hinweis sind 1 m auf 10 m = 10 % ⇒ 3 m auf 10 m = <b>30 %</b> &lt; 35 %.</div></div>
+<div class="box warn"><span class="t">Achtung Einheit</span>Wäre $x$ in Metern, wären $-3$ schon 300 %! Immer prüfen, in welcher Einheit $x$ gemessen wird.</div>
+<h3>6.5 Mittlere Änderungsrate</h3>
+<p>$\dfrac{h(5)-h(1)}{5-1}=\dfrac{1{,}75-9{,}75}{4}=\dfrac{-8}{4}=-2$ ⇒ im Mittel 2 m Höhenverlust pro 10 m = 20 % Gefälle. Das ist weniger als das größte Gefälle von 30 %, logisch, weil der Durchschnitt flachere und steilere Stellen mischt.</p>
+</section>
+
+<!-- ===================================================== 7-9 -->
+<section>
+<h2>Aufgaben 7 bis 9 · Optimierung</h2>
+<div class="box"><span class="t">Das Rezept, nach dem alle drei Lösungen aufgebaut sind</span>
+① Hauptbedingung (Formel für die Größe, die maximal werden soll) ② Nebenbedingung (aus dem Text, nach einer Variablen auflösen) ③ einsetzen ⇒ Zielfunktion ④ Definitionsmenge ⑤ ableiten, null setzen, Art prüfen ⑥ Ränder vergleichen ⑦ alle gesuchten Größen + Antwort.</div>
+<img class="r" src="img/geo_skizzen.svg" style="width:44%">
+<h3>Aufgabe 7: Wasserbecken</h3>
+<div class="step"><div class="n">1</div><div><b>HB:</b> Quader mit quadratischem Boden: $V=x\cdot x\cdot h=x^2h$.</div></div>
+<div class="step"><div class="n">2</div><div><b>NB:</b> 12 m² Blech für Boden ($x^2$) und 4 Seitenwände (je $x\cdot h$), <b>kein Deckel</b> (oben offen): $x^2+4xh=12$ ⇒ $4xh=12-x^2$ ⇒ $h=\dfrac{12-x^2}{4x}$.</div></div>
+<div class="step"><div class="n">3</div><div><b>ZF:</b> $V(x)=x^2\cdot\dfrac{12-x^2}{4x}=\dfrac{x(12-x^2)}{4}$ (ein $x$ kürzt sich) $=3x-\tfrac14x^3$, $D_V=[1;2{,}6]$ (aus dem Text).</div></div>
+<div class="step"><div class="n">4</div><div>$V'(x)=3-\tfrac34x^2=0$ ⇒ $\tfrac34x^2=3$ ⇒ $x^2=4$ ⇒ $x=2$ ($-2$ ist keine Länge). $V''(x)=-\tfrac32x$, $V''(2)=-3&lt;0$ ⇒ Maximum. $V(2)=6-2=4$.</div></div>
+<div class="step"><div class="n">5</div><div>Ränder: $V(1)=3-0{,}25=2{,}75$; $V(2{,}6)=7{,}8-\tfrac14\cdot17{,}576\approx3{,}41$. Beide &lt; 4 ⇒ absolutes Maximum. Höhe: $h=\tfrac{12-4}{8}=1$. <b>2 m × 2 m × 1 m, 4 m³.</b></div></div>
+<div class="step"><div class="n">6</div><div><b>7.3</b> neue $D=[2{,}5;2{,}6]$: Für $x&gt;2$ ist $V'(x)&lt;0$ (z. B. $V'(2{,}5)=3-4{,}69&lt;0$) ⇒ $V$ fällt ⇒ das Größte liegt ganz links: $x=2{,}5$. $V(2{,}5)=7{,}5-\tfrac{15{,}625}{4}=7{,}5-3{,}90625\approx3{,}59$ m³, $h=\tfrac{12-6{,}25}{10}=0{,}575$ m.</div></div>
+<div class="clr"></div>
+
+<h3>Aufgabe 8: Pflanzkübel</h3>
+<div class="step"><div class="n">1</div><div><b>HB:</b> Kegelvolumen $V=\tfrac13\pi r^2h$. <b>NB:</b> Durchmesser $2r$ plus Höhe $h$ = 60 ⇒ $h=60-2r$.</div></div>
+<div class="step"><div class="n">2</div><div><b>ZF:</b> $V(r)=\tfrac13\pi r^2(60-2r)=\pi\left(20r^2-\tfrac23r^3\right)$, $D=[10;25]$.</div></div>
+<div class="step"><div class="n">3</div><div>$V'(r)=\pi(40r-2r^2)=2\pi r(20-r)=0$ ⇒ $r=20$ ($r=0\notin D$). $V''(r)=\pi(40-4r)$, $V''(20)=-40\pi&lt;0$ ⇒ Max. $V(20)=\pi(8000-\tfrac{16000}3)=\tfrac{8000}{3}\pi\approx8377{,}6$ cm³.</div></div>
+<div class="step"><div class="n">4</div><div>Ränder: $V(10)=\pi(2000-666{,}7)\approx4188{,}8$; $V(25)=\pi(12500-10416{,}7)\approx6545{,}0$ ⇒ kleiner. $r=20$ cm, $h=20$ cm. <b>Liter:</b> 1000 cm³ = 1 l ⇒ ≈ 8,4 l.</div></div>
+<div class="step"><div class="n">5</div><div><b>8.3 Beton</b> = Zylinder minus Kegel: $\pi r^2h-\tfrac13\pi r^2h=\tfrac23\pi r^2h=\tfrac23\pi\cdot400\cdot20=\tfrac{16000}{3}\pi\approx16755$ cm³ ≈ 16,8 l.</div></div>
+
+<h3>Aufgabe 9: Gartenhaus</h3>
+<div class="step"><div class="n">1</div><div><b>HB:</b> liegendes Prisma: Volumen = Stirnfläche × Länge. Stirnfläche = Rechteck $x\cdot y$ + Dreieck $\tfrac12\cdot x\cdot\tfrac12x=\tfrac14x^2$. Länge $2x$.</div></div>
+<div class="step"><div class="n">2</div><div><b>NB:</b> Breite + Firsthöhe = 6: $x+y+\tfrac12x=6$ ⇒ $y=6-1{,}5x$.</div></div>
+<div class="step"><div class="n">3</div><div><b>ZF:</b> $A(x)=x(6-1{,}5x)+\tfrac14x^2=6x-1{,}5x^2+0{,}25x^2=6x-1{,}25x^2$. $V(x)=A(x)\cdot2x=12x^2-2{,}5x^3$.</div></div>
+<div class="step"><div class="n">4</div><div><b>D:</b> $x&gt;0$ und Wandhöhe $y&gt;0$: $6-1{,}5x&gt;0$ ⇒ $x&lt;4$ ⇒ $D=]0;4[$.</div></div>
+<div class="step"><div class="n">5</div><div>$V'(x)=24x-7{,}5x^2=x(24-7{,}5x)=0$ ⇒ $x=\tfrac{24}{7{,}5}=3{,}2$. $V''(x)=24-15x$, $V''(3{,}2)=-24&lt;0$ ⇒ Max. $V(3{,}2)=12\cdot10{,}24-2{,}5\cdot32{,}768=122{,}88-81{,}92=40{,}96$.</div></div>
+<div class="step"><div class="n">6</div><div>Ränder (offen, Grenzwerte): $x\to0$: $V\to0$; $x\to4$: $V\to12\cdot16-2{,}5\cdot64=32$ ⇒ beide kleiner. Wandhöhe $y=6-4{,}8=1{,}2$; Dachhöhe $\tfrac12\cdot3{,}2=1{,}6$ ⇒ Firsthöhe $2{,}8$; Länge $6{,}4$.</div></div>
+</section>
+
+<!-- ===================================================== 10 -->
+<section class="sto">
+<h2 class="sto">Aufgabe 10 · Baumdiagramm ohne Zurücklegen</h2>
+<img class="r" src="img/baum_ohne.svg" style="width:46%">
+<h3>10.1 Das Baumdiagramm</h3>
+<p>10 Lose: 4 G, 6 N. <b>Ohne Zurücklegen:</b> nach jedem Zug ein Los weniger ⇒ Nenner 10, dann 9, dann 8. Der Zähler hängt davon ab, was schon gezogen wurde. Beispiel oberster Ast: G mit $\tfrac4{10}$; danach noch 3 G von 9 ⇒ $\tfrac39$; danach 2 G von 8 ⇒ $\tfrac28$. Kontrolle: An jedem Knoten ergeben die Äste zusammen 1.</p>
+<div class="clr"></div>
+<h3>10.2 Ein oder zwei Gewinne</h3>
+<p><span class="k">Ergebnis:</span> $0{,}8$.</p>
+<div class="step"><div class="n">1</div><div><b>Idee:</b> „1 oder 2 Gewinne“ hat 6 Pfade. Das Gegenteil, „0 oder 3 Gewinne“, hat nur 2 Pfade: NNN und GGG ⇒ Gegenereignis nehmen.</div></div>
+<div class="step"><div class="n">2</div><div><b>1. Pfadregel (multiplizieren):</b> $P(NNN)=\tfrac6{10}\cdot\tfrac59\cdot\tfrac48=\tfrac{120}{720}=\tfrac16$; $P(GGG)=\tfrac4{10}\cdot\tfrac39\cdot\tfrac28=\tfrac{24}{720}=\tfrac1{30}$.</div></div>
+<div class="step"><div class="n">3</div><div>$P=1-\tfrac16-\tfrac1{30}=\tfrac{30}{30}-\tfrac5{30}-\tfrac1{30}=\tfrac{24}{30}=\tfrac45=0{,}8$.</div></div>
+<div class="step"><div class="n">4</div><div><b>Direkt (Kontrolle):</b> genau 1 G: 3 Pfade (GNN, NGN, NNG), jeder $\tfrac{4\cdot6\cdot5}{720}=\tfrac{120}{720}$ ⇒ $\tfrac{360}{720}=\tfrac12$. Genau 2 G: 3 Pfade, jeder $\tfrac{4\cdot3\cdot6}{720}=\tfrac{72}{720}$ ⇒ $\tfrac{216}{720}=\tfrac3{10}$. Summe $0{,}5+0{,}3=0{,}8$ ✓.</div></div>
+<div class="box why"><span class="t">Warum haben die Pfade mit gleicher Anzahl G dieselbe Wahrscheinlichkeit?</span>Im Zähler stehen immer dieselben Zahlen (bei 1 G: 4, 6, 5), nur in anderer Reihenfolge; der Nenner ist immer $10\cdot9\cdot8=720$.</div>
+<h3>10.3 Warum keine Bernoulli‑Kette?</h3>
+<p>Bei einer Bernoulli‑Kette muss die Trefferwahrscheinlichkeit auf jeder Stufe gleich sein. Hier ist sie erst $\tfrac4{10}$, danach $\tfrac39$ oder $\tfrac49$ – sie ändert sich, weil ohne Zurücklegen gezogen wird.</p>
+<h3>10.4 Mit Zurücklegen</h3>
+<p>Jetzt bleibt $p=0{,}4$ ⇒ Bernoulli‑Kette, $n=3$. Gleicher Trick mit dem Gegenereignis: $P=1-P(NNN)-P(GGG)=1-0{,}6^3-0{,}4^3=1-0{,}216-0{,}064=0{,}72$.</p>
+<h3>10.5 1000 Lose</h3>
+<p>Nach dem ersten Gewinn: $\tfrac{399}{999}\approx0{,}3994$ statt $0{,}4$. Bei so vielen Losen ändert das Herausnehmen von 1–2 Losen die Wahrscheinlichkeit fast nicht ⇒ praktisch konstant ⇒ Bernoulli‑Formel als Näherung erlaubt (exakt 0,72072 statt 0,72).</p>
+</section>
+
+<!-- ===================================================== 11 -->
+<section class="sto">
+<h2 class="sto">Aufgabe 11 · Bernoulli‑Kette und Tafelwerk</h2>
+<p>$n=50$ Becher, Treffer = „nicht zurückgebracht“, $p=0{,}2$. $X$ zählt die Treffer. <b>$B(n;p;k)$</b> = $P(X=k)$ (genau $k$), <b>$F(n;p;k)$</b> = $P(X\le k)$ (höchstens $k$). Im Tafelwerk suchst du die Tabelle $n=50$, Spalte $p=0{,}2$, Zeile $k$.</p>
+<div class="box"><span class="t">Die Übersetzungstabelle – damit entsteht jede Zeile der Lösung</span>
+<table style="margin:1mm 0"><tr><th>Text</th><th>als Ungleichung</th><th>mit F</th></tr>
+<tr><td>höchstens $k$</td><td>$X\le k$</td><td>$F(k)$</td></tr>
+<tr><td>weniger als $k$</td><td>$X\le k-1$</td><td>$F(k-1)$</td></tr>
+<tr><td>mindestens $k$</td><td>$X\ge k$</td><td>$1-F(k-1)$</td></tr>
+<tr><td>mehr als $k$</td><td>$X\ge k+1$</td><td>$1-F(k)$</td></tr>
+<tr><td>zwischen $a$ und $b$ (einschließlich)</td><td>$a\le X\le b$</td><td>$F(b)-F(a-1)$</td></tr></table></div>
+<h3>11.1</h3>
+<table>
+<tr><th style="width:25%">Ereignis</th><th style="width:30%">Übersetzung</th><th>Rechnung (Tafelwerk)</th></tr>
+<tr><td>a) genau 10</td><td>$B(50;0{,}2;10)$</td><td>direkt ablesen: $0{,}13982$</td></tr>
+<tr><td>b) höchstens 8</td><td>$X\le8$ ⇒ $F(8)$</td><td>$0{,}30733$</td></tr>
+<tr><td>c) mindestens 12</td><td>$X\ge12$ ⇒ Gegenteil „höchstens 11“</td><td>$1-F(11)=1-0{,}71067=0{,}28933$</td></tr>
+<tr><td>d) mehr als 5, weniger als 15</td><td>$6\le X\le14$</td><td>$F(14)-F(5)=0{,}93928-0{,}04803=0{,}89125$</td></tr>
+<tr><td>e) mindestens 80 % <b>zurück</b></td><td>80 % von 50 = 40 zurück ⇒ höchstens 10 <b>nicht</b> zurück</td><td>$F(10)=0{,}58356$</td></tr>
+<tr><td>f) mehr als 45 <b>zurück</b></td><td>mindestens 46 zurück ⇒ höchstens 4 nicht zurück</td><td>$F(4)=0{,}01850$</td></tr>
+</table>
+<div class="box warn"><span class="t">Achtung bei e) und f)</span>$X$ zählt die <b>nicht</b> zurückgebrachten Becher. Steht im Text „zurückgebracht“, musst du erst umrechnen: zurück = $50-X$.</div>
+<img class="r" src="img/binom_6bis14.svg" style="width:40%">
+<h3>11.2 Vom Term zum Ereignis</h3>
+<ul>
+<li><b>a)</b> $X&lt;8$ ⇒ weniger als 8 = höchstens 7 nicht zurück: $F(7)=0{,}19041$.</li>
+<li><b>b)</b> $1-F(14)$ ⇒ Gegenteil von „höchstens 14“ = mindestens 15 (mehr als 14): $1-0{,}93928=0{,}06072$.</li>
+<li><b>c)</b> $0{,}8^{50}$ ⇒ 50‑mal „zurückgebracht“ (Wahrscheinlichkeit 0,8) ⇒ alle zurück: $\approx0{,}00001$.</li>
+<li><b>d)</b> $1-0{,}8^{50}$ ⇒ Gegenteil von „alle zurück“ = mindestens einer nicht zurück: $\approx0{,}99999$.</li>
+<li><b>e)</b> $\binom{50}3\cdot0{,}2^3\cdot0{,}8^{47}$ = Bernoulli‑Formel mit $k=3$ ⇒ genau 3 nicht zurück: $B(50;0{,}2;3)=0{,}00437$.</li>
+<li><b>f)</b> $F(12)-F(9)$ ⇒ „höchstens 12“ ohne „höchstens 9“ ⇒ übrig bleiben 10, 11, 12: $0{,}81394-0{,}44374=0{,}37020$.</li>
+<li><b>g)</b> $B(10)+B(11)$ ⇒ genau 10 oder genau 11: $0{,}13982+0{,}12711=0{,}26693$.</li>
+<li><b>h)</b> $1-B(0)-B(1)$ ⇒ alles außer 0 und 1 ⇒ mindestens 2: $1-F(1)=1-0{,}00019=0{,}99981$.</li>
+<li><b>i)</b> $X\ge10$ ⇒ mindestens 10: $1-F(9)=1-0{,}44374=0{,}55626$.</li>
+<li><b>j)</b> $1-F(10)$ = mindestens 11; $+B(10)$ fügt „genau 10“ hinzu ⇒ mindestens 10, also gleich wie i): $0{,}55626$.</li>
+</ul>
+<div class="clr"></div>
+</section>
+
+<section class="sto">
+<h2 class="sto">Aufgabe 11.3 und 12 · Bernoulli – oder doch nicht?</h2>
+<div class="box why"><span class="t">Die eine Frage, die alles entscheidet</span>Die Bernoulli‑Formel $\binom nk p^k(1-p)^{n-k}$ = <b>Anzahl der passenden Pfade</b> $\binom nk$ × <b>Wahrscheinlichkeit eines Pfades</b> $p^k(1-p)^{n-k}$. Das $\binom nk$ zählt <b>alle</b> Reihenfolgen. Ist die Reihenfolge vorgeschrieben, zählst du die Pfade selbst.</div>
+<h3>11.3 (mit $p=0{,}2$ für „nicht zurück“)</h3>
+<table>
+<tr><th style="width:24%">Situation</th><th style="width:22%">Bernoulli?</th><th>Rechnung</th></tr>
+<tr><td>a) von 10 genau 2 nicht zurück</td><td>ja, Reihenfolge egal</td><td>$\binom{10}2=45$ Pfade, je $0{,}2^2\cdot0{,}8^8=0{,}04\cdot0{,}16777$ ⇒ $45\cdot0{,}0067109=0{,}30199$</td></tr>
+<tr><td>b) genau 2, und zwar der erste und letzte</td><td>nein: nur <b>ein</b> Pfad</td><td>$0{,}2\cdot\underbrace{0{,}8\cdots0{,}8}_{8}\cdot0{,}2=0{,}2^2\cdot0{,}8^8\approx0{,}00671$</td></tr>
+<tr><td>c) von 5 höchstens einer</td><td>ja</td><td>$B(0)+B(1)=0{,}8^5+5\cdot0{,}2\cdot0{,}8^4=0{,}32768+0{,}40960=0{,}73728$ ($\binom51=5$ Positionen für den einen)</td></tr>
+<tr><td>d) von 10 genau 3, direkt nacheinander</td><td>nein: eingeschränkt</td><td>Der 3er‑Block kann bei Becher 1, 2, …, 8 beginnen (bei 8 belegt er 8, 9, 10) ⇒ 8 Pfade: $8\cdot0{,}2^3\cdot0{,}8^7=8\cdot0{,}008\cdot0{,}20972\approx0{,}01342$</td></tr>
+<tr><td>e) erste drei zurück, vierter nicht, Rest egal</td><td>nein: ein fester Anfang</td><td>$0{,}8\cdot0{,}8\cdot0{,}8\cdot0{,}2=0{,}10240$. Der Rest ist „egal“ ⇒ alle Möglichkeiten zusammen haben Wahrscheinlichkeit 1 ⇒ Faktor 1.</td></tr>
+<tr><td>f) von 5 keiner zurück</td><td>ja (bzw. ein Pfad)</td><td>alle 5 nicht zurück: $0{,}2^5=0{,}00032$</td></tr>
+<tr><td>g) erste 5 zurück, von den übrigen 10 genau 2 nicht</td><td>zusammengesetzt</td><td>fester Teil $0{,}8^5=0{,}32768$ × Bernoulli‑Teil $B(10;0{,}2;2)=0{,}30199$ ⇒ $\approx0{,}09896$</td></tr>
+</table>
+<h3>12.1 Becher mit Riss (ohne Zurücklegen)</h3>
+<p><span class="k">Ergebnis:</span> nein, $\tfrac{28}{55}\approx0{,}50909$.</p>
+<div class="step"><div class="n">1</div><div>12 Becher, 3 mit Riss (R), 9 ohne. 4 werden herausgenommen ⇒ ohne Zurücklegen ⇒ $p$ ändert sich ⇒ keine Bernoulli‑Kette.</div></div>
+<div class="step"><div class="n">2</div><div>Ein Pfad, z. B. R O O O: $\tfrac3{12}\cdot\tfrac9{11}\cdot\tfrac8{10}\cdot\tfrac79=\tfrac{1512}{11880}$. Der R kann an 4 Positionen stehen ⇒ 4 Pfade mit gleicher Wahrscheinlichkeit.</div></div>
+<div class="step"><div class="n">3</div><div>$4\cdot\tfrac{1512}{11880}=\tfrac{6048}{11880}=\tfrac{28}{55}\approx0{,}50909$. <span class="note">Alternative Lottoformel: $\dfrac{\binom31\binom93}{\binom{12}4}=\dfrac{3\cdot84}{495}=0{,}50909$.</span></div></div>
+<h3>12.2 Drei Becher­größen</h3>
+<div class="step"><div class="n">a</div><div>Nur „groß“ (Treffer, $p=0{,}2$) gegen „nicht groß“ ⇒ zwei Ausgänge ⇒ Bernoulli: $B(10;0{,}2;4)=\binom{10}4\cdot0{,}2^4\cdot0{,}8^6=210\cdot0{,}0016\cdot0{,}262144\approx0{,}08808$.</div></div>
+<div class="step"><div class="n">b</div><div>Drei Ausgänge ⇒ keine Bernoulli‑Kette. Ein Pfad (5 klein, 3 mittel, 2 groß): $0{,}5^5\cdot0{,}3^3\cdot0{,}2^2$. Anzahl der Pfade: erst 5 der 10 Plätze für „klein“ wählen: $\binom{10}5=252$; dann von den restlichen 5 Plätzen 3 für „mittel“: $\binom53=10$; der Rest ist „groß“ ⇒ $2520$ Pfade. $P=2520\cdot0{,}03125\cdot0{,}027\cdot0{,}04\approx0{,}08505$.</div></div>
+</section>
+
+<script>
+renderMathInElement(document.body, { delimiters: [ {left: "$$", right: "$$", display: true}, {left: "$", right: "$", display: false} ], throwOnError: false });
+window.__done = true;
+</script>
+</body>
+</html>

@@ -5,6 +5,7 @@ Alles zur „Gemischten Übung Analysis & Stochastik“:
 | Datei | Inhalt |
 |---|---|
 | `Lernzettel_Analysis_Stochastik.pdf` | **Lernskript** (20 Seiten A4): jedes Thema von Grund auf erklärt – Grundlagen, „Das musst du verstehen“, Warum-Kästen, Rezepte, alle Testaufgaben Schritt für Schritt vorgerechnet, typische Fehler, eigene Übungsaufgaben mit Lösung, Checkliste |
+| `Loesungen_erklaert.pdf` | Alle Lösungen des Lösungsblatts Schritt für Schritt erklärt (12 Seiten): wie jedes Ergebnis zustande kommt, jede Rechnung ausgeschrieben |
 | `Spickzettel_Kurzfassung.pdf` | Kompakte Wiederholung (9 Seiten): Tabellen, Rezepte, Lösungen auf einen Blick |
 | `probetest.html` | **Probetest** zum Ankreuzen/Zahl eintippen (39 Aufgaben, 45 Punkte) mit Korrektur per Klick, Notenpunkten und Lösungsweg |
 | `videos/Video_1_f_fstrich_f2strich.mp4` | Zusammenhang der Graphen von f, f′, f″ (Aufgaben 1, 2) |
@@ -26,6 +27,7 @@ cd build && npm install katex@0.16
 python3 graphs.py                         # Grafiken
 node pdf.js lernskript.html ../Lernzettel_Analysis_Stochastik.pdf
 node pdf.js lernzettel.html ../Spickzettel_Kurzfassung.pdf
+node pdf.js loesungen_erklaert.html ../Loesungen_erklaert.pdf
 python3 render_videos.py                  # Videos (Stimme: Piper „Thorsten“ in build/voices, CC0; braucht piper-tts, ffmpeg, Playwright)
 python3 render_videos.py --export         # alle Sprechtexte -> build/sprechtexte.json (Dateiname je Text)
 ```
