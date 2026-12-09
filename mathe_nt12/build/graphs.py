@@ -254,3 +254,46 @@ histo("binom_mind12", 12, 50, "P(X ≥ 12) = 1 − F(50; 0,2; 11) = 0,28933")
 histo("binom_6bis14", 6, 14, "P(6 ≤ X ≤ 14) = F(14) − F(5) = 0,89125")
 
 print("Grafiken erzeugt:", sorted(os.listdir(OUT)))
+
+# ---------- Grundlagen: Steigung & Kruemmung ----------
+fig, axs = plt.subplots(1, 3, figsize=(11, 3.4))
+xx = np.linspace(-0.2, 3.2, 300)
+q = lambda x: 0.5 * (x - 1.5) ** 2 + 0.3
+a = axs[0]; a.plot(xx, q(xx), color=CF, lw=2.6)
+for x0 in (0.5, 2.5):
+    m = (x0 - 1.5); xt = np.linspace(x0 - 0.7, x0 + 0.7, 5)
+    a.plot(xt, q(x0) + m * (xt - x0), color=CF1, lw=1.6); a.plot([x0], [q(x0)], "o", color=CF1)
+a.text(0.1, 1.5, "Tangente: Steigung = f′(x₀)", fontsize=10, color=CF1)
+a.set_title("Steigung = Tangentensteigung", fontsize=11)
+a = axs[1]; a.plot(xx, q(xx), color=CF, lw=2.6)
+a.set_title("linksgekrümmt (f″>0): Linkskurve ↺", fontsize=11)
+a.annotate("", (2.6, 1.0), (0.4, 1.0), arrowprops=dict(arrowstyle="->", color=CF2, connectionstyle="arc3,rad=0.4", lw=1.8))
+a = axs[2]; a.plot(xx, -q(xx) + 2, color=CF, lw=2.6)
+a.set_title("rechtsgekrümmt (f″<0): Rechtskurve ↻", fontsize=11)
+a.annotate("", (2.6, 1.0), (0.4, 1.0), arrowprops=dict(arrowstyle="->", color=CF2, connectionstyle="arc3,rad=-0.4", lw=1.8))
+for a in axs:
+    a.set_xticks([]); a.set_yticks([]); a.set_ylim(-0.2, 2.2)
+save(fig, "g_kruemmung")
+
+# ---------- Extrempunkt-Arten ----------
+fig, axs = plt.subplots(1, 3, figsize=(11, 3.2))
+xx = np.linspace(-1.6, 1.6, 300)
+for a, fn, t in zip(axs, [lambda x: -x**2, lambda x: x**2, lambda x: x**3],
+                   ["Hochpunkt: f′ wechselt + → −", "Tiefpunkt: f′ wechselt − → +", "Terrassenpunkt: f′ = 0, kein VZW"]):
+    a.plot(xx, fn(xx), color=CF, lw=2.6); a.plot([0], [0], "ko")
+    a.plot([-0.6, 0.6], [0, 0], color=CF1, lw=2)
+    a.set_title(t, fontsize=11); a.set_xticks([]); a.set_yticks([]); a.set_ylim(-2.2, 2.2)
+save(fig, "g_extremarten")
+
+# ---------- Uebung 2: x^3 - 3x auf [-2;3[ ----------
+fu = lambda x: x**3 - 3 * x
+xx = np.linspace(-2, 3, 400)
+fig, ax = plt.subplots(figsize=(5.2, 4.2))
+axes(ax, (-2.5, 3.4), (-3, 19), 1, 2)
+ax.plot(xx, fu(xx), color=CF, lw=2.6)
+ax.plot([-2], [-2], "o", color=CF); ax.plot([3], [18], "o", mfc="white", mec=CF, mew=2)
+ax.plot([-1, 1], [2, -2], "ko", ms=4)
+ax.text(-2.45, -0.6, "Rand-TP", fontsize=9); ax.text(-1.4, 3.0, "HP(−1|2)", fontsize=9)
+ax.text(1.1, -2.8, "TP(1|−2)", fontsize=9); ax.text(2.0, 17.0, "(3|18) offen", fontsize=9)
+save(fig, "ue2_graph")
+print("extra ok")

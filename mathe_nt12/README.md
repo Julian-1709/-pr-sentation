@@ -4,7 +4,8 @@ Alles zur „Gemischten Übung Analysis & Stochastik“:
 
 | Datei | Inhalt |
 |---|---|
-| `Lernzettel_Analysis_Stochastik.pdf` | Kompletter Lernzettel (A4, druckbar): Rezepte, Übersetzungstabellen, typische Fallen, alle Lösungen |
+| `Lernzettel_Analysis_Stochastik.pdf` | **Lernskript** (20 Seiten A4): jedes Thema von Grund auf erklärt – Grundlagen, „Das musst du verstehen“, Warum-Kästen, Rezepte, alle Testaufgaben Schritt für Schritt vorgerechnet, typische Fehler, eigene Übungsaufgaben mit Lösung, Checkliste |
+| `Spickzettel_Kurzfassung.pdf` | Kompakte Wiederholung (9 Seiten): Tabellen, Rezepte, Lösungen auf einen Blick |
 | `videos/Video_1_f_fstrich_f2strich.mp4` | Zusammenhang der Graphen von f, f′, f″ (Aufgaben 1, 2) |
 | `videos/Video_2_Randextrema_Wertemenge.mp4` | Randextrema, Wertemenge, stärkste Abnahme (Aufgabe 3) |
 | `videos/Video_3_Steckbriefaufgaben.mp4` | Steckbriefaufgaben + Flowtrail im Sachzusammenhang (Aufgaben 4–6) |
@@ -15,13 +16,14 @@ Alles zur „Gemischten Übung Analysis & Stochastik“:
 | `videos/*.srt` | Untertitel (Sprechertext) zu jedem Video |
 | `build/build_artifact.py` | erzeugt `web/` = Web-Version (alle Videos + Lernzettel auf einer Seite, auch als claude.ai-Artifact veröffentlicht) |
 
-**Lernreihenfolge:** Video schauen → passenden Abschnitt im Lernzettel lesen → die Aufgabe im Test ohne Lösung selbst rechnen → mit dem Lernzettel vergleichen.
+**Lernreihenfolge:** Kapitel im Lernskript lesen (oder Video schauen) → Musterbeispiel mitrechnen → Übung lösen → die Aufgabe im Test ohne Lösung selbst rechnen → mit dem Lernzettel vergleichen.
 
 ## Neu bauen
 ```
 cd build && npm install katex@0.16
 python3 graphs.py                         # Grafiken
-node pdf.js lernzettel.html ../Lernzettel_Analysis_Stochastik.pdf
+node pdf.js lernskript.html ../Lernzettel_Analysis_Stochastik.pdf
+node pdf.js lernzettel.html ../Spickzettel_Kurzfassung.pdf
 python3 render_videos.py                  # Videos (Stimme: Piper „Thorsten“ in build/voices, CC0; braucht piper-tts, ffmpeg, Playwright)
 python3 build_artifact.py                 # Web-Version
 ```

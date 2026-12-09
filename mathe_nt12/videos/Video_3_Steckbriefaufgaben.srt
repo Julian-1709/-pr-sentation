@@ -1,119 +1,119 @@
 1
-00:00:00,000 --> 00:00:14,654
+00:00:00,000 --> 00:00:11,848
 Hallo! Video 3 von 7. In diesem Video geht es um das Thema: Steckbriefaufgaben und Sachzusammenhang. Wir lösen dabei Schritt für Schritt die Aufgaben 4, 5 und 6 aus der gemischten Übung.
 
 2
-00:00:15,854 --> 00:00:26,328
+00:00:13,048 --> 00:00:22,064
 Bei einer Steckbriefaufgabe kennst du Eigenschaften eines Graphen, zum Beispiel Punkte, Extrempunkte oder Wendepunkte. Gesucht ist der Funktionsterm.
 
 3
-00:00:27,028 --> 00:00:40,002
+00:00:22,763 --> 00:00:33,003
 Zuerst brauchst du den allgemeinen Ansatz. Für Grad drei: a x hoch drei plus b x Quadrat plus c x plus d. Das sind vier Unbekannte, also brauchst du vier Bedingungen.
 
 4
-00:00:40,702 --> 00:00:56,406
+00:00:33,704 --> 00:00:46,295
 Ist der Graph achsensymmetrisch zur y Achse, kommen nur gerade Potenzen vor. Bei Grad vier also a x hoch vier plus b x Quadrat plus c. Punktsymmetrisch zum Ursprung heißt: nur ungerade Potenzen.
 
 5
-00:00:57,106 --> 00:01:10,074
+00:00:46,996 --> 00:00:57,644
 Schreib immer zuerst die Ableitungen allgemein auf. Bei Grad drei: f Strich gleich drei a x Quadrat plus zwei b x plus c, und f zwei Strich gleich sechs a x plus zwei b.
 
 6
-00:01:10,774 --> 00:01:18,999
+00:00:58,344 --> 00:01:04,111
 Jetzt übersetzen wir Text in Gleichungen. Ein Punkt auf dem Graphen bedeutet: f von x null gleich y null.
 
 7
-00:01:19,699 --> 00:01:26,384
+00:01:04,811 --> 00:01:09,947
 Ein Extrempunkt liefert zwei Gleichungen: den Punkt selbst, und dass die Steigung dort null ist.
 
 8
-00:01:27,084 --> 00:01:33,609
+00:01:10,647 --> 00:01:15,384
 Ein Wendepunkt liefert ebenfalls zwei Gleichungen: den Punkt, und f zwei Strich gleich null.
 
 9
-00:01:34,309 --> 00:01:40,093
+00:01:16,084 --> 00:01:20,371
 Eine Wendetangente mit Steigung m bedeutet: f Strich an der Wendestelle ist m.
 
 10
-00:01:40,793 --> 00:01:49,745
+00:01:21,072 --> 00:01:28,024
 Ein Terrassenpunkt liefert sogar drei Gleichungen. Und wenn der Graph die x Achse berührt, ist dort sowohl f als auch f Strich null.
 
 11
-00:01:50,445 --> 00:01:58,556
+00:01:28,724 --> 00:01:35,243
 Aufgabe vier. Der Wendepunkt eins, zwei liefert f von eins gleich zwei und f zwei Strich von eins gleich null.
 
 12
-00:01:59,256 --> 00:02:09,910
+00:01:35,944 --> 00:01:45,040
 Die Wendetangente hat die Steigung minus drei, also f Strich von eins gleich minus drei. Und der Punkt minus eins, sechs liefert f von minus eins gleich sechs.
 
 13
-00:02:10,610 --> 00:02:33,511
+00:01:45,740 --> 00:02:07,420
 Jetzt setzen wir ein. Eins: a plus b plus c plus d gleich zwei. Zwei: sechs a plus zwei b gleich null. Drei: drei a plus zwei b plus c gleich minus drei. Vier: minus a plus b minus c plus d gleich sechs. Achtung bei minus eins: Ungerade Potenzen werden negativ. Fertig, lösen war nicht verlangt.
 
 14
-00:02:34,211 --> 00:02:47,208
+00:02:08,120 --> 00:02:19,912
 Aufgabe fünf. Der Graph ist achsensymmetrisch, also k von x gleich a x hoch vier plus b x Quadrat plus c. Die Ableitung ist vier a x hoch drei plus zwei b x.
 
 15
-00:02:47,908 --> 00:03:06,623
+00:02:20,611 --> 00:02:36,003
 Bedingungen: Der Schnittpunkt mit der y Achse gibt c gleich eins. Der Tiefpunkt zwei, minus drei gibt sechzehn a plus vier b plus c gleich minus drei, und die waagrechte Tangente dort gibt zweiunddreißig a plus vier b gleich null. Wegen der Symmetrie reichen drei Bedingungen.
 
 16
-00:03:07,323 --> 00:03:23,450
+00:02:36,704 --> 00:02:50,111
 Wir setzen c gleich eins ein: sechzehn a plus vier b gleich minus vier. Ziehen wir diese Gleichung von Gleichung drei ab, fällt b weg: sechzehn a gleich vier, also a gleich ein Viertel. Eingesetzt ergibt sich b gleich minus zwei.
 
 17
-00:03:24,150 --> 00:03:37,600
+00:02:50,812 --> 00:03:02,060
 Also ist k von x gleich ein Viertel x hoch vier minus zwei x Quadrat plus eins. Zur Probe: k zwei Strich von zwei ist acht, also größer null. Es ist wirklich ein Tiefpunkt.
 
 18
-00:03:38,300 --> 00:03:58,820
+00:03:02,760 --> 00:03:16,840
 Aufgabe sechs: ein Flowtrail im Bikepark. x ist die waagrechte Entfernung in Einheiten von zehn Metern, h die Höhe in Metern. h von null gleich acht heißt: Der Start liegt acht Meter über dem Ziel. h Strich von eins gleich null heißt: Nach zehn Metern verläuft der Trail waagrecht, dort ist die Kuppe.
 
 19
-00:03:59,520 --> 00:04:15,004
+00:03:17,540 --> 00:03:29,644
 h von drei gleich fünf Komma sieben fünf: Nach dreißig Metern ist der Trail fünf Komma sieben fünf Meter hoch. h zwei Strich von drei gleich null: Dort ändert sich die Krümmung, die Kuppe geht in die Senke über. Das ist ein Wendepunkt.
 
 20
-00:04:15,704 --> 00:04:29,719
+00:03:30,344 --> 00:03:43,264
 Das Gleichungssystem: d gleich acht. Drei a plus zwei b plus c gleich null. Siebenundzwanzig a plus neun b plus drei c plus d gleich fünf Komma sieben fünf. Und achtzehn a plus zwei b gleich null.
 
 21
-00:04:30,419 --> 00:04:45,174
+00:03:43,964 --> 00:03:56,012
 Aus Gleichung vier folgt b gleich minus neun a. In Gleichung zwei eingesetzt: c gleich fünfzehn a. Alles in Gleichung drei: minus neun a gleich minus zwei Komma zwei fünf, also a gleich ein Viertel.
 
 22
-00:04:45,874 --> 00:04:54,214
+00:03:56,712 --> 00:04:03,704
 Damit ist h von x gleich ein Viertel x hoch drei minus neun Viertel x Quadrat plus fünfzehn Viertel x plus acht.
 
 23
-00:04:54,914 --> 00:05:09,917
+00:04:04,404 --> 00:04:16,764
 Ableiten und Faktorisieren: h Strich gleich drei Viertel mal x minus eins mal x minus fünf. Bei eins liegt der Hochpunkt mit neun Komma sieben fünf Metern, bei fünf der Tiefpunkt mit eins Komma sieben fünf Metern.
 
 24
-00:05:10,617 --> 00:05:31,083
+00:04:17,463 --> 00:04:33,519
 Die Ränder: Am Start acht Meter, danach steigt der Trail, also ein Randtiefpunkt. Am Ende drei Komma fünf Meter, der Trail steigt zum Rand hin, also ein Randhochpunkt. Die Wertemenge ist von eins Komma sieben fünf bis neun Komma sieben fünf. Der Trail liegt immer zwischen diesen Höhen.
 
 25
-00:05:31,783 --> 00:05:47,461
+00:04:34,220 --> 00:04:48,004
 Das größte Gefälle liegt am Wendepunkt bei drei. h Strich von drei ist minus drei. Das heißt drei Meter Höhenverlust auf zehn Meter, also dreißig Prozent. Das ist weniger als fünfunddreißig Prozent. Die Vorgabe ist eingehalten.
 
 26
-00:05:48,161 --> 00:06:04,937
+00:04:48,704 --> 00:05:02,055
 Die mittlere Änderungsrate zwischen Kuppe und Senke ist die Differenz der Höhen geteilt durch die Differenz der x Werte: minus acht durch vier, also minus zwei. Im Mittel fällt der Trail also zwanzig Prozent, weniger als an der steilsten Stelle.
 
 27
-00:06:05,637 --> 00:06:11,412
+00:05:02,756 --> 00:05:07,100
 Zusammenfassung. Erst den Ansatz und die Ableitungen allgemein aufschreiben.
 
 28
-00:06:12,112 --> 00:06:16,380
+00:05:07,800 --> 00:05:11,432
 Extrempunkte und Wendepunkte liefern jeweils zwei Gleichungen.
 
 29
-00:06:17,080 --> 00:06:23,963
+00:05:12,132 --> 00:05:16,675
 Beim Lösen mit den einfachen Gleichungen anfangen, einsetzen, und am Ende eine Probe machen.
 
 30
-00:06:24,663 --> 00:06:37,645
+00:05:17,375 --> 00:05:27,175
 Und im Sachzusammenhang: h Strich ist die Steigung, der Wendepunkt ist die steilste Stelle, und die mittlere Änderungsrate ist die durchschnittliche Steigung. Im nächsten Video: Optimierung.
