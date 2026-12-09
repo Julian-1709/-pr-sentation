@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probetest Analysis & Stochastik</title>
+<meta name="claude:search" content="Interaktiver Probetest Mathematik für die 12. Klasse zu Analysis und Stochastik: Ableitungsgraphen, Randextrema, Steckbriefaufgaben, Optimierung, Baumdiagramm und Bernoulli-Kette. Man kreuzt an oder tippt kurze Zahlen ein und lässt den Test per Klick korrigieren, mit Punkten, Notenpunkten und Lösungsweg. Sieht aus wie ein Klausurbogen auf Karopapier mit roter Korrektur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Kalam:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+/* VOICE everyday: a study tool, calm and clear, with a bit of exam-day feeling
+   IDEA a printed Klausurbogen on squared paper that the teacher marks in red pen
+   PICTURE the test itself; after submitting, the red score circle and per-topic tally
+   COLOUR white squared paper, fountain-pen blue ink, correction red, check green
+   TYPE Figtree for everything, Kalam (handwriting) only for the red corrections
+   LAYOUT one calm column of tasks under an exam header; sticky slim progress bar; results at the end */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121722);--grid:light-dark(#dfe8f5,#1e2636);--ink:light-dark(#18202e,#e6ebf4);--mut:light-dark(#5a6475,#9aa5b8);--blue:light-dark(#1d47a8,#8fb0ff);--red:light-dark(#d01f1f,#ff6b6b);--grn:light-dark(#1d8a46,#5fd28c);--card:light-dark(#ffffffee,#171d2aee);--line:light-dark(#cfd8e6,#2c364a);--sel:light-dark(#e8efff,#203057)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px;color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(16px,4vw) 80px}
+header.kopf{background:var(--card);border:2px solid var(--blue);border-top:0;padding:22px clamp(16px,3vw,32px) 18px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0;color:var(--blue);text-wrap:balance}
+.kopf p{margin:8px 0 0;color:var(--mut)}
+.feld{display:grid;grid-template-columns:auto auto;gap:4px 10px;font-size:14px;color:var(--mut);align-items:center}
+.feld input{font:inherit;font-size:16px;border:0;border-bottom:1.5px solid var(--line);background:transparent;color:var(--ink);width:150px;padding:2px 0}
+.pts{grid-column:1/-1;font-weight:800;color:var(--ink);font-size:18px;text-align:right}
+.bar{position:sticky;top:0;z-index:5;background:var(--card);backdrop-filter:blur(4px);border-bottom:1px solid var(--line);margin:0 calc(-1 * max(16px,4vw));padding:10px max(16px,4vw);display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.track{flex:1 1 160px;height:8px;border-radius:4px;background:var(--grid)}
+.track i{display:block;height:100%;border-radius:4px;background:var(--blue);width:0;transition:width .3s}
+.bar span{font-size:14px;color:var(--mut);white-space:nowrap}
+.nav{display:flex;gap:6px;overflow-x:auto;flex:1 1 100%}
+.nav a{flex:none;font-size:13px;color:var(--blue);text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:3px 10px;background:var(--bg)}
+section.thema{margin-top:34px}
+h2{font-size:24px;line-height:1.15;margin:0 0 4px;color:var(--ink)}
+.th-sub{color:var(--mut);margin:0 0 12px;font-size:15px}
+.aufg{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px clamp(14px,2.5vw,22px);margin:12px 0;position:relative}
+.aufg h3{font-size:16px;margin:0 0 6px;display:flex;gap:8px;align-items:baseline}
+.aufg h3 b{color:var(--blue)}
+.aufg h3 small{margin-left:auto;color:var(--mut);font-weight:400;font-size:13px;white-space:nowrap}
+.q{margin:0 0 10px}
+.opts{display:grid;gap:6px}
+.opt{display:flex;gap:10px;align-items:center;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:6px;cursor:pointer;background:var(--bg)}
+.opt:hover{border-color:var(--blue)}
+.opt input{width:18px;height:18px;accent-color:var(--blue);flex:none;margin:0}
+.opt:has(input:checked){background:var(--sel);border-color:var(--blue)}
+.opt:has(input:focus-visible){outline:2px solid var(--blue);outline-offset:2px}
+table.tf{width:100%;border-collapse:collapse}
+.tf td{padding:8px 6px;border-top:1px solid var(--line);vertical-align:middle}
+.tf td.s{width:auto}
+.tf td:nth-child(2){width:1%;white-space:nowrap}
+.tf .seg{display:flex;gap:4px;justify-content:flex-end;flex-wrap:nowrap}
+.seg label{min-height:40px;min-width:44px;display:grid;place-items:center;padding:0 10px;border:1px solid var(--line);border-radius:6px;cursor:pointer;font-size:14px;white-space:nowrap;background:var(--bg)}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label:has(input:checked){background:var(--blue);border-color:var(--blue);color:var(--bg);font-weight:600}
+.seg label:has(input:focus-visible){outline:2px solid var(--blue);outline-offset:2px}
+.num{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.num input{font:inherit;font-size:16px;width:150px;padding:9px 10px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.num input:focus{outline:2px solid var(--blue);border-color:var(--blue)}
+.num small{color:var(--mut);font-size:13px}
+.fig{position:relative;height:260px;margin:6px 0 12px;border:1px solid var(--line);border-radius:6px;background:var(--bg)}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:13px Figtree,sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.mark{position:absolute;right:12px;top:10px;font:700 30px/1 Kalam,cursive;display:none}
+.done .mark{display:block}
+.aufg.ok .mark{color:var(--grn)}
+.aufg.bad .mark,.aufg.half .mark{color:var(--red)}
+.done .aufg h3 small{margin-right:34px}
+.loes{display:none;margin-top:12px;padding:10px 12px;border-left:3px solid var(--red);background:color-mix(in srgb,var(--red) 7%,transparent);font-size:15px}
+.done .loes{display:block}
+.loes .hand{font:700 17px Kalam,cursive;color:var(--red)}
+.done .r{box-shadow:inset 0 0 0 2px var(--grn)}
+.done .w{box-shadow:inset 0 0 0 2px var(--red)}
+.done input{pointer-events:none}
+.tf td.res{font:700 20px Kalam,cursive;width:28px;text-align:center}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+button{font:600 16px Figtree,sans-serif;min-height:48px;padding:0 22px;border-radius:6px;cursor:pointer;border:2px solid var(--blue);background:var(--bg);color:var(--blue)}
+button.main{background:var(--blue);color:var(--bg)}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+#erg{display:none;margin-top:30px;background:var(--card);border:2px solid var(--red);border-radius:6px;padding:22px clamp(16px,3vw,30px)}
+.done #erg{display:block}
+.erg-top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center}
+.kreis{width:150px;height:150px;border:4px solid var(--red);border-radius:50%;display:grid;place-items:center;text-align:center;color:var(--red);font-family:Kalam,cursive;transform:rotate(-6deg)}
+.kreis b{font-size:44px;line-height:1;display:block}
+.kreis span{font-size:18px}
+.erg-top h2{color:var(--red);font-family:Kalam,cursive;font-size:clamp(26px,4vw,34px)}
+.rows{display:grid;gap:8px;margin-top:20px}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px}
+.row .t{height:12px;background:var(--grid);border-radius:6px;overflow:hidden}
+.row .t i{display:block;height:100%}
+.row .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tipp{margin-top:16px;color:var(--mut);font-size:15px}
+@media(max-width:600px){header.kopf{grid-template-columns:1fr}.feld{grid-template-columns:auto 1fr}.feld input{width:100%}.pts{text-align:left}.erg-top{grid-template-columns:1fr;justify-items:start}.row{grid-template-columns:minmax(0,1fr) 4em}.row .t{grid-column:1/-1;grid-row:2}.tf .seg label{min-width:40px;padding:0 8px}.tf td{display:inline-block;border:0;padding:4px 0;vertical-align:middle}.tf td.s{display:block}.tf td:nth-child(2){width:auto}.tf tr{display:block;border-top:1px solid var(--line);padding:6px 0}.tf .seg{justify-content:flex-start}}
+@media(prefers-reduced-motion:reduce){.track i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app">
+<header class="kopf">
+  <div>
+    <h1>Probetest Analysis &amp; Stochastik</h1>
+    <p>Mathe NT12 · Ankreuzen oder kurze Zahl eintippen · Hilfsmittel: keine (bei Bernoulli reicht der Ansatz)</p>
+  </div>
+  <div class="feld">
+    <label for="name">Name</label><input id="name" autocomplete="off">
+    <label for="datum">Datum</label><input id="datum" autocomplete="off">
+    <div class="pts" id="ptsKopf">… Punkte</div>
+  </div>
+</header>
+<div class="bar">
+  <div class="track"><i id="prog"></i></div><span id="progT">0 beantwortet</span>
+  <nav class="nav" id="nav"></nav>
+</div>
+<main id="test"></main>
+<div class="btns" id="btns">
+  <button class="main" id="abgeben">Test abgeben &amp; korrigieren</button>
+  <button id="reset">Alles löschen &amp; neu starten</button>
+</div>
+<section id="erg" aria-live="polite"></section>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+{
+const THEMEN = [
+ {id:"t0", n:"0 · Grundlagen", sub:"Ableiten, Tangente, Änderungsrate", hilfe:"Lernskript Kapitel 0"},
+ {id:"t1", n:"1 · Graphen von f, f′ und f″", sub:"Vom Graphen der Ableitung auf f schließen", hilfe:"Lernskript Kapitel 1 · Video 1"},
+ {id:"t2", n:"2 · Randextrema & Wertemenge", sub:"Lokal oder global, Ränder, stärkste Abnahme", hilfe:"Lernskript Kapitel 2 · Video 2"},
+ {id:"t3", n:"3 · Steckbriefaufgaben", sub:"Eigenschaften in Gleichungen übersetzen", hilfe:"Lernskript Kapitel 3 · Video 3"},
+ {id:"t4", n:"4 · Sachzusammenhang", sub:"Ableitung und Gefälle deuten", hilfe:"Lernskript Kapitel 4 · Video 3"},
+ {id:"t5", n:"5 · Optimierung", sub:"Hauptbedingung, Nebenbedingung, Zielfunktion", hilfe:"Lernskript Kapitel 5 · Video 4"},
+ {id:"t6", n:"6 · Baumdiagramm & Pfadregeln", sub:"Urne: 3 rote und 5 blaue Kugeln", hilfe:"Lernskript Kapitel 6 · Video 5"},
+ {id:"t7", n:"7 · Bernoulli‑Kette & Tafelwerk", sub:"Formel und Übersetzung ins Tafelwerk", hilfe:"Lernskript Kapitel 7 · Video 6"},
+ {id:"t8", n:"8 · Bernoulli – oder doch nicht?", sub:"Reihenfolge, ohne Zurücklegen", hilfe:"Lernskript Kapitel 8 · Video 7"}
+];
+const WFN = ["wahr","falsch","nicht entscheidbar"];
+const A = [
+ // ---------- 0 Grundlagen
+ {th:"t0", t:"num", q:"Gegeben ist $f(x)=x^3-6x^2+5$. Berechne $f'(2)$.", a:-12,
+  exp:"$f'(x)=3x^2-12x$, also $f'(2)=12-24=-12$."},
+ {th:"t0", t:"sc", q:"Welche Gleichung hat die Tangente an $f(x)=x^2$ im Punkt $P(1|1)$?",
+  opts:["$y=x$","$y=2x-1$","$y=2x+1$","$y=x^2-1$"], a:1,
+  exp:"Steigung $m=f'(1)=2\\cdot1=2$. Punkt einsetzen: $1=2\\cdot1+t\\Rightarrow t=-1$, also $y=2x-1$."},
+ {th:"t0", t:"num", q:"Berechne die mittlere Änderungsrate von $f(x)=x^2+1$ im Intervall $[1;3]$.", a:4,
+  exp:"$\\dfrac{f(3)-f(1)}{3-1}=\\dfrac{10-2}{2}=4$."},
+ // ---------- 1 f, f', f''
+ {th:"t1", t:"tf", fig:"fstrich", q:"Die Abbildung zeigt den Graphen der <b>Ableitung</b> $f'$ mit $f'(x)=\\tfrac12(x+1)(x-2)^2$. Entscheide über den Graphen von $f$:",
+  items:[["$G_f$ hat bei $x=-1$ einen Tiefpunkt.",0],["$G_f$ hat bei $x=2$ einen Hochpunkt.",1],["$G_f$ ist für $x\\ge-1$ monoton steigend.",0],["$f(0)&gt;0$",2],["$f(2)&gt;f(0)$",0],["$G_f$ ist im Intervall $]0;2[$ linksgekrümmt.",1],["$G_f$ hat bei $x=0$ einen Wendepunkt.",0]],
+  exp:"Nullstelle von $f'$ bei $-1$ mit VZW $-\\to+$ ⇒ Tiefpunkt. Bei $x=2$ doppelte Nullstelle ohne VZW ⇒ <b>Terrassenpunkt</b>, kein Hochpunkt. Ab $-1$ ist $f'\\ge0$ ⇒ steigend, also $f(2)&gt;f(0)$. Ein einzelner Funktionswert wie $f(0)$ ist <b>nicht entscheidbar</b> (Verschiebung um $+c$). Zwischen 0 und 2 fällt $G_{f'}$ ⇒ $G_f$ rechtsgekrümmt. Hochpunkt von $G_{f'}$ bei 0 ⇒ Wendepunkt von $G_f$."},
+ {th:"t1", t:"sc", q:"Der Graph von $f'$ hat bei $x=3$ einen Tiefpunkt <b>unterhalb</b> der x‑Achse. Was bedeutet das für $G_f$?",
+  opts:["$G_f$ hat bei $x=3$ einen Tiefpunkt.","$G_f$ hat bei $x=3$ einen Terrassenpunkt.","$G_f$ hat bei $x=3$ einen Wendepunkt, dort fällt $G_f$ lokal am stärksten.","$G_f$ hat bei $x=3$ einen Hochpunkt."], a:2,
+  exp:"Extrempunkte von $f'$ sind Wendepunkte von $f$. Weil $f'(3)&lt;0$ und dort minimal ist, fällt $G_f$ an dieser Stelle lokal am stärksten."},
+ {th:"t1", t:"sc", q:"$G_f$ ist punktsymmetrisch zum Ursprung. Dann ist $G_{f'}$ …",
+  opts:["ebenfalls punktsymmetrisch zum Ursprung","achsensymmetrisch zur y‑Achse","gar nicht symmetrisch","eine Gerade"], a:1,
+  exp:"Ableiten tauscht die Symmetrie: punktsymmetrisch (nur ungerade Potenzen) ⇒ $f'$ hat nur gerade Potenzen ⇒ achsensymmetrisch."},
+ {th:"t1", t:"num", q:"Bestimme die Wendestelle von $f(x)=x^3-6x^2+5$.", a:2,
+  exp:"$f''(x)=6x-12=0\\Rightarrow x=2$; $f'''(x)=6\\neq0$ ⇒ Wendestelle $x=2$."},
+ // ---------- 2 Randextrema
+ {th:"t2", t:"sc", q:"$f(x)=x^2-4x+1$ mit $D=[0;5]$. Wie lautet die Wertemenge?",
+  opts:["$W=[1;6]$","$W=[-3;1]$","$W=[-3;6]$","$W=\\,]-3;6[$"], a:2,
+  exp:"$f'(x)=2x-4=0\\Rightarrow x=2$, Tiefpunkt $f(2)=-3$. Ränder: $f(0)=1$, $f(5)=6$. Kleinster Wert $-3$, größter $6$ ⇒ $W=[-3;6]$."},
+ {th:"t2", t:"sc", q:"Dieselbe Funktion, aber jetzt $D=[0;5[$. Hat $f$ ein globales Maximum?",
+  opts:["Ja, bei $x=0$","Ja, bei $x=5$","Ja, bei $x=2$","Nein"], a:3,
+  exp:"$x=5$ gehört nicht mehr dazu: $f(x)\\to6$, der Wert 6 wird aber nie erreicht. Jeder Wert davor wird noch übertroffen ⇒ <b>kein</b> globales Maximum; $W=[-3;6[$."},
+ {th:"t2", t:"num", q:"$g(x)=-x^3+3x$ mit $D=[-2;2]$. Wie groß ist der <b>globale Höchstwert</b> von $g$?", a:2,
+  exp:"$g'(x)=-3x^2+3=0\\Rightarrow x=\\pm1$: $g(1)=2$ (HP), $g(-1)=-2$ (TP). Ränder: $g(-2)=8-6=2$, $g(2)=-2$. Größter Wert: $2$."},
+ {th:"t2", t:"mc", q:"An welchen Stellen nimmt $g$ (aus der Aufgabe davor) diesen globalen Höchstwert an? Kreuze <b>alle</b> richtigen an.",
+  opts:["$x=-2$","$x=-1$","$x=1$","$x=2$"], a:[0,2],
+  exp:"$g(-2)=2$ und $g(1)=2$: Der Höchstwert wird am linken Rand <b>und</b> im Hochpunkt angenommen. Ränder immer mitprüfen!"},
+ {th:"t2", t:"num", q:"$f(x)=x^3-3x^2$ mit $D=[-1;3]$. An welcher Stelle $x$ nimmt $G_f$ am <b>stärksten ab</b>?", a:1,
+  exp:"Gesucht ist das Minimum von $f'(x)=3x^2-6x$. $f''(x)=6x-6=0\\Rightarrow x=1$, $f'(1)=-3$. Ränder: $f'(-1)=9$, $f'(3)=9$ ⇒ stärkste Abnahme bei $x=1$ mit Steigung $-3$."},
+ // ---------- 3 Steckbrief
+ {th:"t3", t:"mc", q:"Ein Graph 3. Grades hat den Hochpunkt $H(1|4)$. Welche Gleichungen folgen daraus? Kreuze <b>alle</b> richtigen an.",
+  opts:["$f(1)=4$","$f'(1)=0$","$f''(1)=0$","$f(4)=1$","$f'(4)=0$"], a:[0,1],
+  exp:"Extrempunkt ⇒ Punkt liegt auf dem Graphen: $f(1)=4$, und waagrechte Tangente: $f'(1)=0$. $f''(1)=0$ gälte für einen Wendepunkt."},
+ {th:"t3", t:"mc", q:"Der Graph hat den Wendepunkt $W(2|1)$, die Wendetangente ist parallel zu $y=-3x+7$. Welche Gleichungen gelten? Kreuze <b>alle</b> richtigen an.",
+  opts:["$f(2)=1$","$f'(2)=0$","$f''(2)=0$","$f'(2)=-3$","$f(2)=7$"], a:[0,2,3],
+  exp:"Punkt: $f(2)=1$. Wendepunkt: $f''(2)=0$. Parallel zu einer Geraden mit Steigung $-3$: $f'(2)=-3$."},
+ {th:"t3", t:"sc", q:"Welcher Ansatz passt für einen <b>achsensymmetrischen</b> Graphen 4. Grades?",
+  opts:["$f(x)=ax^4+bx^3+cx^2+dx+e$","$f(x)=ax^4+bx^2+c$","$f(x)=ax^4+bx^2+cx$","$f(x)=ax^3+bx$"], a:1,
+  exp:"Achsensymmetrisch zur y‑Achse ⇒ nur gerade Potenzen: $ax^4+bx^2+c$ (die Konstante zählt als $x^0$)."},
+ {th:"t3", t:"num", q:"Eine Parabel $f(x)=ax^2+c$ geht durch $P(0|2)$ und $Q(2|10)$. Bestimme $a$.", a:2,
+  exp:"$f(0)=c=2$. $f(2)=4a+2=10\\Rightarrow a=2$. Also $f(x)=2x^2+2$."},
+ {th:"t3", t:"num", q:"Wie viele Bedingungen brauchst du, um eine ganzrationale Funktion 3. Grades ohne Symmetrie eindeutig zu bestimmen?", a:4,
+  exp:"$ax^3+bx^2+cx+d$ hat 4 Unbekannte ⇒ 4 Gleichungen."},
+ // ---------- 4 Sachzusammenhang
+ {th:"t4", t:"sc", q:"$h(x)$ beschreibt die Höhe eines Wanderwegs in Metern, $x$ ist die waagrechte Entfernung in Metern. Was gibt $h'(x)$ an?",
+  opts:["die Höhe an der Stelle $x$","die Steigung des Wegs an der Stelle $x$","die zurückgelegte Strecke","die Krümmung des Wegs"], a:1,
+  exp:"Die Ableitung ist immer die momentane Änderungsrate, hier: Höhenänderung pro Meter = Steigung des Wegs."},
+ {th:"t4", t:"sc", q:"Ein Weg hat an einer Stelle ein <b>Gefälle von 12 %</b>. Welcher Wert gilt dort für die Ableitung?",
+  opts:["$h'(x)=12$","$h'(x)=0{,}12$","$h'(x)=-0{,}12$","$h'(x)=-12$"], a:2,
+  exp:"12 % bedeutet $\\tfrac{12}{100}=0{,}12$. Gefälle heißt: es geht bergab ⇒ negative Steigung $-0{,}12$."},
+ {th:"t4", t:"num", q:"Die Steigung an einer Stelle ist $h'(x)=-0{,}35$. Wie groß ist das Gefälle in Prozent? (nur die Zahl)", a:35,
+  exp:"$|-0{,}35|\\cdot100\\,\\%=35\\,\\%$ Gefälle."},
+ // ---------- 5 Optimierung
+ {th:"t5", t:"sc", q:"Wozu braucht man bei einer Optimierungsaufgabe die <b>Nebenbedingung</b>?",
+  opts:["Um die Ränder zu prüfen","Um eine Variable zu ersetzen, damit die Zielfunktion nur noch eine Variable hat","Um die Größe zu berechnen, die maximal werden soll","Um die zweite Ableitung zu bilden"], a:1,
+  exp:"Die Hauptbedingung hat meist zwei Variablen. Die Nebenbedingung verbindet sie, man löst nach einer auf und setzt ein ⇒ Zielfunktion mit einer Variablen."},
+ {th:"t5", t:"num", q:"Mit 40 m Zaun wird an einer Mauer ein Rechteck abgegrenzt (die Mauer bildet eine Seite und braucht keinen Zaun). Wie groß ist die <b>maximale Fläche</b> in m²?", a:200,
+  exp:"HB: $A=x\\cdot y$. NB: $2x+y=40\\Rightarrow y=40-2x$. ZF: $A(x)=40x-2x^2$, $D=]0;20[$. $A'(x)=40-4x=0\\Rightarrow x=10$, $A''=-4&lt;0$ ⇒ Max. Ränder: $A\\to0$. $y=20$, $A=200\\,$m²."},
+ {th:"t5", t:"sc", q:"Aus einem quadratischen Blech mit 12 cm Seitenlänge schneidet man an den Ecken Quadrate der Seitenlänge $x$ aus und faltet eine Schachtel: $V(x)=x(12-2x)^2$. Welche Definitionsmenge ist sinnvoll?",
+  opts:["$D=\\,]0;12[$","$D=\\,]0;6[$","$D=[0;\\infty[$","$D=\\,]-6;6[$"], a:1,
+  exp:"$x&gt;0$ und die Bodenseite $12-2x&gt;0\\Rightarrow x&lt;6$. Also $D=]0;6[$."},
+ {th:"t5", t:"sc", q:"Warum prüft man am Ende die <b>Ränder</b> der Definitionsmenge?",
+  opts:["Weil $V'$ am Rand immer null ist","Weil das absolute Maximum auch am Rand liegen könnte","Weil man sonst keine zweite Ableitung bilden darf","Das ist nicht nötig"], a:1,
+  exp:"Die Ableitung findet nur lokale Extrema. Erst der Vergleich mit den Randwerten zeigt, ob es das <b>absolute</b> Maximum ist."},
+ // ---------- 6 Baumdiagramm
+ {th:"t6", t:"num", q:"In einer Urne liegen 3 rote und 5 blaue Kugeln. Man zieht 2 Kugeln <b>ohne Zurücklegen</b>. Berechne $P(\\text{beide rot})$.", a:3/28, frac:true,
+  exp:"$\\tfrac38\\cdot\\tfrac27=\\tfrac6{56}=\\tfrac3{28}\\approx0{,}107$."},
+ {th:"t6", t:"num", q:"Gleiche Urne, ohne Zurücklegen: Berechne $P(\\text{genau eine rote Kugel})$.", a:15/28, frac:true,
+  exp:"Zwei Pfade: $rb$ und $br$. $\\tfrac38\\cdot\\tfrac57+\\tfrac58\\cdot\\tfrac37=\\tfrac{15}{56}+\\tfrac{15}{56}=\\tfrac{30}{56}=\\tfrac{15}{28}\\approx0{,}536$."},
+ {th:"t6", t:"num", q:"Gleiche Urne, ohne Zurücklegen: Berechne $P(\\text{mindestens eine rote Kugel})$.", a:9/14, frac:true,
+  exp:"Gegenereignis „beide blau“: $1-\\tfrac58\\cdot\\tfrac47=1-\\tfrac{20}{56}=\\tfrac{36}{56}=\\tfrac9{14}\\approx0{,}643$."},
+ {th:"t6", t:"sc", q:"Jetzt <b>mit</b> Zurücklegen: Wie groß ist $P(\\text{beide rot})$?",
+  opts:["$\\tfrac3{28}$","$\\tfrac38$","$\\tfrac9{64}$","$\\tfrac6{64}$"], a:2,
+  exp:"Mit Zurücklegen bleibt die Wahrscheinlichkeit gleich: $\\tfrac38\\cdot\\tfrac38=\\tfrac9{64}$."},
+ // ---------- 7 Bernoulli
+ {th:"t7", t:"mc", q:"Wann liegt eine Bernoulli‑Kette vor? Kreuze <b>alle</b> Bedingungen an.",
+  opts:["Jede Stufe hat genau zwei Ausgänge (Treffer/Niete)","Die Trefferwahrscheinlichkeit $p$ ist auf jeder Stufe gleich","Es wird ohne Zurücklegen gezogen","Gefragt ist nur die Anzahl der Treffer, nicht die Reihenfolge"], a:[0,1,3],
+  exp:"Zwei Ausgänge, konstantes $p$ (unabhängige Stufen) und nur die Anzahl zählt. Ohne Zurücklegen ändert sich $p$ – dann ist es <b>keine</b> Bernoulli‑Kette."},
+ {th:"t7", t:"sc", q:"$X$ ist binomialverteilt mit $n=10$, $p=0{,}2$. Welcher Term berechnet $P(X=3)$?",
+  opts:["$0{,}2^3\\cdot0{,}8^7$","$\\binom{10}{3}\\cdot0{,}2^3\\cdot0{,}8^7$","$\\binom{10}{3}\\cdot0{,}8^3\\cdot0{,}2^7$","$3\\cdot0{,}2\\cdot0{,}8$"], a:1,
+  exp:"Bernoulli‑Formel: $\\binom nk p^k(1-p)^{n-k}=\\binom{10}3\\cdot0{,}2^3\\cdot0{,}8^7$. Ohne $\\binom{10}3$ wäre es nur ein einziger Pfad."},
+ {th:"t7", t:"num", q:"Eine Münze wird 4‑mal geworfen. Berechne $P(\\text{genau 2‑mal Kopf})$.", a:0.375, frac:true,
+  exp:"$\\binom42\\cdot0{,}5^2\\cdot0{,}5^2=6\\cdot\\tfrac1{16}=\\tfrac38=0{,}375$."},
+ {th:"t7", t:"sc", q:"Übersetze ins Tafelwerk: $P(X\\ge5)=\\;?$",
+  opts:["$F(5)$","$1-F(5)$","$1-F(4)$","$F(4)$"], a:2,
+  exp:"„mindestens 5“ = Gegenereignis von „höchstens 4“ ⇒ $1-F(4)$."},
+ {th:"t7", t:"sc", q:"Übersetze ins Tafelwerk: $P(\\text{weniger als 6 Treffer})=\\;?$",
+  opts:["$F(6)$","$F(5)$","$1-F(6)$","$1-F(5)$"], a:1,
+  exp:"„weniger als 6“ = „höchstens 5“ ⇒ $F(5)$."},
+ {th:"t7", t:"sc", q:"Übersetze ins Tafelwerk: $P(3&lt;X\\le8)=\\;?$",
+  opts:["$F(8)-F(3)$","$F(8)-F(2)$","$F(7)-F(3)$","$F(8)-F(4)$"], a:0,
+  exp:"Alle $X\\le8$ minus alle $X\\le3$ ⇒ übrig bleiben 4 bis 8: $F(8)-F(3)$."},
+ {th:"t7", t:"num", q:"$n=80$ Bauteile, jedes ist mit $p=0{,}15$ defekt. Wie viele defekte Bauteile erwartet man?", a:12,
+  exp:"Erwartungswert $\\mu=n\\cdot p=80\\cdot0{,}15=12$."},
+ // ---------- 8 Bernoulli oder nicht
+ {th:"t8", t:"sc", q:"Ein Würfel wird 10‑mal geworfen. Wie groß ist die Wahrscheinlichkeit, dass <b>nur der erste und der letzte</b> Wurf eine Sechs ist?",
+  opts:["$\\binom{10}2\\left(\\tfrac16\\right)^2\\left(\\tfrac56\\right)^8$","$\\left(\\tfrac16\\right)^2\\left(\\tfrac56\\right)^8$","$\\left(\\tfrac16\\right)^2$","$2\\cdot\\tfrac16\\cdot\\left(\\tfrac56\\right)^8$"], a:1,
+  exp:"Die Positionen sind festgelegt ⇒ genau <b>ein</b> Pfad ⇒ kein Binomialkoeffizient: $\\left(\\tfrac16\\right)^2\\left(\\tfrac56\\right)^8$."},
+ {th:"t8", t:"num", q:"10 Würfe, genau 2 Sechsen, und diese <b>direkt nacheinander</b>. Wie viele passende Pfade gibt es?", a:9,
+  exp:"Der Sechser‑Block kann bei Wurf 1–2, 2–3, …, 9–10 liegen ⇒ 9 Pfade. $P=9\\cdot\\left(\\tfrac16\\right)^2\\left(\\tfrac56\\right)^8$."},
+ {th:"t8", t:"mc", q:"Bei welchen Zufallsexperimenten darfst du mit der Bernoulli‑Formel rechnen? Kreuze <b>alle</b> richtigen an.",
+  opts:["20‑mal Münze werfen, Anzahl „Kopf“","Aus 4 roten und 6 blauen Kugeln 3 ohne Zurücklegen ziehen, Anzahl rote","10‑mal würfeln, Anzahl der Sechsen","Glücksrad mit drei Farben, wie oft jede Farbe kommt"], a:[0,2],
+  exp:"Münze und Würfel: zwei Ausgänge, $p$ konstant. Ohne Zurücklegen ändert sich $p$; bei drei gefragten Farben gibt es drei Ausgänge ⇒ keine Bernoulli‑Kette."},
+ {th:"t8", t:"num", q:"10 Lose, davon 4 Gewinne. Man zieht 3 Lose <b>ohne Zurücklegen</b>. Berechne $P(\\text{genau 2 Gewinne})$.", a:0.3, frac:true,
+  exp:"Lottoformel: $\\dfrac{\\binom42\\binom61}{\\binom{10}3}=\\dfrac{6\\cdot6}{120}=0{,}3$. (Oder 3 Pfade · $\\tfrac4{10}\\cdot\\tfrac39\\cdot\\tfrac68$.)"}
+];
+
+const KEY = "nt12-probetest-v1";
+let st = {ans:{}, name:"", datum:"", done:false};
+try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && s.ans) st = s; } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+window.claude?.hot?.snapshot?.(() => st);
+
+const maxP = q => q.t === "tf" ? q.items.length : 1;
+const ges = A.reduce((s, q) => s + maxP(q), 0);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+function figFstrich(svg) {
+  const W = svg.clientWidth, H = svg.clientHeight, m = {l:34, r:14, t:14, b:26};
+  const x0 = -1.6, x1 = 3.2, y0 = -4, y1 = 3.5;
+  const X = x => m.l + (x - x0) / (x1 - x0) * (W - m.l - m.r), Y = y => m.t + (y1 - y) / (y1 - y0) * (H - m.t - m.b);
+  const f = x => 0.5 * (x + 1) * (x - 2) ** 2;
+  let g = "";
+  for (let x = -1; x <= 3; x++) g += `<line x1="${X(x)}" x2="${X(x)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--grid)"/>` + (x ? `<text x="${X(x)}" y="${Y(0) + 17}" text-anchor="middle">${x}</text>` : "");
+  for (let y = -4; y <= 3; y++) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(y)}" y2="${Y(y)}" stroke="var(--grid)"/>` + (y && (W > 520 || y % 2 === 0) ? `<text x="${X(0) - 7}" y="${Y(y) + 4}" text-anchor="end">${y}</text>` : "");
+  g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--mut)"/><line x1="${X(0)}" x2="${X(0)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--mut)"/>`;
+  let p = "";
+  for (let i = 0; i <= 200; i++) { const x = x0 + (x1 - x0) * i / 200; p += (i ? "L" : "M") + X(x).toFixed(1) + "," + Y(f(x)).toFixed(1); }
+  g += `<path d="${p}" fill="none" stroke="var(--blue)" stroke-width="2.6"/><text x="${X(2.55)}" y="${Y(2.6)}" style="fill:var(--blue)">G<tspan baseline-shift="sub" font-size="10">f′</tspan></text><text x="${W - m.r - 4}" y="${Y(0) - 6}" text-anchor="end">x</text>`;
+  svg.innerHTML = g;
+}
+
+function aufgHTML(q, i) {
+  const id = "a" + i, v = st.ans[id];
+  let body = "";
+  if (q.t === "sc" || q.t === "mc") {
+    const typ = q.t === "sc" ? "radio" : "checkbox";
+    body = `<div class="opts">` + q.opts.map((o, k) => {
+      const ch = q.t === "sc" ? v === k : Array.isArray(v) && v.includes(k);
+      return `<label class="opt" data-k="${k}"><input type="${typ}" name="${id}" value="${k}" ${ch ? "checked" : ""}><span>${o}</span></label>`;
+    }).join("") + `</div>`;
+  } else if (q.t === "tf") {
+    body = `<table class="tf"><tbody>` + q.items.map((it, k) => `<tr data-k="${k}"><td class="s">${String.fromCharCode(97 + k)}) ${it[0]}</td><td><div class="seg">` +
+      WFN.map((w, j) => `<label><input type="radio" name="${id}_${k}" value="${j}" ${v && v[k] === j ? "checked" : ""}>${j === 2 ? "n. e." : w}</label>`).join("") +
+      `</div></td><td class="res"></td></tr>`).join("") + `</tbody></table><p class="th-sub" style="margin:6px 0 0">n. e. = nicht entscheidbar</p>`;
+  } else {
+    body = `<div class="num"><label for="${id}">Antwort:</label><input id="${id}" inputmode="decimal" autocomplete="off" value="${esc(v ?? "")}"><small>${q.frac ? "Bruch (z. B. 3/7) oder Dezimalzahl" : "Zahl, Komma erlaubt"}</small></div>`;
+  }
+  return `<div class="aufg" id="b${i}" data-i="${i}"><span class="mark"></span><h3><b>${i + 1}.</b> <small>${maxP(q)} ${maxP(q) > 1 ? "Punkte" : "Punkt"}</small></h3><p class="q">${q.q}</p>${q.fig ? `<div class="fig"><svg data-fig="${q.fig}" role="img" aria-label="Graph von f Strich"></svg></div>` : ""}${body}<div class="loes"></div></div>`;
+}
+
+const test = document.getElementById("test");
+test.innerHTML = THEMEN.map(t => `<section class="thema" id="${t.id}"><h2>${t.n}</h2><p class="th-sub">${t.sub}</p>` +
+  A.map((q, i) => q.th === t.id ? aufgHTML(q, i) : "").join("") + `</section>`).join("");
+document.getElementById("nav").innerHTML = THEMEN.map(t => `<a href="#${t.id}">${t.n.split(" · ")[1]}</a>`).join("");
+document.getElementById("ptsKopf").textContent = `${ges} Punkte möglich`;
+const nameI = document.getElementById("name"), datI = document.getElementById("datum");
+nameI.value = st.name || ""; datI.value = st.datum || new Date().toLocaleDateString("de-DE");
+nameI.addEventListener("input", () => { st.name = nameI.value; save(); });
+datI.addEventListener("input", () => { st.datum = datI.value; save(); });
+
+const svgs = [...document.querySelectorAll("svg[data-fig]")];
+const figRO = new ResizeObserver(() => svgs.forEach(figFstrich));
+svgs.forEach(s => figRO.observe(s));
+
+function beantwortet() {
+  return A.filter((q, i) => { const v = st.ans["a" + i];
+    if (q.t === "tf") return v && v.filter(x => x !== undefined && x !== null).length === q.items.length;
+    if (q.t === "mc") return Array.isArray(v) && v.length > 0;
+    return v !== undefined && v !== null && String(v).trim() !== ""; }).length;
+}
+function prog() {
+  const n = beantwortet();
+  document.getElementById("prog").style.width = (n / A.length * 100) + "%";
+  document.getElementById("progT").textContent = `${n} von ${A.length} Aufgaben beantwortet`;
+}
+
+test.addEventListener("input", e => {
+  if (st.done) return;
+  const el = e.target, nm = el.name || el.id;
+  const box = el.closest(".aufg"); if (!box) return;
+  const i = +box.dataset.i, q = A[i], id = "a" + i;
+  if (q.t === "sc") st.ans[id] = +el.value;
+  else if (q.t === "mc") st.ans[id] = [...box.querySelectorAll("input:checked")].map(x => +x.value);
+  else if (q.t === "tf") { const k = +nm.split("_")[1]; const arr = st.ans[id] || []; arr[k] = +el.value; st.ans[id] = arr; }
+  else st.ans[id] = el.value;
+  save(); prog();
+});
+
+function zahl(s) {
+  s = String(s ?? "").trim().replace(/\s/g, "").replace(/−/g, "-").replace(",", ".");
+  if (!s) return NaN;
+  const m = s.match(/^(-?\d+(?:\.\d+)?)\/(\d+(?:\.\d+)?)$/);
+  if (m) return +m[1] / +m[2];
+  return /^-?\d*\.?\d+$/.test(s) ? +s : NaN;
+}
+
+function korrigiere() {
+  st.done = true; save();
+  const app = document.getElementById("app"); app.classList.add("done");
+  const proT = {}; THEMEN.forEach(t => proT[t.id] = [0, 0]);
+  let summe = 0;
+  A.forEach((q, i) => {
+    const box = document.getElementById("b" + i), v = st.ans["a" + i], loes = box.querySelector(".loes");
+    let p = 0, rText = "";
+    if (q.t === "sc") {
+      p = v === q.a ? 1 : 0;
+      box.querySelectorAll(".opt").forEach(o => { const k = +o.dataset.k; o.classList.toggle("r", k === q.a); o.classList.toggle("w", k === v && k !== q.a); });
+      rText = `Richtig: ${q.opts[q.a]}`;
+    } else if (q.t === "mc") {
+      const sel = Array.isArray(v) ? v : [];
+      p = sel.length === q.a.length && q.a.every(k => sel.includes(k)) ? 1 : 0;
+      box.querySelectorAll(".opt").forEach(o => { const k = +o.dataset.k; o.classList.toggle("r", q.a.includes(k)); o.classList.toggle("w", sel.includes(k) && !q.a.includes(k)); });
+      rText = "Richtig: " + q.a.map(k => q.opts[k]).join(" · ");
+    } else if (q.t === "tf") {
+      box.querySelectorAll("tr").forEach(tr => {
+        const k = +tr.dataset.k, ok = v && v[k] === q.items[k][1];
+        if (ok) p++;
+        const c = tr.querySelector(".res"); c.textContent = ok ? "✓" : "✗"; c.style.color = ok ? "var(--grn)" : "var(--red)";
+        tr.querySelectorAll(".seg label").forEach((l, j) => { l.classList.toggle("r", j === q.items[k][1]); l.classList.toggle("w", !ok && v && v[k] === j); });
+      });
+      rText = "Richtig: " + q.items.map((it, k) => `${String.fromCharCode(97 + k)}) ${WFN[it[1]]}`).join(" · ");
+    } else {
+      const z = zahl(v), tol = q.frac ? 0.0015 : 1e-9 + Math.abs(q.a) * 1e-6;
+      p = Math.abs(z - q.a) <= tol ? 1 : 0;
+      const inp = box.querySelector("input"); inp.classList.toggle("r", !!p); inp.classList.toggle("w", !p);
+      rText = `Richtig: ${String(+q.a.toFixed(4)).replace(".", ",")}`;
+    }
+    summe += p; proT[q.th][0] += p; proT[q.th][1] += maxP(q);
+    const mp = maxP(q);
+    box.classList.remove("ok", "bad", "half");
+    box.classList.add(p === mp ? "ok" : p === 0 ? "bad" : "half");
+    box.querySelector(".mark").textContent = p === mp ? "✓" : (mp > 1 ? `${p}/${mp}` : "✗");
+    loes.innerHTML = `<div class="hand">${p === mp ? "Richtig!" : esc(rText).replace(/&amp;/g, "&")}</div>${q.t === "num" && p !== mp ? "" : ""}<div>${q.exp}</div>`;
+    if (p !== mp && (q.t === "sc" || q.t === "mc" || q.t === "tf")) loes.querySelector(".hand").innerHTML = rText;
+  });
+  const pr = summe / ges * 100;
+  const NP = [[95,15],[90,14],[85,13],[80,12],[75,11],[70,10],[65,9],[60,8],[55,7],[50,6],[45,5],[40,4],[33,3],[27,2],[20,1],[0,0]];
+  const np = NP.find(x => pr >= x[0])[1];
+  const lob = np >= 13 ? "Sehr stark – du bist bereit!" : np >= 10 ? "Gut! Ein paar Lücken noch schließen." : np >= 7 ? "Solide Basis, aber noch üben." : "Da ist noch Arbeit nötig – nimm dir die roten Themen vor.";
+  const schwach = THEMEN.filter(t => proT[t.id][1] && proT[t.id][0] / proT[t.id][1] < 0.75);
+  document.getElementById("erg").innerHTML = `<div class="erg-top"><div class="kreis"><div><b>${summe}/${ges}</b><span>${np} Notenpunkte</span></div></div>
+    <div><h2>${esc(lob)}</h2><p>${pr.toFixed(0)} % der Punkte. Die Notenpunkte sind eine Schätzung nach üblichem Schlüssel.</p></div></div>
+    <div class="rows">${THEMEN.map(t => { const [a, b] = proT[t.id], r = b ? a / b : 0;
+      return `<div class="row"><span>${t.n}</span><div class="t"><i style="width:${r * 100}%;background:${r >= .75 ? "var(--grn)" : "var(--red)"}"></i></div><span class="v">${a} / ${b}</span></div>`; }).join("")}</div>
+    <p class="tipp">${schwach.length ? "Wiederholen: " + schwach.map(t => `<b>${t.n.split(" · ")[1]}</b> (${t.hilfe})`).join(" · ") : "Alle Themen sitzen. Rechne zur Sicherheit den Originaltest noch einmal ohne Lösung."} Unter jeder Aufgabe steht jetzt der Lösungsweg.</p>`;
+  document.getElementById("ptsKopf").textContent = `${summe} / ${ges} Punkte`;
+  renderM(document.getElementById("app"));
+  document.getElementById("abgeben").textContent = "Korrigiert ✓";
+  document.getElementById("abgeben").disabled = true;
+}
+
+function renderM(el) { if (window.renderMathInElement) renderMathInElement(el, {delimiters:[{left:"$",right:"$",display:false}], throwOnError:false}); }
+
+document.getElementById("abgeben").addEventListener("click", () => {
+  const offen = A.length - beantwortet();
+  const btn = document.getElementById("abgeben");
+  if (offen > 0 && btn.dataset.warn !== "1") { btn.dataset.warn = "1"; btn.textContent = `Noch ${offen} offen – trotzdem abgeben?`; return; }
+  korrigiere();
+  document.getElementById("erg").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"});
+});
+document.getElementById("reset").addEventListener("click", () => {
+  const b = document.getElementById("reset");
+  if (b.dataset.warn !== "1") { b.dataset.warn = "1"; b.textContent = "Wirklich alles löschen?"; return; }
+  st = {ans:{}, name:st.name, datum:st.datum, done:false}; save(); location.hash = ""; location.reload();
+});
+
+renderM(test);
+prog();
+if (st.done) korrigiere();
+}
+</script>
+</body>
+</html>

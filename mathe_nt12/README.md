@@ -6,6 +6,7 @@ Alles zur „Gemischten Übung Analysis & Stochastik“:
 |---|---|
 | `Lernzettel_Analysis_Stochastik.pdf` | **Lernskript** (20 Seiten A4): jedes Thema von Grund auf erklärt – Grundlagen, „Das musst du verstehen“, Warum-Kästen, Rezepte, alle Testaufgaben Schritt für Schritt vorgerechnet, typische Fehler, eigene Übungsaufgaben mit Lösung, Checkliste |
 | `Spickzettel_Kurzfassung.pdf` | Kompakte Wiederholung (9 Seiten): Tabellen, Rezepte, Lösungen auf einen Blick |
+| `probetest.html` | **Probetest** zum Ankreuzen/Zahl eintippen (39 Aufgaben, 45 Punkte) mit Korrektur per Klick, Notenpunkten und Lösungsweg |
 | `videos/Video_1_f_fstrich_f2strich.mp4` | Zusammenhang der Graphen von f, f′, f″ (Aufgaben 1, 2) |
 | `videos/Video_2_Randextrema_Wertemenge.mp4` | Randextrema, Wertemenge, stärkste Abnahme (Aufgabe 3) |
 | `videos/Video_3_Steckbriefaufgaben.mp4` | Steckbriefaufgaben + Flowtrail im Sachzusammenhang (Aufgaben 4–6) |
