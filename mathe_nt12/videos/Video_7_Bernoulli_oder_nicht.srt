@@ -1,87 +1,99 @@
 1
-00:00:00,000 --> 00:00:11,512
-Hallo! Video 7 von 7. In diesem Video geht es um das Thema: Bernoulli Kette – oder doch nicht?. Wir lösen dabei Schritt für Schritt die Aufgaben elf Punkt drei und 12 aus der gemischten Übung.
+00:00:00,000 --> 00:00:16,047
+Hallo! Video 7 von 7. In diesem Video geht es um das Thema: Bernoulli Kette – oder doch nicht?. Zuerst erkläre ich dir das Thema von Grund auf, mit einem einfachen Beispiel. Danach lösen wir Schritt für Schritt die Aufgaben elf Punkt drei und 12 aus der gemischten Übung.
 
 2
-00:00:12,711 --> 00:00:20,687
-Die Bernoulli Formel zählt mit dem Binomialkoeffizienten alle möglichen Reihenfolgen. Das passt nur, wenn die Reihenfolge wirklich egal ist.
+00:00:17,247 --> 00:00:32,943
+In diesem Video geht es darum, zu erkennen, wann man die Bernoulli Formel benutzen darf. Drei schnelle Beispiele zum Einstieg. Erstens: Zehnmal würfeln, gefragt ist die Anzahl der Sechsen. Zwei Ausgänge, p bleibt ein Sechstel, nur die Anzahl zählt. Das ist eine Bernoulli Kette.
 
 3
-00:00:21,387 --> 00:00:32,091
-Ist die Reihenfolge festgelegt, gibt es nur einen einzigen Pfad. Dann rechnest du nur p hoch k mal q hoch n minus k, ohne Binomialkoeffizient. Dabei ist q gleich eins minus p.
+00:00:33,643 --> 00:00:44,467
+Zweitens: Lose ohne Zurücklegen ziehen. Nach jedem Zug ändert sich die Wahrscheinlichkeit. Damit ist p nicht konstant, und es ist keine Bernoulli Kette. Hier hilft das Baumdiagramm.
 
 4
-00:00:32,792 --> 00:00:38,359
-Ist die Reihenfolge nur eingeschränkt, zum Beispiel direkt nacheinander, dann zählst du die passenden Pfade selbst.
+00:00:45,167 --> 00:00:58,664
+Drittens: Zuerst zwei Sechsen, danach keine Sechs mehr. Hier ist die Reihenfolge genau vorgeschrieben. Es gibt nur einen einzigen passenden Pfad, also rechnest du ohne Binomialkoeffizient. Diese Unterscheidung schauen wir uns jetzt genauer an.
 
 5
-00:00:39,060 --> 00:00:55,140
-Aufgabe elf Punkt drei, mit p gleich null Komma zwei für nicht zurück. a: Von zehn Bechern genau zwei nicht zurück. Die Reihenfolge ist egal, also Bernoulli: zehn über zwei mal null Komma zwei hoch zwei mal null Komma acht hoch acht. Das sind null Komma drei null eins neun neun.
+00:00:59,363 --> 00:01:07,531
+Die Bernoulli Formel zählt mit dem Binomialkoeffizienten alle möglichen Reihenfolgen. Das passt nur, wenn die Reihenfolge wirklich egal ist.
 
 6
-00:00:55,840 --> 00:01:11,480
-b: genau zwei, und zwar der erste und der letzte. Jetzt ist die Reihenfolge komplett festgelegt, es gibt nur einen Pfad. Also null Komma zwei hoch zwei mal null Komma acht hoch acht, ohne den Binomialkoeffizienten. Ergebnis null Komma null null sechs sieben eins.
+00:01:08,231 --> 00:01:18,968
+Ist die Reihenfolge festgelegt, gibt es nur einen einzigen Pfad. Dann rechnest du nur p hoch k mal q hoch n minus k, ohne Binomialkoeffizient. Dabei ist q gleich eins minus p.
 
 7
-00:01:12,180 --> 00:01:24,772
-c: von fünf Bechern höchstens einer nicht zurück. Bernoulli: genau null plus genau einer. Null Komma acht hoch fünf plus fünf mal null Komma zwei mal null Komma acht hoch vier ergibt null Komma sieben drei sieben zwei acht.
+00:01:19,668 --> 00:01:25,172
+Ist die Reihenfolge nur eingeschränkt, zum Beispiel direkt nacheinander, dann zählst du die passenden Pfade selbst.
 
 8
-00:01:25,472 --> 00:01:46,464
-d: genau drei nicht zurück, und die drei direkt nacheinander. Wie viele Möglichkeiten gibt es für einen Dreierblock in zehn Plätzen? Er kann an Platz eins bis Platz acht beginnen, also acht Möglichkeiten. Allgemein: zehn minus drei plus eins. Also acht mal null Komma zwei hoch drei mal null Komma acht hoch sieben, etwa null Komma null eins drei vier zwei.
+00:01:25,871 --> 00:01:42,319
+Aufgabe elf Punkt drei, mit p gleich null Komma zwei für nicht zurück. a: Von zehn Bechern genau zwei nicht zurück. Die Reihenfolge ist egal, also Bernoulli: zehn über zwei mal null Komma zwei hoch zwei mal null Komma acht hoch acht. Das sind null Komma drei null eins neun neun.
 
 9
-00:01:47,164 --> 00:01:59,516
-e: Die ersten drei werden zurückgebracht, der vierte nicht, der Rest ist egal. Die egalen Becher tragen den Faktor eins bei. Also nur null Komma acht hoch drei mal null Komma zwei, das ist null Komma eins null zwei vier.
+00:01:43,019 --> 00:01:58,771
+b: genau zwei, und zwar der erste und der letzte. Jetzt ist die Reihenfolge komplett festgelegt, es gibt nur einen Pfad. Also null Komma zwei hoch zwei mal null Komma acht hoch acht, ohne den Binomialkoeffizienten. Ergebnis null Komma null null sechs sieben eins.
 
 10
-00:02:00,216 --> 00:02:09,776
-f: Von fünf Bechern wird keiner zurückgebracht. Das ist genau ein Pfad, oder Bernoulli mit k gleich fünf: null Komma zwei hoch fünf gleich null Komma null null null drei zwei.
+00:01:59,471 --> 00:02:12,079
+c: von fünf Bechern höchstens einer nicht zurück. Bernoulli: genau null plus genau einer. Null Komma acht hoch fünf plus fünf mal null Komma zwei mal null Komma acht hoch vier ergibt null Komma sieben drei sieben zwei acht.
 
 11
-00:02:10,475 --> 00:02:29,419
-g zum Grübeln: Die ersten fünf werden zurückgebracht, das ist ein fester Pfad, null Komma acht hoch fünf. Danach folgt eine Bernoulli Kette der Länge zehn mit genau zwei Treffern. Die beiden Teile multiplizieren wir: null Komma drei zwei sieben sechs acht mal null Komma drei null eins neun neun, etwa null Komma null neun acht neun sechs.
+00:02:12,780 --> 00:02:34,012
+d: genau drei nicht zurück, und die drei direkt nacheinander. Wie viele Möglichkeiten gibt es für einen Dreierblock in zehn Plätzen? Er kann an Platz eins bis Platz acht beginnen, also acht Möglichkeiten. Allgemein: zehn minus drei plus eins. Also acht mal null Komma zwei hoch drei mal null Komma acht hoch sieben, etwa null Komma null eins drei vier zwei.
 
 12
-00:02:30,120 --> 00:02:41,280
-Aufgabe zwölf Punkt eins: Zwölf Becher, drei davon mit Riss. Vier werden herausgenommen. Das ist ohne Zurücklegen, die Wahrscheinlichkeit ändert sich von Zug zu Zug. Also keine Bernoulli Kette.
+00:02:34,711 --> 00:02:47,351
+e: Die ersten drei werden zurückgebracht, der vierte nicht, der Rest ist egal. Die egalen Becher tragen den Faktor eins bei. Also nur null Komma acht hoch drei mal null Komma zwei, das ist null Komma eins null zwei vier.
 
 13
-00:02:41,980 --> 00:03:00,476
-Mit den Pfadregeln: Der Becher mit Riss kann beim ersten, zweiten, dritten oder vierten Zug kommen, also vier Pfade. Jeder hat die Wahrscheinlichkeit drei mal neun mal acht mal sieben, geteilt durch zwölf mal elf mal zehn mal neun. Insgesamt achtundzwanzig Fünfundfünfzigstel, etwa null Komma fünf null neun null neun.
+00:02:48,051 --> 00:02:57,835
+f: Von fünf Bechern wird keiner zurückgebracht. Das ist genau ein Pfad, oder Bernoulli mit k gleich fünf: null Komma zwei hoch fünf gleich null Komma null null null drei zwei.
 
 14
-00:03:01,176 --> 00:03:08,480
-Alternativ geht die Lottoformel: drei über eins mal neun über drei, geteilt durch zwölf über vier. Das ergibt dasselbe.
+00:02:58,536 --> 00:03:17,367
+g zum Grübeln: Die ersten fünf werden zurückgebracht, das ist ein fester Pfad, null Komma acht hoch fünf. Danach folgt eine Bernoulli Kette der Länge zehn mit genau zwei Treffern. Die beiden Teile multiplizieren wir: null Komma drei zwei sieben sechs acht mal null Komma drei null eins neun neun, etwa null Komma null neun acht neun sechs.
 
 15
-00:03:09,180 --> 00:03:23,372
-Aufgabe zwölf Punkt zwei: Bestellungen sind klein, mittel oder groß. a: genau vier groß. Wir unterscheiden nur groß und nicht groß, also zwei Ausgänge. Bernoulli mit p gleich null Komma zwei: null Komma null acht acht null acht.
+00:03:18,068 --> 00:03:28,700
+Aufgabe zwölf Punkt eins: Zwölf Becher, drei davon mit Riss. Vier werden herausgenommen. Das ist ohne Zurücklegen, die Wahrscheinlichkeit ändert sich von Zug zu Zug. Also keine Bernoulli Kette.
 
 16
-00:03:24,072 --> 00:03:31,960
-b: genau fünf klein, drei mittel und zwei groß. Jetzt werden drei Ausgänge gleichzeitig unterschieden. Das ist keine Bernoulli Kette.
+00:03:29,400 --> 00:03:47,671
+Mit den Pfadregeln: Der Becher mit Riss kann beim ersten, zweiten, dritten oder vierten Zug kommen, also vier Pfade. Jeder hat die Wahrscheinlichkeit drei mal neun mal acht mal sieben, geteilt durch zwölf mal elf mal zehn mal neun. Insgesamt achtundzwanzig Fünfundfünfzigstel, etwa null Komma fünf null neun null neun.
 
 17
-00:03:32,659 --> 00:03:46,243
-Wir zählen die Pfade: Erst wählen wir die fünf Plätze für klein aus zehn, das sind zweihundertzweiundfünfzig Möglichkeiten. Dann aus den restlichen fünf die drei Plätze für mittel, zehn Möglichkeiten. Insgesamt zweitausendfünfhundertzwanzig Pfade.
+00:03:48,372 --> 00:03:55,660
+Alternativ geht die Lottoformel: drei über eins mal neun über drei, geteilt durch zwölf über vier. Das ergibt dasselbe.
 
 18
-00:03:46,943 --> 00:03:59,256
-Jeder Pfad hat die Wahrscheinlichkeit null Komma fünf hoch fünf mal null Komma drei hoch drei mal null Komma zwei hoch zwei. Mal zweitausendfünfhundertzwanzig ergibt etwa null Komma null acht fünf null fünf.
+00:03:56,360 --> 00:04:10,232
+Aufgabe zwölf Punkt zwei: Bestellungen sind klein, mittel oder groß. a: genau vier groß. Wir unterscheiden nur groß und nicht groß, also zwei Ausgänge. Bernoulli mit p gleich null Komma zwei: null Komma null acht acht null acht.
 
 19
-00:03:59,955 --> 00:04:05,379
-Zusammenfassung: Nur die Anzahl wichtig, p konstant und zwei Ausgänge, dann Bernoulli.
+00:04:10,932 --> 00:04:18,756
+b: genau fünf klein, drei mittel und zwei groß. Jetzt werden drei Ausgänge gleichzeitig unterschieden. Das ist keine Bernoulli Kette.
 
 20
-00:04:06,079 --> 00:04:09,967
-Feste Reihenfolge: ein Pfad, kein Binomialkoeffizient.
+00:04:19,456 --> 00:04:32,992
+Wir zählen die Pfade: Erst wählen wir die fünf Plätze für klein aus zehn, das sind zweihundertzweiundfünfzig Möglichkeiten. Dann aus den restlichen fünf die drei Plätze für mittel, zehn Möglichkeiten. Insgesamt zweitausendfünfhundertzwanzig Pfade.
 
 21
-00:04:10,667 --> 00:04:16,723
-Eingeschränkte Reihenfolge: Positionen zählen. Fester Teil und Bernoulli Teil kannst du multiplizieren.
+00:04:33,692 --> 00:04:45,828
+Jeder Pfad hat die Wahrscheinlichkeit null Komma fünf hoch fünf mal null Komma drei hoch drei mal null Komma zwei hoch zwei. Mal zweitausendfünfhundertzwanzig ergibt etwa null Komma null acht fünf null fünf.
 
 22
-00:04:17,423 --> 00:04:26,895
+00:04:46,528 --> 00:04:51,439
+Zusammenfassung: Nur die Anzahl wichtig, p konstant und zwei Ausgänge, dann Bernoulli.
+
+23
+00:04:52,140 --> 00:04:55,900
+Feste Reihenfolge: ein Pfad, kein Binomialkoeffizient.
+
+24
+00:04:56,600 --> 00:05:02,480
+Eingeschränkte Reihenfolge: Positionen zählen. Fester Teil und Bernoulli Teil kannst du multiplizieren.
+
+25
+00:05:03,180 --> 00:05:12,828
 Ohne Zurücklegen helfen Pfadregeln oder die Lottoformel, und bei drei Ausgängen zählst du die Pfade. Damit kannst du alle Aufgaben aus dem Test lösen. Viel Erfolg!
