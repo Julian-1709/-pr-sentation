@@ -637,6 +637,54 @@ Jeder Pfad hat $0{,}5^6=\tfrac1{64}$. a) $\binom62=15$ Pfade ⇒ $\tfrac{15}{64}
 </table>
 </section>
 
+<section class="pb">
+<h2 class="gr">Rechen‑Übersicht: So berechnest du jedes Thema</h2>
+<p class="note">Alles auf einen Blick: Woran erkennst du die Aufgabe, welche Schritte rechnest du, was brauchst du dafür? Ausführlich steht jedes Thema im angegebenen Kapitel.</p>
+<style>
+ table.rz { font-size: 8.9pt; }
+ table.rz td, table.rz th { padding: 1.1mm 1.6mm; }
+ table.rz td:first-child { width: 20%; font-weight: bold; }
+ table.rz td:last-child { width: 21%; color: #39424e; }
+ table.rz ol { margin: 0; padding-left: 4mm; }
+ table.rz li { margin: 0.2mm 0; }
+</style>
+<h3>Analysis</h3>
+<table class="rz">
+<tr><th>Aufgabe (Kap.)</th><th>So rechnest du</th><th>Das brauchst du</th></tr>
+<tr><td>Ableiten &amp; $f'(x)=0$ lösen (0)</td><td><ol><li>Potenzregel: $(ax^n)'=n\,a\,x^{n-1}$, Zahl allein fällt weg.</li><li>Gleichung lösen: $x$ ausklammern ⇒ „Produkt = 0“; Rest mit Mitternachtsformel $x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$.</li><li>Lösungen außerhalb von $D$ streichen ($\notin D$ hinschreiben).</li></ol></td><td>Mitternachtsformel</td></tr>
+<tr><td>Tangente in $x_0$ (0)</td><td>$m=f'(x_0)$, $y_0=f(x_0)$, dann $t(x)=m\,(x-x_0)+y_0$ und ausmultiplizieren.</td><td>—</td></tr>
+<tr><td>Monotonie (1)</td><td><ol><li>Nullstellen von $f'$ bestimmen (oder am Graphen von $f'$ ablesen).</li><li>Vorzeichentabelle: in jedem Bereich $f'$ einer Testzahl berechnen (oder: $G_{f'}$ über/unter der x‑Achse?).</li><li>$f'&gt;0$ ⇒ steigt, $f'&lt;0$ ⇒ fällt. Intervalle mit eckigen Klammern; Grenzstelle gehört zu beiden.</li></ol></td><td>Vorzeichentabelle</td></tr>
+<tr><td>Extrempunkte (1, 2)</td><td><ol><li>$f'(x)=0$ lösen.</li><li>Art: $f''(x_0)&lt;0$ ⇒ Hochpunkt, $f''(x_0)&gt;0$ ⇒ Tiefpunkt; $f''(x_0)=0$ ⇒ Vorzeichenwechsel von $f'$ prüfen (kein VZW ⇒ Terrassenpunkt).</li><li>$y$‑Wert: $x_0$ in $f$ (nicht in $f'$!) einsetzen.</li></ol></td><td>Vorzeichentabelle, falls $f''=0$</td></tr>
+<tr><td>Krümmung &amp; Wendepunkte (1)</td><td><ol><li>$f''(x)=0$ lösen.</li><li>VZW von $f''$ prüfen: $f''&gt;0$ ⇒ linksgekrümmt, $f''&lt;0$ ⇒ rechtsgekrümmt. Wechsel ⇒ Wendepunkt.</li><li>Am Graphen von $f'$: $G_{f'}$ steigt ⇒ links‑, fällt ⇒ rechtsgekrümmt; Extrempunkt von $G_{f'}$ ⇒ Wendepunkt.</li></ol></td><td>Vorzeichentabelle</td></tr>
+<tr><td><b>Randextrema</b> (2)</td><td><ol><li>Zuerst die normalen Extrempunkte bestimmen (siehe oben).</li><li><b>Geschlossenen Rand</b> (eckige Klammer nach innen) in $f$ einsetzen ⇒ $y$‑Wert.</li><li>Art über das Vorzeichen von $f'$ am Rand:<br>linker Rand: $f'&gt;0$ (Graph steigt weg) ⇒ <b>Randtiefpunkt</b>; $f'&lt;0$ ⇒ <b>Randhochpunkt</b>.<br>rechter Rand: $f'&gt;0$ (Graph steigt hin) ⇒ <b>Randhochpunkt</b>; $f'&lt;0$ ⇒ <b>Randtiefpunkt</b>.</li><li><b>Offener Rand</b> (Klammer nach außen): nicht einsetzen, sondern Grenzwert berechnen (Zahl trotzdem einsetzen, um zu sehen, wohin $f$ läuft) ⇒ <b>kein</b> Randextremum.</li></ol></td><td>$f'$ am Rand (nur Vorzeichen)</td></tr>
+<tr><td>Wertemenge (2)</td><td><ol><li>Alle $y$‑Werte sammeln: Extrempunkte, geschlossene Ränder, Grenzwerte an offenen Rändern; bei $D=\mathbb R$: Verhalten für $x\to\pm\infty$ (Grad gerade/ungerade, Vorzeichen vor höchster Potenz).</li><li>Kleinster und größter Wert ⇒ $W=[y_{\min};y_{\max}]$.</li><li>Ist der größte/kleinste Wert nur ein Grenzwert ⇒ dort <b>offene</b> Klammer; geht $f\to\pm\infty$ ⇒ $\infty$ mit offener Klammer.</li></ol></td><td>—</td></tr>
+<tr><td>Global stärkste Zu‑/Abnahme (2)</td><td><ol><li>Zu‑/Abnahme = Steigung ⇒ gesucht ist das Max./Min. von $f'$.</li><li>$f''(x)=0$ ⇒ Kandidaten (Wendestellen), dort $f'$ berechnen.</li><li>$f'$ an den Rändern berechnen (offen: Grenzwert).</li><li>Größtes $f'$ = stärkste Zunahme, kleinstes $f'$ = stärkste Abnahme. Wird der Extremwert nur an einem offenen Rand / im Unendlichen erreicht ⇒ es gibt keine.</li></ol></td><td>—</td></tr>
+<tr><td>Steckbriefaufgabe (3)</td><td><ol><li>Ansatz: Grad 3: $ax^3+bx^2+cx+d$; achsensymmetrisch: nur gerade Potenzen; punktsymmetrisch: nur ungerade.</li><li>$f'$ und $f''$ allgemein aufschreiben.</li><li>Übersetzen: Punkt ⇒ $f(x_0)=y_0$; Extrempunkt ⇒ zusätzlich $f'(x_0)=0$; Wendepunkt ⇒ zusätzlich $f''(x_0)=0$; Steigung $m$ ⇒ $f'(x_0)=m$.</li><li>LGS lösen: einfachste Gleichung zuerst, einsetzen oder Gleichungen subtrahieren; Probe.</li></ol></td><td>so viele Gleichungen wie Unbekannte</td></tr>
+<tr><td>Sachzusammenhang (4)</td><td>$f'(x)$ = momentane Änderung (Steigung); Gefälle in % $=|f'(x)|\cdot100\,\%$ – <b>Einheiten prüfen</b> (z. B. $x$ in 10 m); mittlere Änderungsrate $\frac{f(b)-f(a)}{b-a}$; Ergebnis immer in einem Satz mit Einheit deuten.</td><td>—</td></tr>
+<tr><td>Optimierung (5)</td><td><ol><li>Skizze; <b>HB</b>: Formel der Größe, die max./min. werden soll.</li><li><b>NB</b> aus dem Text, nach einer Variablen auflösen, in HB einsetzen ⇒ <b>Zielfunktion</b>.</li><li><b>D</b>: alle Längen &gt; 0 (und Vorgaben aus dem Text).</li><li>Ableiten, $=0$, Art mit 2. Ableitung.</li><li><b>Ränder</b> einsetzen und vergleichen ⇒ absolutes Max.; alle gesuchten Größen + Antwortsatz.</li></ol></td><td>Flächen‑/Volumenformeln</td></tr>
+</table>
+
+<h3 style="color:var(--f2);border-color:#cfe5d7">Stochastik</h3>
+<table class="rz">
+<tr><th>Aufgabe (Kap.)</th><th>So rechnest du</th><th>Das brauchst du</th></tr>
+<tr><td>Baumdiagramm (6)</td><td><ol><li>Äste beschriften; <b>ohne Zurücklegen</b>: Nenner wird pro Stufe um 1 kleiner, Zähler je nach Ast.</li><li>1. Pfadregel: entlang des Pfades <b>multiplizieren</b>; 2. Pfadregel: passende Pfade <b>addieren</b>.</li><li>„mindestens einer“ ⇒ Gegenereignis: $P=1-P(\text{keiner})$.</li></ol></td><td>Bruchrechnen, kein Tafelwerk</td></tr>
+<tr><td>Bernoulli: genau $k$ (7)</td><td>Prüfen: 2 Ausgänge, $p$ konstant, nur Anzahl zählt. Dann $P(X=k)=B(n;p;k)=\binom nk p^k(1-p)^{n-k}$ – von Hand oder aus dem Tafelwerk.</td><td>Tafelwerk: <b>B‑Tabelle</b> (Einzelwahrscheinlichkeiten)</td></tr>
+<tr><td>höchstens / mindestens / zwischen (7)</td><td><ol><li>In eine Ungleichung übersetzen: höchstens $k$ ⇒ $X\le k$ ⇒ $F(k)$; weniger als $k$ ⇒ $F(k-1)$; mindestens $k$ ⇒ $1-F(k-1)$; mehr als $k$ ⇒ $1-F(k)$; $a\le X\le b$ ⇒ $F(b)-F(a-1)$.</li><li>Wird das Gegenteil gezählt (z. B. „zurückgebracht“ statt „nicht zurück“), erst umrechnen.</li><li>Werte im Tafelwerk ablesen und rechnen.</li></ol></td><td>Tafelwerk: <b>F‑Tabelle</b> (kumuliert)</td></tr>
+<tr><td>Erwartungswert (7)</td><td>$\mu=n\cdot p$ = so viele Treffer erwartet man im Mittel.</td><td>—</td></tr>
+<tr><td>Bernoulli oder nicht? (8)</td><td><ol><li>Reihenfolge <b>fest</b> ⇒ ein Pfad: $p^k(1-p)^{n-k}$ <b>ohne</b> $\binom nk$.</li><li>Reihenfolge <b>eingeschränkt</b> (z. B. Block direkt nacheinander) ⇒ Positionen zählen (Block der Länge $k$ in $n$: $n-k+1$) × Pfadwahrscheinlichkeit.</li><li>Fester Teil + Rest beliebig ⇒ fester Teil × Bernoulli für den Rest.</li><li><b>Ohne Zurücklegen</b> ⇒ Pfadregeln oder Lottoformel $\frac{\binom Kk\binom{N-K}{n-k}}{\binom Nn}$.</li><li><b>3 Ausgänge</b> ⇒ Anzahl Pfade × Wahrscheinlichkeit eines Pfades.</li></ol></td><td>Baumdiagramm‑Denken</td></tr>
+</table>
+
+<div class="box"><span class="t">Welche Tabelle brauchst du wofür?</span>
+<table style="margin:1mm 0;font-size:9pt">
+<tr><th style="width:24%">Tabelle</th><th>Wofür</th><th style="width:36%">So benutzt du sie</th></tr>
+<tr><td><b>Vorzeichentabelle</b></td><td>Monotonie, Art von Extrem‑/Terrassenpunkten, Krümmung</td><td>Nullstellen von $f'$ (bzw. $f''$) als Grenzen, in jedem Bereich eine Testzahl einsetzen, $+$ oder $-$ eintragen.</td></tr>
+<tr><td><b>Wertetabelle</b></td><td>Graph zeichnen (z. B. 3.4)</td><td>$x$‑Werte in Einerschritten in $f$ einsetzen; Extrem‑ und Randpunkte dazu; offener Rand = offener Kreis.</td></tr>
+<tr><td><b>Übersetzungstabelle</b> (Kap. 7)</td><td>Text „höchstens/mindestens …“ in $F(\dots)$ umschreiben</td><td>Vor dem Tafelwerk immer zuerst übersetzen!</td></tr>
+<tr><td><b>Tafelwerk B‑Tabelle</b></td><td>„genau $k$ Treffer“</td><td>Block mit dem richtigen $n$ suchen, Spalte $p$, Zeile $k$ ⇒ $B(n;p;k)$.</td></tr>
+<tr><td><b>Tafelwerk F‑Tabelle</b></td><td>„höchstens“ direkt, alles andere über die Übersetzung</td><td>Gleich ablesen wie B; $F(k)$ ist schon die Summe von 0 bis $k$. Steht dein $p$ (z. B. 0,8) nicht in der Tabelle: Treffer und Niete tauschen ($p\to1-p$, $k\to n-k$).</td></tr>
+</table></div>
+</section>
+
 <script>
 renderMathInElement(document.body, { delimiters: [ {left: "$$", right: "$$", display: true}, {left: "$", right: "$", display: false} ], throwOnError: false });
 window.__done = true;

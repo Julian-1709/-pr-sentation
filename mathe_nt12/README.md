@@ -4,7 +4,7 @@ Alles zur „Gemischten Übung Analysis & Stochastik“:
 
 | Datei | Inhalt |
 |---|---|
-| `Lernzettel_Analysis_Stochastik.pdf` | **Lernskript** (20 Seiten A4): jedes Thema von Grund auf erklärt – Grundlagen, „Das musst du verstehen“, Warum-Kästen, Rezepte, alle Testaufgaben Schritt für Schritt vorgerechnet, typische Fehler, eigene Übungsaufgaben mit Lösung, Checkliste |
+| `Lernzettel_Analysis_Stochastik.pdf` | **Lernskript** (23 Seiten A4): jedes Thema von Grund auf erklärt – Grundlagen, „Das musst du verstehen“, Warum-Kästen, Rezepte, alle Testaufgaben Schritt für Schritt vorgerechnet, typische Fehler, eigene Übungsaufgaben mit Lösung, Checkliste |
 | `Loesungen_erklaert.pdf` | Alle Lösungen des Lösungsblatts Schritt für Schritt erklärt (15 Seiten): wie jedes Ergebnis zustande kommt, jede Rechnung ausgeschrieben |
 | `Spickzettel_Kurzfassung.pdf` | Kompakte Wiederholung (9 Seiten): Tabellen, Rezepte, Lösungen auf einen Blick |
 | `probetest.html` | **Probetest** zum Ankreuzen/Zahl eintippen (39 Aufgaben, 45 Punkte) mit Korrektur per Klick, Notenpunkten und Lösungsweg |
