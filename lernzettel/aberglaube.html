@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lernzettel Aberglaube</title>
-<meta name="claude:search" content="Interaktiver Lernzettel für Religion zum Thema Aberglaube: Definition, Wortherkunft, Beispiele, Gründe, negative Folgen und ein Vergleich von Glaube und Aberglaube. Man klappt Abschnitte auf, dreht Karteikarten um und testet sich in einem kurzen Quiz. Grün-weißes Design mit Kleeblatt-Grafik, wie ein digitales Karteikarten-Set.">
+<meta name="claude:search" content="Interaktiver Lernzettel für Religion zum Thema Aberglaube: Definition, Wortherkunft, Beispiele, Gründe, negative Folgen und ein Vergleich von Glaube und Aberglaube. Man klappt Abschnitte auf, dreht Karteikarten um und testet sich in einem kurzen Quiz und einem Ausfrage-Training mit Musterantworten. Grün-weißes Design mit Kleeblatt-Grafik, wie ein digitales Karteikarten-Set.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -73,6 +73,20 @@ mark{background:light-dark(#ffe2a8,#5a4512);color:inherit;padding:0 3px;border-r
 .fb{min-height:1.6em;margin:12px 0 0;font-size:16px}
 .ctl{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:14px;flex-wrap:wrap}
 .ctl button{background:var(--g);color:#fff;border-color:var(--g);font-weight:700;text-align:center}
+.af{display:grid;gap:12px;counter-reset:n}
+.aq{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px 18px}
+.aq.y{border-color:var(--g)}.aq.n{border-color:var(--red)}
+.aq p{margin:0;font-weight:700;font-size:18px}
+.aq .ans{display:none;margin-top:12px;padding:12px 14px;background:var(--g2);border-radius:10px;font-size:16px}
+.aq.open .ans{display:block}
+.aq .bt{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.aq button,.top button{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:8px 14px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.aq .sh{background:var(--g);border-color:var(--g);color:#fff}
+.aq.y .ok2{background:var(--g);border-color:var(--g);color:#fff}
+.aq.n .no2{background:var(--red);border-color:var(--red);color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px;font-size:17px}
+.bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:16px}
+.bar i{display:block;height:100%;width:0;background:var(--g);transition:width .3s}
 footer{color:var(--soft);font-size:14px;text-align:center;padding:24px 16px}
 @media(max-width:700px){header .in{grid-template-columns:1fr}header svg{max-height:180px;order:-1}.row{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.fc .f{transition:none}}
@@ -115,7 +129,7 @@ footer{color:var(--soft);font-size:14px;text-align:center;padding:24px 16px}
 </header>
 
 <nav aria-label="Abschnitte"><div class="in">
- <a href="#wissen">Wissen</a><a href="#karten">Karteikarten</a><a href="#vergleich">Glaube und Aberglaube</a><a href="#quiz">Quiz</a>
+ <a href="#wissen">Wissen</a><a href="#karten">Karteikarten</a><a href="#vergleich">Glaube und Aberglaube</a><a href="#quiz">Quiz</a><a href="#ausfrage">Ausfrage</a>
 </div></nav>
 
 <section class="band" id="wissen"><div class="in">
@@ -217,6 +231,14 @@ footer{color:var(--soft);font-size:14px;text-align:center;padding:24px 16px}
  </div>
 </div></section>
 
+<section class="band" id="ausfrage"><div class="in">
+ <h2>Ausfrage-Training</h2>
+ <p class="hint">So könnte die Lehrkraft dich mündlich abfragen. Antworte erst laut, dann deckst du die Musterantwort auf und bewertest dich selbst.</p>
+ <div class="top"><span id="ast">0 von 11 gewusst</span><button id="ars" type="button">Zurücksetzen</button></div>
+ <div class="bar"><i id="abar"></i></div>
+ <div class="af" id="af"></div>
+</div></section>
+
 <footer>Lernzettel nach dem Arbeitsblatt „Was ist eigentlich Aberglaube?“ und den eigenen Notizen</footer>
 
 <script>
@@ -271,6 +293,36 @@ $("qn").addEventListener("click",()=>{
  $("qn").textContent="Noch einmal";
 });
 show();
+
+const af=[
+ ["Was versteht man unter Aberglaube?","Aberglaube ist der Glaube an Ursache-Wirkungs-Zusammenhänge, die zufällig entstanden und nicht beweisbar sind. Er ist subjektiv, steht im Widerspruch zum besseren Wissen seiner Zeit und zum Glauben der Mehrheit und geht meist auf Reste früherer Glaubens- und Verhaltensregeln zurück."],
+ ["Woher kommt das Wort „Aberglaube“ und was bedeutet es?","Es kommt vom mittelhochdeutschen „abergloube“ und bedeutet „falscher, entgegengesetzter Glaube“. Die altdeutsche Vorsilbe „afar“ heißt „über, zu viel“. Aberglaube ist also Glaube an etwas Falsches."],
+ ["Nenne drei Beispiele für Aberglauben.","Zum Beispiel: Daumen drücken oder „Hals- und Beinbruch“, Bleigießen an Silvester, Glücksbringer wie das vierblättrige Kleeblatt, Angst vor Freitag, dem 13., ein Schornsteinfeger als gutes Vorzeichen, Kettenbriefe."],
+ ["Warum sind Menschen abergläubisch?","Sie haben kein besseres Wissen und wollen mit Ritualen und Gegenständen Angst abbauen, Unglück abwenden und Glück fördern. Aberglaube bietet einfache „Rezepte“ und kommt aus den Nöten und Grenzen des menschlichen Lebens. Die Neigung dazu gehört zum Menschsein."],
+ ["Was bedeutet es, dass Aberglaube „wandelbar“ ist?","Was als abergläubisch gilt, ändert sich mit der Zeit und je nach Kultur. Praktiken, die 1970 als abergläubisch galten, sind heute in vielen Kreisen akzeptiert. Außerdem ist Aberglaube in verschiedenen Kulturen unterschiedlich ausgeprägt."],
+ ["Erkläre am Beispiel Freitag, der 13., wie Aberglaube funktioniert.","Viele glauben, an diesem Tag passieren mehr Unfälle. Die Statistik widerlegt das, wenn man Verkehrsdichte und Wetter berücksichtigt. Die Angst hält sich trotzdem. Sie kommt vermutlich daher, dass die 12 in alten Hochkulturen als heilige, vollkommene Zahl galt (12 Monate, 12 Tierkreiszeichen). Die 13 stört diese Ordnung."],
+ ["Welche negativen Folgen kann Aberglaube haben?","Ängste werden nur kurzfristig beruhigt. Man wird abhängig von Glücksbringern und Vermeidungshandlungen, schränkt sich im Alltag ein, kann ausgenutzt werden (Wahrsager, teure Talismane), und es entstehen Vorurteile statt vernünftigem Denken."],
+ ["Was ist der eigentliche Zweck von abergläubischem Verhalten?","Der Zweck läuft immer auf Angstabbau hinaus: Schutz vor eingebildeten oder echten Gefahren und Hoffnung auf Glück und Erfolg."],
+ ["Nenne zwei Gemeinsamkeiten von Glaube und Aberglaube.","Beide sind nicht wissenschaftlich beweisbar. Beide geben Halt im Umgang mit Angst. Beide haben Rituale und Gegenstände und sind kulturell geprägt."],
+ ["Nenne drei Unterschiede zwischen Glaube und Aberglaube.","Glaube vertraut einem persönlichen Gott, Aberglaube setzt auf magische Kräfte und Zufall. Glaube will Gott nicht steuern, Aberglaube will das Schicksal kontrollieren. Glaube gibt langfristig Sinn und Geborgenheit und macht frei, Aberglaube beruhigt nur kurz und macht abhängig. Glaube passt zur Vernunft, Aberglaube widerspricht besserem Wissen."],
+ ["Was sagt der Text zum Schluss über Glaube und Aberglaube? Nimm kurz Stellung.","Die Angst vor dem Leben lässt sich nicht nur durch Aufklärung und Belehrung vertreiben. Das christliche Leben muss ein Leben „gegen die Angst“ sein. Nur dann treibt der Glaube den Aberglauben aus. Eigene Stellung: zum Beispiel zustimmen, weil Wissen allein die Angst nicht nimmt und Vertrauen echten Halt gibt. Einschränkung: Auch gläubige Menschen sind manchmal abergläubisch, und Aufklärung hilft trotzdem."]
+];
+const afb=$("af");let st={};
+try{st=JSON.parse(localStorage.getItem("ab-ausfrage")||"{}")}catch(e){}
+afb.innerHTML=af.map(([q,a],k)=>`<div class="aq" id="aq${k}" data-k="${k}"><p>${k+1}. ${esc(q)}</p><div class="ans">${esc(a)}</div><div class="bt"><button class="sh" type="button" data-a="s">Antwort zeigen</button><button class="ok2" type="button" data-a="y">Gewusst</button><button class="no2" type="button" data-a="n">Nicht gewusst</button></div></div>`).join("");
+function paint(){
+ let y=0;
+ afb.querySelectorAll(".aq").forEach(el=>{const v=st[el.dataset.k];el.classList.toggle("y",v==="y");el.classList.toggle("n",v==="n");if(v==="y")y++});
+ $("ast").textContent=`${y} von ${af.length} gewusst`;$("abar").style.width=(y/af.length*100)+"%";
+ try{localStorage.setItem("ab-ausfrage",JSON.stringify(st))}catch(e){}
+}
+afb.addEventListener("click",e=>{
+ const b=e.target.closest("button");if(!b)return;const el=b.closest(".aq"),k=el.dataset.k;
+ if(b.dataset.a==="s"){el.classList.toggle("open");b.textContent=el.classList.contains("open")?"Antwort verbergen":"Antwort zeigen";return}
+ st[k]=st[k]===b.dataset.a?undefined:b.dataset.a;paint();
+});
+$("ars").addEventListener("click",()=>{st={};afb.querySelectorAll(".aq").forEach(el=>{el.classList.remove("open");el.querySelector(".sh").textContent="Antwort zeigen"});paint()});
+paint();
 }
 </script>
 </body>
