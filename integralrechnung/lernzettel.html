@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Lernzettel Integralrechnung</title>
+<link rel="stylesheet" href="../katex/katex.min.css">
+<script src="../katex/katex.min.js"></script>
+<script src="../katex/contrib/auto-render.min.js"></script>
+<style>
+  @page { size: A4; margin: 14mm 14mm 16mm 14mm; }
+  :root { --ink:#1d2433; --muted:#5b6475; --blue:#2457c5; --blue-bg:#eef3fd; --green:#1f7a4d; --green-bg:#eaf6ef;
+          --red:#b3261e; --red-bg:#fdeeee; --amber:#8a5a00; --amber-bg:#fff5df; --line:#d8dde6; }
+  * { box-sizing: border-box; }
+  body { font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif; color: var(--ink); font-size: 10.6pt; line-height: 1.45; margin: 0; }
+  h1 { font-size: 22pt; margin: 0 0 2mm; color: var(--blue); }
+  h2 { font-size: 14pt; margin: 7mm 0 2.5mm; padding-bottom: 1.2mm; border-bottom: 2px solid var(--blue); color: var(--ink); break-after: avoid; }
+  h2 .nr { display:inline-block; background: var(--blue); color:#fff; border-radius: 4px; padding: 0 2.2mm; margin-right: 2mm; font-size: 12pt; }
+  h3 { font-size: 11.5pt; margin: 4mm 0 1.5mm; break-after: avoid; }
+  p { margin: 1.2mm 0 2mm; }
+  .sub { color: var(--muted); margin-bottom: 4mm; }
+  .box { border-radius: 6px; padding: 2.6mm 3.6mm; margin: 2.5mm 0 3mm; break-inside: avoid; border-left: 5px solid; }
+  .merke { background: var(--blue-bg); border-color: var(--blue); }
+  .bsp { background: #f6f7f9; border-color: #8a93a6; }
+  .tipp { background: var(--green-bg); border-color: var(--green); }
+  .fehler { background: var(--red-bg); border-color: var(--red); }
+  .achtung { background: var(--amber-bg); border-color: var(--amber); }
+  .box > .t { font-weight: bold; font-size: 9.5pt; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 1mm; }
+  .merke > .t { color: var(--blue);} .bsp > .t { color:#4a5468;} .tipp > .t { color: var(--green);} .fehler > .t { color: var(--red);} .achtung > .t { color: var(--amber);}
+  table { border-collapse: collapse; width: 100%; margin: 2mm 0; break-inside: avoid; }
+  th, td { border: 1px solid var(--line); padding: 1.4mm 2mm; text-align: left; vertical-align: middle; }
+  th { background: #f1f3f7; font-size: 9.8pt; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 4mm; }
+  .steps { counter-reset: s; list-style: none; padding-left: 0; margin: 1mm 0; }
+  .steps li { counter-increment: s; position: relative; padding-left: 8mm; margin: 1.4mm 0; }
+  .steps li::before { content: counter(s); position: absolute; left: 0; top: 0; width: 5.5mm; height: 5.5mm; border-radius: 50%; background: var(--blue); color: #fff; font-size: 9pt; font-weight: bold; text-align: center; line-height: 5.5mm; }
+  .fig { text-align: center; break-inside: avoid; }
+  .fig svg { max-width: 100%; }
+  .cap { font-size: 9pt; color: var(--muted); }
+  .cover { border: 2px solid var(--blue); border-radius: 10px; padding: 6mm; margin-bottom: 5mm; }
+  .toc { columns: 2; font-size: 10pt; margin: 2mm 0 0; padding-left: 5mm; }
+  .page { break-before: page; }
+  .small { font-size: 9.4pt; }
+  .hl { background: #fff2a8; padding: 0 1mm; border-radius: 2px; }
+  .smiley td { border: none; padding: 1mm 2mm; }
+  .aufg { margin: 1.5mm 0; }
+  .loes p { margin: 0.8mm 0; }
+  .katex { font-size: 1.07em; }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <h1>Integralrechnung – von 0 an</h1>
+  <div class="sub">Lernzettel Mathematik 12 (FOS/BOS) · Stammfunktion · unbestimmtes Integral · bestimmtes Integral · Flächen</div>
+  <p><b>So benutzt du den Zettel:</b> Arbeite ihn <b>von oben nach unten</b> durch. Jedes Kapitel baut auf dem vorherigen auf. Die blauen Kästen sind die Dinge, die du <b>auswendig können</b> musst. Am Ende gibt es Übungsaufgaben (Lösungen ganz hinten – erst selbst rechnen!) und einen 1-Seiten-Spickzettel.</p>
+  <ol class="toc">
+    <li>Vorwissen: Potenzen &amp; Ableiten</li>
+    <li>Die Grundidee: Integrieren = Ableiten rückwärts</li>
+    <li>Was ist eine Stammfunktion?</li>
+    <li>Stammfunktion bilden (die Regeln)</li>
+    <li>Die Integrationskonstante +C</li>
+    <li>Das unbestimmte Integral</li>
+    <li>Stammfunktion durch einen Punkt</li>
+    <li>Das bestimmte Integral</li>
+    <li>Flächen über der x-Achse</li>
+    <li>Flächen unter der x-Achse</li>
+    <li>Kochrezept Flächenberechnung</li>
+    <li>Anwendung: Garagenauffahrt</li>
+    <li>Typische Fehler</li>
+    <li>Übungsaufgaben</li>
+    <li>Spickzettel</li>
+    <li>Lösungen</li>
+  </ol>
+</div>
+
+<h2><span class="nr">1</span>Vorwissen: Potenzen &amp; Ableiten</h2>
+<p>Bevor du integrieren kannst, musst du jeden Summanden als <b>Zahl mal Potenz von x</b> sehen können. Das ist der wichtigste Trick überhaupt:</p>
+<table>
+  <tr><th>So steht es da</th><th>So denkst du es dir</th><th>Warum?</th></tr>
+  <tr><td>$x$</td><td>$1\cdot x^1$</td><td>Hochzahl 1 und Faktor 1 schreibt man nicht hin</td></tr>
+  <tr><td>$5$</td><td>$5\cdot x^0$</td><td>$x^0 = 1$, also ist $5x^0 = 5$</td></tr>
+  <tr><td>$-\tfrac12 x$</td><td>$-\tfrac12\cdot x^1$</td><td>Das Minus gehört zum Faktor</td></tr>
+  <tr><td>$x^3$</td><td>$1\cdot x^3$</td><td>Faktor 1 ist unsichtbar</td></tr>
+</table>
+
+<h3>Wiederholung: Ableiten (Potenzregel)</h3>
+<div class="box merke"><div class="t">Merke – Ableiten</div>
+$$f(x)=a\cdot x^n \quad\Longrightarrow\quad f'(x)=a\cdot n\cdot x^{n-1}$$
+„Hochzahl nach vorne multiplizieren, dann Hochzahl minus 1.“ Eine einzelne Zahl (Konstante) fällt beim Ableiten weg.
+</div>
+<div class="box bsp"><div class="t">Beispiel</div>
+$f(x)=4x^3-2x^2+7x-9 \;\Rightarrow\; f'(x)=12x^2-4x+7$ &nbsp; (die $-9$ fällt weg)
+</div>
+
+<h2><span class="nr">2</span>Die Grundidee: Integrieren = Ableiten rückwärts</h2>
+<p>Beim Ableiten fragst du: „Wie steil ist die Funktion?“ Beim Integrieren fragst du umgekehrt: <b>„Welche Funktion muss ich ableiten, damit $f$ herauskommt?“</b></p>
+<div class="fig">
+<svg width="560" height="120" viewBox="0 0 560 120" font-family="Liberation Sans, Arial" font-size="15">
+  <defs><marker id="ar" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2457c5"/></marker>
+        <marker id="ag" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f7a4d"/></marker></defs>
+  <rect x="20" y="42" width="100" height="36" rx="8" fill="#eaf6ef" stroke="#1f7a4d"/><text x="70" y="65" text-anchor="middle" font-weight="bold">F(x)</text>
+  <rect x="230" y="42" width="100" height="36" rx="8" fill="#eef3fd" stroke="#2457c5"/><text x="280" y="65" text-anchor="middle" font-weight="bold">f(x)</text>
+  <rect x="440" y="42" width="100" height="36" rx="8" fill="#f6f7f9" stroke="#8a93a6"/><text x="490" y="65" text-anchor="middle" font-weight="bold">f′(x)</text>
+  <path d="M100,40 Q175,0 250,40" fill="none" stroke="#2457c5" stroke-width="2.5" marker-end="url(#ar)"/><text x="175" y="16" text-anchor="middle" fill="#2457c5">ableiten</text>
+  <path d="M310,40 Q385,0 460,40" fill="none" stroke="#2457c5" stroke-width="2.5" marker-end="url(#ar)"/><text x="385" y="16" text-anchor="middle" fill="#2457c5">ableiten</text>
+  <path d="M250,80 Q175,120 100,80" fill="none" stroke="#1f7a4d" stroke-width="2.5" marker-end="url(#ag)"/><text x="175" y="114" text-anchor="middle" fill="#1f7a4d">integrieren</text>
+  <path d="M460,80 Q385,120 310,80" fill="none" stroke="#1f7a4d" stroke-width="2.5" marker-end="url(#ag)"/><text x="385" y="114" text-anchor="middle" fill="#1f7a4d">integrieren</text>
+</svg>
+</div>
+
+<h3>Was sagen F, f, f′ und f″ über den Graphen aus?</h3>
+<table>
+  <tr><th>Funktion</th><th>Name</th><th>Liefert …</th></tr>
+  <tr><td>$F(x)$</td><td>Stammfunktion</td><td><b>Fläche</b> unter dem Graphen von $f$</td></tr>
+  <tr><td>$f(x)$</td><td>Ausgangsfunktion</td><td><b>y-Wert</b> (Funktionswert)</td></tr>
+  <tr><td>$f'(x)$</td><td>1. Ableitung</td><td><b>Steigung</b></td></tr>
+  <tr><td>$f''(x)$</td><td>2. Ableitung</td><td><b>Krümmung</b></td></tr>
+</table>
+<div class="box tipp"><div class="t">Eselsbrücke (Smiley vom Arbeitsblatt)</div>
+Haare = <b>Fläche</b> ($F$) · Augen = <b>y-Wert</b> ($f$) · Nase = <b>Steigung</b> ($f'$) · Mund = <b>Krümmung</b> ($f''$). Von oben nach unten wird immer einmal mehr abgeleitet.
+</div>
+
+<h2><span class="nr">3</span>Was ist eine Stammfunktion?</h2>
+<div class="box merke"><div class="t">Definition</div>
+Eine differenzierbare Funktion $F$ heißt <b>Stammfunktion</b> von $f$, wenn gilt:
+$$F'(x)=f(x)$$
+Das Bilden einer Stammfunktion heißt <b>integrieren</b>. Es ist die Umkehrung des Ableitens.
+</div>
+<h3>Prüfen, ob $F$ eine Stammfunktion ist</h3>
+<p>Ganz einfach: <b>$F$ ableiten</b> und schauen, ob genau $f$ herauskommt.</p>
+<div class="box bsp"><div class="t">Beispiel</div>
+Ist $F(x)=\tfrac13x^3+2x^2+9x-9$ eine Stammfunktion von $f(x)=x^2+4x+9$?<br>
+$F'(x)=\tfrac13\cdot3x^2+2\cdot2x+9 = x^2+4x+9 = f(x)$ &nbsp;✓ &nbsp;→ Ja, $F$ ist eine Stammfunktion von $f$.
+</div>
+<div class="box bsp"><div class="t">Gegenbeispiel</div>
+Ist $F(x)=x^3+x$ eine Stammfunktion von $f(x)=3x^2$? &nbsp; $F'(x)=3x^2+1\neq f(x)$ → <b>Nein</b>.
+</div>
+
+<h2><span class="nr">4</span>Stammfunktion bilden – die Regeln</h2>
+<p>Wir drehen die Ableitungsregel um. Beim Ableiten wird die Hochzahl kleiner, beim Integrieren wird sie <b>größer</b>:</p>
+<div class="box merke"><div class="t">Potenzregel fürs Integrieren (wichtigste Formel!)</div>
+$$f(x)=k\cdot x^n \quad\Longrightarrow\quad F(x)=k\cdot\frac{1}{n+1}\cdot x^{n+1}$$
+<b>In Worten:</b> ① Hochzahl um 1 erhöhen. ② Durch die <i>neue</i> Hochzahl teilen. ③ Der Faktor $k$ bleibt einfach stehen. &nbsp;(gilt für $n\neq-1$)
+</div>
+<table>
+  <tr><th>Regel</th><th>Was heißt das?</th><th>Beispiel</th></tr>
+  <tr><td><b>Faktorregel</b></td><td>Zahl vor dem $x$ bleibt stehen</td><td>$f(x)=6x^2\Rightarrow F(x)=6\cdot\frac13x^3=2x^3$</td></tr>
+  <tr><td><b>Summenregel</b></td><td>Jeden Summanden einzeln integrieren</td><td>$f(x)=x^2+x\Rightarrow F(x)=\frac13x^3+\frac12x^2$</td></tr>
+  <tr><td><b>Konstante</b></td><td>Zahl $a$ wird zu $a\cdot x$</td><td>$f(x)=5\Rightarrow F(x)=5x$</td></tr>
+  <tr><td><b>Nur $x$</b></td><td>$x=x^1$ wird zu $\frac12x^2$</td><td>$f(x)=4x\Rightarrow F(x)=2x^2$</td></tr>
+</table>
+
+<h3>Schritt für Schritt – das Beispiel vom Arbeitsblatt</h3>
+<p>Bilde eine Stammfunktion von $f(x)=x^3+3x^2-\tfrac12x+5$.</p>
+<ol class="steps">
+  <li><b>Alles als Potenz schreiben:</b> $\;f(x)=x^3+3x^2-\tfrac12x^1+5x^0$</li>
+  <li><b>Hochzahl +1 und durch neue Hochzahl teilen:</b><br>
+      $F(x)=\frac{1}{3+1}x^{3+1}+3\cdot\frac{1}{2+1}x^{2+1}-\frac12\cdot\frac{1}{1+1}x^{1+1}+5\cdot\frac{1}{0+1}x^{0+1}$</li>
+  <li><b>Ausrechnen:</b> $\;F(x)=\frac14x^4+3\cdot\frac13x^3-\frac12\cdot\frac12x^2+5x^1$</li>
+  <li><b>Vereinfachen:</b> $\;F(x)=\frac14x^4+x^3-\frac14x^2+5x$</li>
+  <li><b>Probe durch Ableiten:</b> $\;F'(x)=x^3+3x^2-\frac12x+5=f(x)$ ✓</li>
+</ol>
+<div class="box tipp"><div class="t">Tipp</div>Mach <b>immer</b> die Probe durch Ableiten. Das dauert 20 Sekunden und du findest damit fast jeden Fehler selbst.</div>
+
+<h2><span class="nr">5</span>Die Integrationskonstante +C</h2>
+<p>Schau dir diese zwei Funktionen an:</p>
+<p style="text-align:center">$F_1(x)=\frac1{12}x^4-\frac43x^3+1 \qquad F_2(x)=\frac1{12}x^4-\frac43x^3-20$</p>
+<p>Beide abgeleitet: $F_1'(x)=F_2'(x)=\frac13x^3-4x^2$. Die Zahl am Ende (<b>+1</b> bzw. <b>−20</b>) <b>fällt beim Ableiten weg</b>. Also sind beide Stammfunktionen von $f(x)=\frac13x^3-4x^2$.</p>
+<div class="box merke"><div class="t">Merke</div>
+Eine Funktion $f$ hat <b>unendlich viele</b> Stammfunktionen. Sie unterscheiden sich nur durch eine Zahl, die <b>Integrationskonstante $C$</b>. Grafisch sind sie nur <b>nach oben oder unten verschoben</b>.
+</div>
+<div class="fig"><div id="plotC"></div><div class="cap">Drei Stammfunktionen von $f(x)=2x$: &nbsp;$x^2-2$, $x^2$, $x^2+2$ – gleiche Form, nur verschoben.</div></div>
+
+<h2><span class="nr">6</span>Das unbestimmte Integral</h2>
+<div class="box merke"><div class="t">Definition &amp; Schreibweise</div>
+Ist $F$ eine Stammfunktion von $f$, dann ist $F(x)+C$ ($C\in\mathbb R$) die <b>Menge aller Stammfunktionen</b>. Man schreibt:
+$$\int f(x)\,dx = F(x)+C$$
+Das heißt <b>unbestimmtes Integral</b>. Lies: „Integral von $f$ von $x$ d$x$“.
+</div>
+<table>
+  <tr><th>Teil</th><th>Bedeutung</th></tr>
+  <tr><td>$\int$</td><td>Integralzeichen = „Befehl: integriere!“</td></tr>
+  <tr><td>$f(x)$</td><td>Der Funktionsterm, der integriert wird</td></tr>
+  <tr><td>$dx$</td><td>Kommt <b>immer</b> ans Ende: zeigt, dass nach $x$ integriert wird</td></tr>
+</table>
+<div class="box achtung"><div class="t">Wichtig zur Schreibweise</div>
+Sobald du die Stammfunktion hingeschrieben hast, verschwinden <b>$\int$ und $dx$</b> (der Befehl ist ja ausgeführt). Und beim unbestimmten Integral <b>immer $+C$</b> anhängen!
+</div>
+<div class="box bsp"><div class="t">Beispiel vom Arbeitsblatt</div>
+Bestimme alle Stammfunktionen von $g(x)=-3x^2+2{,}5x-9$.
+$$G(x)=\int(-3x^2+2{,}5x-9)\,dx = -3\cdot\tfrac{1}{3}x^{3}+2{,}5\cdot\tfrac12x^{2}-9\cdot\tfrac11x^{1}+C$$
+$$=-x^3+1{,}25x^2-9x+C \quad\text{mit } C\in\mathbb R$$
+</div>
+<div class="box merke"><div class="t">Allgemeine Formel (Aufgabe 4 vom Blatt)</div>
+$$\int a\,x^n\,dx=\frac{a}{n+1}\,x^{n+1}+C \qquad (n\neq-1)$$
+</div>
+
+<h2><span class="nr">7</span>Stammfunktion durch einen bestimmten Punkt</h2>
+<p>Manchmal will man nicht <i>alle</i> Stammfunktionen, sondern genau <b>die eine</b>, deren Graph durch einen Punkt $P$ geht. Dann bestimmt man das passende $C$.</p>
+<ol class="steps">
+  <li>Allgemeine Stammfunktion mit $+C$ bilden.</li>
+  <li>Punkt $P(x_P\,|\,y_P)$ einsetzen: $F(x_P)=y_P$.</li>
+  <li>Nach $C$ auflösen und $C$ in $F$ einsetzen.</li>
+</ol>
+<div class="box bsp"><div class="t">Beispiel</div>
+Gesucht: Stammfunktion von $f(x)=2x+3$ durch $P(1\,|\,6)$.<br>
+① $F(x)=x^2+3x+C$ &nbsp; ② $F(1)=1+3+C=6$ &nbsp; ③ $C=2$ &nbsp;⟹&nbsp; $F(x)=x^2+3x+2$
+</div>
+
+<h2><span class="nr">8</span>Das bestimmte Integral</h2>
+<p>Beim <b>bestimmten</b> Integral stehen unten und oben am Integralzeichen zwei Zahlen: die <b>Grenzen</b>. Das Ergebnis ist dann <b>keine Funktion, sondern eine Zahl</b>.</p>
+<div class="box merke"><div class="t">Hauptsatz – so rechnest du</div>
+$$\int_a^b f(x)\,dx=\Big[F(x)\Big]_a^b = F(b)-F(a)$$
+$a$ = <b>Untergrenze</b> (unten), $b$ = <b>Obergrenze</b> (oben).<br>
+<b>„Obere Grenze in Stammfunktion“ MINUS „untere Grenze in Stammfunktion“.</b>
+</div>
+<ol class="steps">
+  <li>Stammfunktion $F(x)$ bilden und in eckige Klammern mit den Grenzen schreiben: $[F(x)]_a^b$.</li>
+  <li>$b$ einsetzen → $F(b)$ ausrechnen.</li>
+  <li>$a$ einsetzen → $F(a)$ ausrechnen.</li>
+  <li>$F(b)-F(a)$ rechnen. Klammern um $F(a)$ setzen, wenn es negativ ist!</li>
+</ol>
+<div class="box tipp"><div class="t">Warum kein +C?</div>
+Beim bestimmten Integral darfst du $C$ weglassen: $(F(b)+C)-(F(a)+C)=F(b)-F(a)$. Das $C$ hebt sich beim Subtrahieren auf.
+</div>
+<div class="box bsp"><div class="t">Beispiel</div>
+$$\int_1^3 2x\,dx=\big[x^2\big]_1^3=3^2-1^2=9-1=8$$
+</div>
+
+<h2><span class="nr">9</span>Flächen über der x-Achse</h2>
+<p>Liegt der Graph von $f$ zwischen den Grenzen <b>über</b> der x-Achse, dann ist das bestimmte Integral <b>genau die Fläche</b> zwischen Graph und x-Achse.</p>
+<div class="two">
+<div>
+<div class="box bsp" style="margin-top:0"><div class="t">Beispiel vom Arbeitsblatt</div>
+$f(x)=-\tfrac12x^2+x+\tfrac32$. Gesucht: Fläche, die der Graph mit der x-Achse einschließt.<br><br>
+<b>1. Nullstellen</b> (= Grenzen):<br>$-\tfrac12x^2+x+\tfrac32=0$<br>Mitternachtsformel: $x_1=-1,\;x_2=3$<br><br>
+<b>2. Integral:</b>
+$$A=\int_{-1}^{3}\!\Big(-\tfrac12x^2+x+\tfrac32\Big)dx$$
+$$=\Big[-\tfrac16x^3+\tfrac12x^2+\tfrac32x\Big]_{-1}^{3}$$
+$$=F(3)-F(-1)=4{,}5-\big(-\tfrac56\big)\approx5{,}33\text{ FE}$$
+</div>
+</div>
+<div class="fig"><div id="plotOben"></div><div class="cap">Fläche über der x-Achse → Integral ist positiv.<br>(Kästchen zählen: ca. 22 · 0,25 = 5,5 FE – nur Schätzung!)</div></div>
+</div>
+<div class="box tipp"><div class="t">Kleinere Zahl unten!</div>Die kleinere Nullstelle kommt als Untergrenze unten ans Integral, die größere oben. FE = Flächeneinheiten.</div>
+
+<h3>Wiederholung Mitternachtsformel</h3>
+<div class="box merke"><div class="t">Für $ax^2+bx+c=0$</div>
+$$x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$
+Im Beispiel: $a=-\tfrac12,\ b=1,\ c=\tfrac32$: &nbsp; $x_{1,2}=\frac{-1\pm\sqrt{1+3}}{-1}=\frac{-1\pm2}{-1}$ → $x_1=-1,\ x_2=3$.
+</div>
+
+<h2><span class="nr">10</span>Flächen unter der x-Achse</h2>
+<p>Liegt der Graph <b>unter</b> der x-Achse, kommt beim Integral eine <b>negative Zahl</b> heraus. Eine Fläche kann aber nicht negativ sein!</p>
+<div class="two">
+<div>
+<div class="box bsp" style="margin-top:0"><div class="t">Beispiel vom Arbeitsblatt</div>
+$f(x)=\tfrac12x^2-x-\tfrac32$, Nullstellen $-1$ und $3$.
+$$\int_{-1}^{3}f(x)\,dx=\Big[\tfrac16x^3-\tfrac12x^2-\tfrac32x\Big]_{-1}^{3}\approx-5{,}33$$
+Negativ, weil die Fläche unter der x-Achse liegt.
+</div>
+</div>
+<div class="fig"><div id="plotUnten"></div><div class="cap">Fläche unter der x-Achse → Integral ist negativ.</div></div>
+</div>
+<div class="box merke"><div class="t">Zwei Lösungswege – beide richtig</div>
+<b>Weg 1 – Betrag:</b> $\displaystyle A=\left|\int_{-1}^{3}f(x)\,dx\right|=|-5{,}33|=5{,}33\text{ FE}$<br>
+<b>Weg 2 – Grenzen tauschen</b> (dreht das Vorzeichen um): $\displaystyle A=\int_{3}^{-1}f(x)\,dx=F(-1)-F(3)\approx5{,}33\text{ FE}$
+</div>
+
+<h2><span class="nr">11</span>Kochrezept: Fläche zwischen Graph und x-Achse</h2>
+<ol class="steps">
+  <li><b>Nullstellen berechnen</b>: $f(x)=0$ setzen (Mitternachtsformel, Ausklammern …). Das sind die Grenzen. (Steht ein Bereich wie $0\le x\le6$ in der Aufgabe, nimm diese Grenzen.)</li>
+  <li><b>Skizze machen</b>: Liegt die Fläche über oder unter der x-Achse? (Wert zwischen den Nullstellen einsetzen!)</li>
+  <li><b>Stammfunktion $F$ bilden</b> (ohne $+C$).</li>
+  <li><b>$F(\text{oben})-F(\text{unten})$</b> rechnen.</li>
+  <li><b>Unter der x-Achse?</b> → Betrag nehmen. Ergebnis mit <b>FE</b> angeben.</li>
+</ol>
+<div class="box achtung"><div class="t">Aufpassen</div>
+Liegt ein Teil der Fläche über und ein Teil unter der x-Achse, musst du <b>an der Nullstelle aufteilen</b> und die Teilflächen einzeln (mit Betrag) berechnen und addieren. Sonst heben sich die Teile gegenseitig weg!
+</div>
+
+<h2><span class="nr">12</span>Anwendung: Die Garagenauffahrt</h2>
+<p><b>Situation:</b> Eine 3 m breite Auffahrt soll im Bereich $0\le x\le6$ aufgeschüttet werden. Zwei Entwürfe für den oberen Rand – welcher braucht weniger Material?</p>
+<div class="fig"><div id="plotGarage"></div><div class="cap">Blau: Entwurf 1 $f(x)=-\frac1{150}x^3+\frac3{50}x^2$ · Orange: Entwurf 2 $g(x)=\frac18x$</div></div>
+<div class="two">
+<div class="box bsp" style="margin:0"><div class="t">Entwurf 2 (Gerade → Dreieck)</div>
+$A=\tfrac12\cdot g\cdot h$, Grundseite 6, Höhe $g(6)=\tfrac68$<br>
+$A=\tfrac12\cdot6\cdot\tfrac68=2{,}25$ FE
+</div>
+<div class="box bsp" style="margin:0"><div class="t">Entwurf 1 (Kurve → Integral nötig)</div>
+Keine Dreiecksformel möglich → wir brauchen $\displaystyle\int_0^6 f(x)\,dx$.<br>
+<span class="small">(Ergebnis: Übungsaufgabe – rechne selbst!)</span>
+</div>
+</div>
+<div class="box merke"><div class="t">Von Fläche zu Volumen</div>
+Volumen = Querschnittsfläche × Breite. Bei 1 LE = 1 m: &nbsp;$V = A\cdot 3\text{ m}$ → Einheit m³.
+</div>
+
+<h2><span class="nr">13</span>Typische Fehler</h2>
+<div class="box fehler"><div class="t">Diese Fehler kosten Punkte</div>
+<ul style="margin:0;padding-left:5mm">
+<li><b>Durch die alte statt durch die neue Hochzahl teilen.</b> $x^2\to\frac13x^3$, nicht $\frac12x^3$.</li>
+<li><b>Konstante vergessen:</b> $5$ wird zu $5x$, nicht zu $0$ (das wäre Ableiten!).</li>
+<li><b>Ableiten und Integrieren verwechseln.</b> Integrieren: Hochzahl wird <i>größer</i>.</li>
+<li><b>$+C$ vergessen</b> beim unbestimmten Integral.</li>
+<li><b>$\int$ und $dx$ stehen lassen</b>, obwohl schon integriert wurde.</li>
+<li><b>Minus-Klammer vergessen</b> bei $F(b)-F(a)$, wenn $F(a)$ negativ ist: $4{,}5-(-\frac56)=4{,}5+\frac56$.</li>
+<li><b>Negative Fläche</b> als Ergebnis angeben → Betrag nehmen!</li>
+<li><b>Grenzen falsch herum</b> (größere Zahl unten) ohne Grund.</li>
+</ul>
+</div>
+
+<h2 class="page"><span class="nr">14</span>Übungsaufgaben</h2>
+<p class="small">Neue Aufgaben im Stil des Arbeitsblatts – Schwierigkeit steigt. Lösungen auf der letzten Seite.</p>
+<h3>A) Stammfunktion prüfen</h3>
+<div class="aufg">A1. Ist $F(x)=2x^3-x+4$ eine Stammfunktion von $f(x)=6x^2-1$?</div>
+<div class="aufg">A2. Ist $F(x)=\tfrac12x^4+x^2$ eine Stammfunktion von $f(x)=2x^3+x$?</div>
+<h3>B) Stammfunktion bilden</h3>
+<div class="aufg">B1. $f(x)=4x^3$ &nbsp;&nbsp; B2. $f(x)=0{,}9x^2-2x$ &nbsp;&nbsp; B3. $f(x)=\tfrac23x^5+7$ &nbsp;&nbsp; B4. $f(x)=-x^4+3x^2-x+1$</div>
+<h3>C) Unbestimmtes Integral (Integralschreibweise!)</h3>
+<div class="aufg">C1. $\int(6x^2-4x+3)\,dx$ &nbsp;&nbsp; C2. $\int(\tfrac34x^2-2)\,dx$ &nbsp;&nbsp; C3. $\int(8x^3-6x^2+2x)\,dx$</div>
+<h3>D) Stammfunktion durch einen Punkt</h3>
+<div class="aufg">D1. $f(x)=3x^2-2$, Graph von $F$ durch $P(2\,|\,5)$.</div>
+<div class="aufg">D2. $f(x)=x^2+4x$, Graph von $F$ durch $P(-1\,|\,1)$ <span class="small">(vom Arbeitsblatt)</span>.</div>
+<h3>E) Bestimmte Integrale</h3>
+<div class="aufg">E1. $\int_0^2 3x^2\,dx$ &nbsp;&nbsp; E2. $\int_{1}^{4}(2x-1)\,dx$ &nbsp;&nbsp; E3. $\int_{-1}^{1}(x^3+x)\,dx$</div>
+<h3>F) Flächen</h3>
+<div class="aufg">F1. $g(x)=-x^2+6x$. Fläche zwischen Graph und x-Achse.</div>
+<div class="aufg">F2. $f(x)=x^2-4$. Fläche zwischen Graph und x-Achse. <span class="small">(Achtung: unter der x-Achse!)</span></div>
+<div class="aufg">F3. $f(x)=\tfrac1{10}x^2+\tfrac{55}{100}x+\tfrac14$. Nullstellen, Skizze, Fläche. <span class="small">(vom Arbeitsblatt)</span></div>
+<div class="aufg">F4. Garagenauffahrt: Berechne $\int_0^6\big(-\tfrac1{150}x^3+\tfrac3{50}x^2\big)dx$. Welcher Entwurf braucht weniger Material? Wie viel m³ jeweils bei 3 m Breite?</div>
+
+<h2 class="page"><span class="nr">15</span>Spickzettel – alles auf einen Blick</h2>
+<table>
+  <tr><th style="width:32%">Begriff</th><th>Das Wichtigste</th></tr>
+  <tr><td>Stammfunktion</td><td>$F'(x)=f(x)$ – Probe immer durch Ableiten</td></tr>
+  <tr><td>Potenzregel</td><td>$k\,x^n \;\to\; \dfrac{k}{n+1}x^{n+1}$ &nbsp;(Hochzahl +1, durch neue Hochzahl)</td></tr>
+  <tr><td>Sonderfälle</td><td>$a\to ax$ &nbsp;·&nbsp; $x\to\frac12x^2$ &nbsp;·&nbsp; $x^2\to\frac13x^3$ &nbsp;·&nbsp; $x^3\to\frac14x^4$</td></tr>
+  <tr><td>Summen &amp; Faktoren</td><td>Jeden Summanden einzeln; Faktor bleibt stehen</td></tr>
+  <tr><td>Integrationskonstante</td><td>Unendlich viele Stammfunktionen: $F(x)+C$, nur verschoben</td></tr>
+  <tr><td>Unbestimmtes Integral</td><td>$\int f(x)\,dx=F(x)+C$ – Ergebnis ist eine <b>Funktion</b></td></tr>
+  <tr><td>Punkt vorgegeben</td><td>$F(x_P)=y_P$ einsetzen → $C$ ausrechnen</td></tr>
+  <tr><td>Bestimmtes Integral</td><td>$\int_a^b f(x)\,dx=[F(x)]_a^b=F(b)-F(a)$ – Ergebnis ist eine <b>Zahl</b>, kein $C$</td></tr>
+  <tr><td>Fläche über x-Achse</td><td>Integral = Fläche (positiv)</td></tr>
+  <tr><td>Fläche unter x-Achse</td><td>Integral negativ → $A=\left|\int_a^b f(x)\,dx\right|$ oder Grenzen tauschen</td></tr>
+  <tr><td>Grenzen</td><td>Nullstellen von $f$ (Mitternachtsformel) oder vorgegebener Bereich</td></tr>
+  <tr><td>Volumen</td><td>Fläche × Breite (bei 1 LE = 1 m → m³)</td></tr>
+  <tr><td>F – f – f′ – f″</td><td>Fläche – y-Wert – Steigung – Krümmung</td></tr>
+</table>
+<div class="box merke"><div class="t">Die 3 Sätze, die du im Schlaf können musst</div>
+1. Integrieren ist Ableiten rückwärts: Hochzahl <b>+1</b>, durch die <b>neue</b> Hochzahl teilen.<br>
+2. Unbestimmt: <b>+C</b> dranhängen. Bestimmt: <b>obere minus untere Grenze</b> einsetzen.<br>
+3. Fläche ist immer <b>positiv</b> – unter der x-Achse den <b>Betrag</b> nehmen.
+</div>
+
+<h2 class="page"><span class="nr">16</span>Lösungen</h2>
+<div class="loes small">
+<p><b>A1.</b> $F'(x)=6x^2-1=f(x)$ → ja. &nbsp; <b>A2.</b> $F'(x)=2x^3+2x\neq f(x)$ → nein.</p>
+<p><b>B1.</b> $x^4$ &nbsp; <b>B2.</b> $0{,}3x^3-x^2$ &nbsp; <b>B3.</b> $\tfrac19x^6+7x$ &nbsp; <b>B4.</b> $-\tfrac15x^5+x^3-\tfrac12x^2+x$ &nbsp;(jeweils $+C$ möglich)</p>
+<p><b>C1.</b> $2x^3-2x^2+3x+C$ &nbsp; <b>C2.</b> $\tfrac14x^3-2x+C$ &nbsp; <b>C3.</b> $2x^4-2x^3+x^2+C$</p>
+<p><b>D1.</b> $F(x)=x^3-2x+C$; $F(2)=8-4+C=5\Rightarrow C=1$; $F(x)=x^3-2x+1$.</p>
+<p><b>D2.</b> $F(x)=\tfrac13x^3+2x^2+C$; $F(-1)=-\tfrac13+2+C=1\Rightarrow C=-\tfrac23$; $F(x)=\tfrac13x^3+2x^2-\tfrac23$.</p>
+<p><b>E1.</b> $[x^3]_0^2=8$ &nbsp; <b>E2.</b> $[x^2-x]_1^4=12-0=12$ &nbsp; <b>E3.</b> $[\tfrac14x^4+\tfrac12x^2]_{-1}^{1}=\tfrac34-\tfrac34=0$ <i>(Flächen oben/unten heben sich auf!)</i></p>
+<p><b>F1.</b> Nullstellen $0$ und $6$; $\int_0^6(-x^2+6x)\,dx=[-\tfrac13x^3+3x^2]_0^6=-72+108=36$ FE.</p>
+<p><b>F2.</b> Nullstellen $\pm2$; $\int_{-2}^{2}(x^2-4)\,dx=[\tfrac13x^3-4x]_{-2}^{2}=-\tfrac{16}3-\tfrac{16}3=-\tfrac{32}3$; $A=\tfrac{32}{3}\approx10{,}67$ FE.</p>
+<p><b>F3.</b> Mal 20: $2x^2+11x+5=0\Rightarrow x_1=-5,\ x_2=-0{,}5$. Parabel nach oben offen → Fläche unter der x-Achse. $F(x)=\tfrac1{30}x^3+0{,}275x^2+0{,}25x$; $F(-0{,}5)-F(-5)\approx-0{,}060-1{,}458=-1{,}519$ → $A\approx1{,}52$ FE.</p>
+<p><b>F4.</b> $[-\tfrac1{600}x^4+\tfrac1{50}x^3]_0^6=-2{,}16+4{,}32=2{,}16$ FE &lt; 2,25 FE → <b>Entwurf 1</b> braucht weniger. Volumen: $2{,}16\cdot3=6{,}48$ m³ bzw. $2{,}25\cdot3=6{,}75$ m³.</p>
+</div>
+
+<script>
+function plot(el, o) {
+  const W=o.w||300, H=o.h||220, P=28;
+  const X=x=>P+(x-o.x0)/(o.x1-o.x0)*(W-2*P), Y=y=>H-P-(y-o.y0)/(o.y1-o.y0)*(H-2*P);
+  let s=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" font-family="Liberation Sans, Arial" font-size="11">`;
+  for(let x=Math.ceil(o.x0);x<=o.x1;x+=o.gx||1) s+=`<line x1="${X(x)}" y1="${Y(o.y0)}" x2="${X(x)}" y2="${Y(o.y1)}" stroke="#eceff4"/>`;
+  for(let y=Math.ceil(o.y0);y<=o.y1;y+=o.gy||1) s+=`<line x1="${X(o.x0)}" y1="${Y(y)}" x2="${X(o.x1)}" y2="${Y(y)}" stroke="#eceff4"/>`;
+  (o.fills||[]).forEach(fl=>{ let d=`M${X(fl.a)},${Y(0)}`; for(let i=0;i<=120;i++){const x=fl.a+(fl.b-fl.a)*i/120; d+=` L${X(x)},${Y(fl.f(x))}`;} d+=` L${X(fl.b)},${Y(0)} Z`; s+=`<path d="${d}" fill="${fl.c}" opacity=".35"/>`; });
+  s+=`<line x1="${X(o.x0)}" y1="${Y(0)}" x2="${X(o.x1)}" y2="${Y(0)}" stroke="#333"/><line x1="${X(0)}" y1="${Y(o.y0)}" x2="${X(0)}" y2="${Y(o.y1)}" stroke="#333"/>`;
+  s+=`<text x="${X(o.x1)-8}" y="${Y(0)-5}">x</text><text x="${X(0)+5}" y="${Y(o.y1)+10}">y</text>`;
+  for(let x=Math.ceil(o.x0);x<=o.x1;x+=o.lx||1) if(x!==0) s+=`<text x="${X(x)}" y="${Y(0)+13}" text-anchor="middle" fill="#666">${x}</text>`;
+  for(let y=Math.ceil(o.y0);y<=o.y1;y+=o.ly||1) if(y!==0) s+=`<text x="${X(0)-5}" y="${Y(y)+4}" text-anchor="end" fill="#666">${y}</text>`;
+  o.fns.forEach(fn=>{ let d=''; const a=fn.a??o.x0,b=fn.b??o.x1; for(let i=0;i<=300;i++){const x=a+(b-a)*i/300,y=fn.f(x); if(y<o.y0-1||y>o.y1+1) continue; d+=(d?' L':'M')+X(x)+','+Y(y);} s+=`<path d="${d}" fill="none" stroke="${fn.c}" stroke-width="2.4"/>`; if(fn.l) s+=`<text x="${X(fn.lx)}" y="${Y(fn.ly)}" fill="${fn.c}" font-weight="bold">${fn.l}</text>`; });
+  document.getElementById(el).innerHTML=s+'</svg>';
+}
+const f1=x=>-0.5*x*x+x+1.5, f2=x=>0.5*x*x-x-1.5, fg=x=>-x*x*x/150+3*x*x/50, gg=x=>x/8;
+plot('plotOben',{x0:-2.5,x1:3.8,y0:-1.5,y1:3,fills:[{a:-1,b:3,f:f1,c:'#2457c5'}],fns:[{f:f1,c:'#2457c5',l:'Gf',lx:-2.3,ly:-1.1}]});
+plot('plotUnten',{x0:-2.5,x1:3.8,y0:-2.5,y1:2.5,fills:[{a:-1,b:3,f:f2,c:'#b3261e'}],fns:[{f:f2,c:'#b3261e',l:'Gf',lx:-2.3,ly:2}]});
+plot('plotC',{w:330,h:220,x0:-3,x1:3,y0:-3,y1:6,ly:2,fns:[{f:x=>x*x+2,c:'#1f7a4d',l:'+2',lx:1.6,ly:5.6},{f:x=>x*x,c:'#2457c5',l:'+0',lx:2.2,ly:5.3},{f:x=>x*x-2,c:'#8a5a00',l:'−2',lx:2.55,ly:4.0}]});
+plot('plotGarage',{w:440,h:200,x0:-0.5,x1:7,y0:-0.3,y1:1.6,gy:0.5,ly:1,fills:[{a:0,b:6,f:fg,c:'#2457c5'}],fns:[{f:fg,c:'#2457c5',a:0,b:6.5},{f:gg,c:'#e07b00',a:0,b:6.5}]});
+renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false});
+</script>
+</body>
+</html>
