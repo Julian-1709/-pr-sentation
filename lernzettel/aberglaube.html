@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lernzettel Aberglaube</title>
-<meta name="claude:search" content="Interaktiver Lernzettel für Religion zum Thema Aberglaube: Definition, Wortherkunft, Beispiele, Gründe, negative Folgen und ein Vergleich von Glaube und Aberglaube. Man klappt Abschnitte auf, dreht Karteikarten um und testet sich in einem kurzen Quiz und einem Ausfrage-Training mit Musterantworten. Grün-weißes Design mit Kleeblatt-Grafik, wie ein digitales Karteikarten-Set.">
+<meta name="claude:search" content="Interaktiver Lernzettel für Religion zum Thema Aberglaube: Definition, Wortherkunft, Beispiele, Gründe, negative Folgen und ein Vergleich von Glaube und Aberglaube. Man klappt Abschnitte auf, dreht Karteikarten um und testet sich in einem kurzen Quiz und einem Ausfrage-Training, bei dem kurze Antworten automatisch geprüft werden. Grün-weißes Design mit Kleeblatt-Grafik, wie ein digitales Karteikarten-Set.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
 <style>
@@ -75,15 +75,17 @@ mark{background:light-dark(#ffe2a8,#5a4512);color:inherit;padding:0 3px;border-r
 .ctl button{background:var(--g);color:#fff;border-color:var(--g);font-weight:700;text-align:center}
 .af{display:grid;gap:12px;counter-reset:n}
 .aq{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:16px 18px}
-.aq.y{border-color:var(--g)}.aq.n{border-color:var(--red)}
-.aq p{margin:0;font-weight:700;font-size:18px}
-.aq .ans{display:none;margin-top:12px;padding:12px 14px;background:var(--g2);border-radius:10px;font-size:16px}
-.aq.open .ans{display:block}
-.aq .bt{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.aq button,.top button{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:8px 14px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
-.aq .sh{background:var(--g);border-color:var(--g);color:#fff}
-.aq.y .ok2{background:var(--g);border-color:var(--g);color:#fff}
-.aq.n .no2{background:var(--red);border-color:var(--red);color:#fff}
+.aq.y{border-color:var(--g)}.aq.h{border-color:#d99a1e}.aq.n{border-color:var(--red)}
+.aq p{margin:0 0 10px;font-weight:700;font-size:18px}
+.aq form{display:flex;gap:8px}
+.aq input{flex:1;font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.aq input:focus-visible{outline:3px solid var(--g);outline-offset:1px}
+.aq .res{display:none;margin-top:12px;padding:12px 14px;border-radius:10px;font-size:16px;background:var(--g2)}
+.aq.y .res,.aq.h .res,.aq.n .res{display:block}
+.aq .res b{display:block;margin-bottom:4px}
+.aq.y .res b{color:var(--g)}.aq.h .res b{color:#b57a00}.aq.n .res b{color:var(--red)}
+.aq .res small{display:block;margin-top:8px;color:var(--soft);font-size:15px}
+.aq button,.top button{font:inherit;font-size:15px;font-weight:700;min-height:44px;padding:8px 16px;border-radius:10px;border:2px solid var(--g);background:var(--g);color:#fff;cursor:pointer}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px;font-size:17px}
 .bar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;margin-bottom:16px}
 .bar i{display:block;height:100%;width:0;background:var(--g);transition:width .3s}
@@ -233,8 +235,8 @@ footer{color:var(--soft);font-size:14px;text-align:center;padding:24px 16px}
 
 <section class="band" id="ausfrage"><div class="in">
  <h2>Ausfrage-Training</h2>
- <p class="hint">So könnte die Lehrkraft dich mündlich abfragen. Antworte erst laut, dann deckst du die Musterantwort auf und bewertest dich selbst.</p>
- <div class="top"><span id="ast">0 von 11 gewusst</span><button id="ars" type="button">Zurücksetzen</button></div>
+ <p class="hint">So könnte die Lehrkraft dich mündlich abfragen. Schreib eine kurze Antwort in die Zeile und tippe auf „Prüfen“ oder drücke Enter. Geprüft wird, ob die wichtigen Stichworte drin sind.</p>
+ <div class="top"><span id="ast">0 von 11 richtig</span><button id="ars" type="button">Zurücksetzen</button></div>
  <div class="bar"><i id="abar"></i></div>
  <div class="af" id="af"></div>
 </div></section>
@@ -307,21 +309,45 @@ const af=[
  ["Nenne drei Unterschiede zwischen Glaube und Aberglaube.","Glaube vertraut einem persönlichen Gott, Aberglaube setzt auf magische Kräfte und Zufall. Glaube will Gott nicht steuern, Aberglaube will das Schicksal kontrollieren. Glaube gibt langfristig Sinn und Geborgenheit und macht frei, Aberglaube beruhigt nur kurz und macht abhängig. Glaube passt zur Vernunft, Aberglaube widerspricht besserem Wissen."],
  ["Was sagt der Text zum Schluss über Glaube und Aberglaube? Nimm kurz Stellung.","Die Angst vor dem Leben lässt sich nicht nur durch Aufklärung und Belehrung vertreiben. Das christliche Leben muss ein Leben „gegen die Angst“ sein. Nur dann treibt der Glaube den Aberglauben aus. Eigene Stellung: zum Beispiel zustimmen, weil Wissen allein die Angst nicht nimmt und Vertrauen echten Halt gibt. Einschränkung: Auch gläubige Menschen sind manchmal abergläubisch, und Aufklärung hilft trotzdem."]
 ];
+const keys=[
+ [2,[["zufall","zufallig"],["ursache","wirkung"],["wissen","widerspr","falsch","beweis","vernunft","wissenschaft"]]],
+ [1,[["falsch","entgegen"]]],
+ [3,[["daumen"],["hals","beinbruch"],["blei"],["klee"],["schwein"],["13","dreizehn","freitag"],["schornstein","kaminkehrer"],["kettenbrief"],["spiegel"],["katze"],["glas","scherbe"],["holz"],["hufeisen"],["karten","wahrsag","horoskop"],["talisman","amulett","glucksbringer"],["krawatte","socken","ritual"],["leiter"],["salz"]]],
+ [1,[["angst","furcht"],["unglu","schutz","schutzen","gefahr","pech"],["gluck","erfolg"],["wissen","erklar","unsicher","kontroll","halt","sicherheit"]]],
+ [2,[["zeit","fruher","heute","jahrzehnt","1970","ander","wandel"],["kultur","land","lander","gesellschaft","religion"]]],
+ [2,[["statistik","stimmt nicht","widerleg","nicht mehr unfall","keine unfall","falsch","nicht ofter","kein beweis"],["12","zwolf","heilig","vollkommen"]]],
+ [2,[["abhang"],["kurzfristig","kurz","angst bleibt","nicht weg"],["einschrank","meid","vermeid"],["ausnutz","geld","teuer","betrug","abzock"],["vorurteil","denken","vernunft"]]],
+ [2,[["angst"],["abbau","nehmen","beruhig","weniger","schutz","weg","bannen","bekampf","reduz","verring","mindern","los"]]],
+ [2,[["beweis"],["angst","halt","sicherheit","trost","hoffnung"],["ritual","gegenstand","gegenstande","symbol"],["kultur","tradition"],["sinn","ordnung"],["ubernatur","unsichtbar","hohere","etwas glauben","an etwas"]]],
+ [3,[["gott","personlich"],["magi","zufall","krafte"],["kontroll","steuer","beeinfluss"],["vertrau"],["abhang","frei"],["kurzfristig","langfristig","dauerhaft"],["wissen","vernunft","widerspr"],["mehrheit","kirche","bibel","gemeinschaft","subjektiv"]]],
+ [2,[["angst"],["glaube","christ","gott"],["aufklar","belehr","wissen","intellekt"]]]
+];
+const norm=t=>t.toLowerCase().replace(/ä/g,"a").replace(/ö/g,"o").replace(/ü/g,"u").replace(/ß/g,"ss").replace(/ae/g,"a").replace(/oe/g,"o").replace(/ue/g,"u");
 const afb=$("af");let st={};
-try{st=JSON.parse(localStorage.getItem("ab-ausfrage")||"{}")}catch(e){}
-afb.innerHTML=af.map(([q,a],k)=>`<div class="aq" id="aq${k}" data-k="${k}"><p>${k+1}. ${esc(q)}</p><div class="ans">${esc(a)}</div><div class="bt"><button class="sh" type="button" data-a="s">Antwort zeigen</button><button class="ok2" type="button" data-a="y">Gewusst</button><button class="no2" type="button" data-a="n">Nicht gewusst</button></div></div>`).join("");
+try{st=JSON.parse(localStorage.getItem("ab-ausfrage2")||"{}")}catch(e){}
+afb.innerHTML=af.map(([q,a],k)=>`<div class="aq" id="aq${k}" data-k="${k}"><p>${k+1}. ${esc(q)}</p><form><input id="ai${k}" type="text" autocomplete="off" placeholder="Deine Antwort in Stichworten" aria-label="Antwort auf Frage ${k+1}"><button type="submit">Prüfen</button></form><div class="res" aria-live="polite"><b></b><span>${esc(a)}</span><small></small></div></div>`).join("");
+function grade(k,txt){
+ const [need,gr]=keys[k],t=norm(txt);
+ const hit=gr.filter(g=>g.some(w=>t.includes(norm(w)))).length;
+ return !t.trim()?"":hit>=need?"y":hit>0?"h":"n";
+}
 function paint(){
  let y=0;
- afb.querySelectorAll(".aq").forEach(el=>{const v=st[el.dataset.k];el.classList.toggle("y",v==="y");el.classList.toggle("n",v==="n");if(v==="y")y++});
- $("ast").textContent=`${y} von ${af.length} gewusst`;$("abar").style.width=(y/af.length*100)+"%";
- try{localStorage.setItem("ab-ausfrage",JSON.stringify(st))}catch(e){}
+ afb.querySelectorAll(".aq").forEach(el=>{
+  const k=el.dataset.k,v=st[k]||{},r=v.r||"";
+  el.classList.remove("y","h","n");if(r)el.classList.add(r);if(r==="y")y++;
+  el.querySelector("input").value=v.t||"";
+  el.querySelector(".res b").textContent={y:"Richtig! Musterantwort:",h:"Teilweise richtig. Vergleiche mit der Musterantwort:",n:"Noch nicht richtig. So wäre es richtig:"}[r]||"";
+  el.querySelector(".res small").textContent=r&&r!=="y"?"Tipp: Ergänze deine Antwort und prüfe noch einmal.":"";
+ });
+ $("ast").textContent=`${y} von ${af.length} richtig`;$("abar").style.width=(y/af.length*100)+"%";
+ try{localStorage.setItem("ab-ausfrage2",JSON.stringify(st))}catch(e){}
 }
-afb.addEventListener("click",e=>{
- const b=e.target.closest("button");if(!b)return;const el=b.closest(".aq"),k=el.dataset.k;
- if(b.dataset.a==="s"){el.classList.toggle("open");b.textContent=el.classList.contains("open")?"Antwort verbergen":"Antwort zeigen";return}
- st[k]=st[k]===b.dataset.a?undefined:b.dataset.a;paint();
+afb.addEventListener("submit",e=>{
+ e.preventDefault();const el=e.target.closest(".aq"),k=el.dataset.k,t=el.querySelector("input").value;
+ st[k]={t,r:grade(k,t)};paint();
 });
-$("ars").addEventListener("click",()=>{st={};afb.querySelectorAll(".aq").forEach(el=>{el.classList.remove("open");el.querySelector(".sh").textContent="Antwort zeigen"});paint()});
+$("ars").addEventListener("click",()=>{st={};paint()});
 paint();
 }
 </script>
